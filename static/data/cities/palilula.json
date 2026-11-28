@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "88ecbc828e47",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-11-28",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": "08:30",
-        "end": "17:00"
-      },
-      "streets": [
-        "Насеље ПАДИНСКА СКЕЛА: ПАДИНСКА СКЕЛА: ББ"
-      ],
-      "reason": null,
-      "note": "Насеље ПАДИНСКА СКЕЛА: ПАДИНСКА СКЕЛА: ББ,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "c310060ce5c8",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Насеље ПАДИНСКА СКЕЛА: ПАДИНСКА СКЕЛА: ББ,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "dc5f37b9e095",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "Насеље ВРБОВСКИ: ВРБОВСКИ: бб,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "873a76c8ac98",
@@ -72,15 +55,10 @@
       ],
       "reason": null,
       "note": "СЛАНАЧКИ ПУТ: 95,101Д-101Р, Насеље ВИШЊИЦА: КАНАДСКА: 2-12,1-11,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-10-30",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-10-31",
       "electricityOutages": 0,
@@ -224,6 +202,11 @@
     {
       "date": "2026-11-28",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-11-29",
+      "electricityOutages": 2,
       "waterOutages": 0
     }
   ]
