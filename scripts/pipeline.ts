@@ -30,27 +30,8 @@ import {
   readUnknownPlaces,
   writeUnknownPlaces
 } from './registry/unknownPlaces';
-import { SourceUnreachable } from './sources/httpClient';
-import { BvkBeogradSource } from './sources/bvkBeograd';
-import { EpsDistribucijaSource } from './sources/epsDistribucija';
-import { JedinstvoKladovoSource } from './sources/jedinstvoKladovo';
-import { JkpGornjiMilanovacSource } from './sources/jkpGornjiMilanovac';
-import { NaissusNisSource } from './sources/naissusNis';
-import { VikNoviSadSource } from './sources/vikNoviSad';
-import { VodovodBorSource } from './sources/vodovodBor';
-import { VodovodCacakSource } from './sources/vodovodCacak';
-import { VodovodIndjijaSource } from './sources/vodovodIndjija';
-import { VodovodLeskovacSource } from './sources/vodovodLeskovac';
-import { VodovodPancevoSource } from './sources/vodovodPancevo';
-import { VodovodPozarevacSource } from './sources/vodovodPozarevac';
-import { VodovodRumaSource } from './sources/vodovodRuma';
-import { VodovodSremskaMitrovicaSource } from './sources/vodovodSremskaMitrovica';
-import { VikKragujevacSource } from './sources/vikKragujevac';
-import { VikZrenjaninSource } from './sources/vikZrenjanin';
-import { VodovodValjevoSource } from './sources/vodovodValjevo';
-import { VodovodVranjeSource } from './sources/vodovodVranje';
-import type { OutageSource } from './sources/OutageSource';
-import { captured } from './sources/sourceLog';
+import { collectFrom } from './sources/collectSource';
+import { SOURCES } from './sources/outageSources';
 import { isoDate } from './time/serbianDate';
 
 const REGISTRY_PATH = 'static/data/registry.json';
@@ -61,40 +42,12 @@ const RETAINED_PAST_DAYS: Record<Utility, number> = {
   [Utility.Water]: 7
 };
 
-const SOURCES: OutageSource[] = [
-  new EpsDistribucijaSource(),
-  new VikKragujevacSource(),
-  new BvkBeogradSource(),
-  new VikNoviSadSource(),
-  new NaissusNisSource(),
-  new VodovodPancevoSource(),
-  new VodovodSremskaMitrovicaSource(),
-  new VodovodRumaSource(),
-  new VodovodIndjijaSource(),
-  new VodovodBorSource(),
-  new JkpGornjiMilanovacSource(),
-  new VikZrenjaninSource(),
-  new VodovodValjevoSource(),
-  new VodovodVranjeSource(),
-  new VodovodLeskovacSource(),
-  new VodovodPozarevacSource(),
-  new JedinstvoKladovoSource(),
-  new VodovodCacakSource()
-];
-
 async function loadPreviousRegistry(): Promise<Registry | undefined> {
   try {
     return JSON.parse(await readFile(REGISTRY_PATH, 'utf-8')) as Registry;
   } catch {
     return undefined;
   }
-}
-
-interface SourceRunResult {
-  source: OutageSource;
-  outages: RawOutage[];
-  lines: string[];
-  unreadable: string[];
 }
 
 // Every source is a different host, so waiting for each in turn spent the run idle: the
@@ -112,22 +65,6 @@ interface SourceRunResult {
 // Only the host is forgiven this way. A parser throwing is a bug rather than a bad
 // afternoon, and it still fails the run naming the source it came from -- otherwise this
 // would have turned every such bug into one quietly missing city.
-async function collectFrom(source: OutageSource): Promise<SourceRunResult> {
-  try {
-    const { result, lines } = await captured(() => source.collect());
-
-    return { source, outages: result, lines, unreadable: source.unreadableFeeds?.() ?? [] };
-  } catch (error) {
-    if (!(error instanceof SourceUnreachable)) {
-      throw new Error(`${source.id}: ${(error as Error).message}`, { cause: error });
-    }
-
-    const reason = error.message;
-
-    return { source, outages: [], lines: [`  unreadable: ${reason}`], unreadable: [reason] };
-  }
-}
-
 async function collectAll(): Promise<RawOutage[]> {
   const previous = await readSourceHealth();
   const runs = await Promise.all(SOURCES.map(collectFrom));
