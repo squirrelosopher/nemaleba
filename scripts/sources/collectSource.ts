@@ -8,6 +8,7 @@ interface SourceRunResult {
   outages: RawOutage[];
   lines: string[];
   unreadable: string[];
+  branches: string[] | null;
 }
 
 // Only transport failures become missing feeds. A parser error must still stop the publish.
@@ -19,7 +20,8 @@ export async function collectFrom(source: OutageSource): Promise<SourceRunResult
       source,
       outages: result,
       lines,
-      unreadable: source.unreadableFeeds?.() ?? []
+      unreadable: source.unreadableFeeds?.() ?? [],
+      branches: source.unreadableBranches?.() ?? null
     };
   } catch (error) {
     if (!(error instanceof SourceUnreachable)) {
@@ -32,7 +34,8 @@ export async function collectFrom(source: OutageSource): Promise<SourceRunResult
       source,
       outages: [],
       lines: [`  unreadable: ${reason}`],
-      unreadable: [reason]
+      unreadable: [reason],
+      branches: null
     };
   }
 }

@@ -1,14 +1,19 @@
 <script lang="ts">
-  import { CircleCheck } from '@lucide/svelte';
+  import { CircleAlert, CircleCheck } from '@lucide/svelte';
   let {
     title,
     detail,
-    wraps = false
-  }: { title: string; detail: string; wraps?: boolean } = $props();
+    wraps = false,
+    unverified = false
+  }: { title: string; detail: string; wraps?: boolean; unverified?: boolean } = $props();
 </script>
 
-<div class="empty">
-  <CircleCheck size={22} strokeWidth={1.8} />
+<div class="empty" class:unverified>
+  {#if unverified}
+    <CircleAlert size={22} strokeWidth={1.8} />
+  {:else}
+    <CircleCheck size={22} strokeWidth={1.8} />
+  {/if}
   <p class="title">{title}</p>
   <p class="detail" class:wraps>{detail}</p>
 </div>
@@ -32,6 +37,10 @@
     font-weight: 600;
     letter-spacing: -0.015em;
     color: var(--ink);
+  }
+
+  .unverified {
+    color: var(--ink-muted);
   }
 
   .detail {

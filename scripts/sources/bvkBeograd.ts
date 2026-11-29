@@ -3,8 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseBvkFaults, parseBvkPlannedWorks } from '../parsing/bvkPages';
-import { fetchText } from './httpClient';
-import { warn } from './sourceLog';
+import { fetchText, SourceUnreachable } from './httpClient';
 
 const FAULTS_URL = 'https://www.bvk.rs/kvarovi-na-mrezi/';
 const PLANNED_URL = 'https://www.bvk.rs/planirani-radovi/';
@@ -29,7 +28,14 @@ export class BvkBeogradSource implements OutageSource {
     coverage: BELGRADE_MUNICIPALITIES
   };
 
+  private unreadable: string[] = [];
+
+  unreadableFeeds(): string[] {
+    return this.unreadable;
+  }
+
   async collect(): Promise<RawOutage[]> {
+    this.unreadable = [];
     const [faults, planned] = await Promise.all([
       this.read(FAULTS_URL, parseBvkFaults),
       this.read(PLANNED_URL, parseBvkPlannedWorks)
@@ -45,7 +51,8 @@ export class BvkBeogradSource implements OutageSource {
     try {
       return parse(await fetchText(url), url);
     } catch (error) {
-      warn(`  skipped ${url}: ${(error as Error).message}`);
+      if (!(error instanceof SourceUnreachable)) throw error;
+      this.unreadable.push(error.message);
       return [];
     }
   }

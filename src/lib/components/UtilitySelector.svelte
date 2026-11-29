@@ -7,10 +7,12 @@
   let {
     selected,
     counts,
+    unavailable = { [Utility.Electricity]: false, [Utility.Water]: false },
     onSelect
   }: {
     selected: Utility;
     counts: Record<Utility, number>;
+    unavailable?: Record<Utility, boolean>;
     onSelect: (utility: Utility) => void;
   } = $props();
 
@@ -64,6 +66,7 @@
       class="tile {tile.utility}"
       data-utility={tile.utility}
       class:selected={selected === tile.utility}
+      class:unavailable={unavailable[tile.utility]}
       aria-pressed={selected === tile.utility}
       onclick={(event) => choose(tile.utility, event)}
     >
@@ -76,7 +79,9 @@
         <span class="label">{translator.t(tile.labelKey)}</span>
       </span>
       <span class="status" class:clear={count === 0}>
-        {count === 0 ? translator.t('noOutages') : translator.outageCount(count)}
+        {count > 0
+          ? translator.outageCount(count)
+          : translator.t(unavailable[tile.utility] ? 'dataUnverified' : 'noOutages')}
       </span>
     </button>
   {/each}
@@ -141,6 +146,17 @@
     --tile-surface: var(--surface);
     --tile-accent: var(--ink-faint);
     --tile-label: var(--ink-faint);
+  }
+
+  .tile.unavailable {
+    --tile-border: var(--border);
+    --tile-surface: var(--surface-sunken);
+    --tile-accent: var(--ink-faint);
+    --tile-label: var(--ink-faint);
+  }
+
+  .tile.unavailable .status {
+    color: var(--ink-faint);
   }
 
   .head {

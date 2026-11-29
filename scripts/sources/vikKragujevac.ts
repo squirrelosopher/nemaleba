@@ -4,6 +4,7 @@ import type { Provider } from '../../src/lib/domain/provider';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { parseVikAnnouncement } from '../parsing/vikAnnouncement';
 import { fetchPosts } from './wordPressPosts';
+import { SourceUnreachable } from './httpClient';
 
 const ENDPOINT = 'https://jkpvik-kg.com/wp-json/wp/v2/posts';
 const POSTS_PER_CATEGORY = 20;
@@ -54,7 +55,8 @@ export class VikKragujevacSource implements OutageSource {
         parseVikAnnouncement(post.title.rendered, post.content.rendered, post.date, kind, post.link)
       );
     } catch (error) {
-      this.unreadable.push(`category ${category}: ${(error as Error).message}`);
+      if (!(error instanceof SourceUnreachable)) throw error;
+      this.unreadable.push(`category ${category}: ${error.message}`);
       return [];
     }
   }

@@ -1,5 +1,6 @@
 import type { Outage } from './outage';
 import type { Provider } from './provider';
+import type { Utility } from './utility';
 
 // Every city ships inside registry.json, which SvelteKit inlines into all 885 prerendered
 // pages, so a field nobody reads is paid for 885 times. Whether a utility publishes for a
@@ -37,10 +38,19 @@ export interface DailySummary {
   affected: AffectedCity[];
 }
 
+export interface SourceGap {
+  providerId: string;
+  utility: Utility;
+  cityIds: string[];
+  lastReadAt: string | null;
+  unavailableSince: string;
+}
+
 export interface Registry {
   generatedAt: string;
   summary: DailySummary;
   history: DailyTotals[];
   providers: Provider[];
   cities: City[];
+  unavailable?: SourceGap[];
 }

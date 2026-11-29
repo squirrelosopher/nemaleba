@@ -21,6 +21,7 @@ import {
   type Coverage
 } from './registry/addressCoverage';
 import { mergeHistory, totalsOn } from './registry/dailyHistory';
+import { gapsFor, type UnreadSource } from './registry/sourceGaps';
 import { readCityHistory, writeCityDataset, writeRegistry } from './emit/datasetWriter';
 import { writeSiteIndex } from './emit/siteIndex';
 import { writeStreetIndex } from './emit/streetIndex';
@@ -41,6 +42,11 @@ const RETAINED_PAST_DAYS: Record<Utility, number> = {
   [Utility.Electricity]: 1,
   [Utility.Water]: 7
 };
+
+interface Collection {
+  outages: RawOutage[];
+  unread: UnreadSource[];
+}
 
 async function loadPreviousRegistry(): Promise<Registry | undefined> {
   try {
@@ -65,22 +71,32 @@ async function loadPreviousRegistry(): Promise<Registry | undefined> {
 // Only the host is forgiven this way. A parser throwing is a bug rather than a bad
 // afternoon, and it still fails the run naming the source it came from -- otherwise this
 // would have turned every such bug into one quietly missing city.
-async function collectAll(): Promise<RawOutage[]> {
+async function collectAll(): Promise<Collection> {
   const previous = await readSourceHealth();
   const runs = await Promise.all(SOURCES.map(collectFrom));
 
   const current: SourceHealth = {};
   const collected: RawOutage[] = [];
+  const unread: UnreadSource[] = [];
 
   // Reported and concatenated in the order SOURCES declares rather than the order they
   // happened to finish, so the log reads the same way every run and so does the dataset.
-  for (const { source, outages, lines, unreadable } of runs) {
+  for (const { source, outages, lines, unreadable, branches } of runs) {
     console.log(`fetching ${source.label}`);
     lines.forEach((line) => console.warn(line));
     console.log(`  ${outages.length} entries`);
 
-    current[source.id] = record(previous, source.id, outages.length, unreadable);
+    const health = record(previous, source.id, outages.length, unreadable);
+    current[source.id] = health;
     collected.push(...outages);
+
+    if (unreadable.length > 0) {
+      unread.push({
+        provider: source.provider,
+        branches,
+        lastReadAt: health.lastReadAt ?? null
+      });
+    }
   }
 
   reportUnreadable(current);
@@ -101,7 +117,7 @@ async function collectAll(): Promise<RawOutage[]> {
   }
 
   await writeSourceHealth(current);
-  return collected;
+  return { outages: collected, unread };
 }
 
 // A feed nobody can read is not a quiet feed, and the run goes on regardless: the rest
@@ -187,7 +203,8 @@ async function reportUnknownPlaces(outages: RawOutage[]): Promise<void> {
 async function run(): Promise<void> {
   const latest = isoDate(FORECAST_DAYS);
 
-  const collected = (await collectAll()).map((outage) => ({
+  const { outages, unread } = await collectAll();
+  const collected = outages.map((outage) => ({
     ...outage,
     cityNameCyrillic: canonicalMunicipality(outage.branchCyrillic, outage.cityNameCyrillic)
   }));
@@ -211,6 +228,7 @@ async function run(): Promise<void> {
 
   const generatedAt = new Date().toISOString();
   const cities = registry.all();
+  const unavailable = gapsFor(unread, cities, generatedAt, previous);
   let populated = 0;
 
   const today = isoDate(0);
@@ -239,7 +257,9 @@ async function run(): Promise<void> {
     registry.toRegistry(
       summarise(relevant),
       history,
-      SOURCES.map((source) => source.provider)
+      SOURCES.map((source) => source.provider),
+      unavailable,
+      generatedAt
     )
   );
   await writeSiteIndex(cities, generatedAt);

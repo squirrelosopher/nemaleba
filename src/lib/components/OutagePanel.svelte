@@ -12,13 +12,15 @@
     utility,
     cityName,
     highlightedId = null,
-    unwatched = false
+    unwatched = false,
+    unverified = false
   }: {
     outages: Outage[];
     utility: Utility;
     cityName: string;
     highlightedId?: string | null;
     unwatched?: boolean;
+    unverified?: boolean;
   } = $props();
 
   let showsHistory = $state(false);
@@ -60,9 +62,10 @@
 <section class="panel" bind:this={panel}>
   {#if upcoming.length === 0}
     <EmptyState
-      title={translator.t(unwatched ? 'panelUnwatchedTitle' : 'panelEmptyTitle')}
-      detail={translator.t(unwatched ? 'panelUnwatchedDetail' : 'panelEmptyDetail')}
-      wraps={unwatched}
+      title={translator.t(unverified ? 'dataUnverified' : unwatched ? 'panelUnwatchedTitle' : 'panelEmptyTitle')}
+      detail={translator.t(unverified ? 'dataUnverifiedDetail' : unwatched ? 'panelUnwatchedDetail' : 'panelEmptyDetail')}
+      wraps={unwatched || unverified}
+      {unverified}
     />
   {:else}
     {#each upcoming as group (group.date)}

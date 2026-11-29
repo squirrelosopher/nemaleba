@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { untrack } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import { base } from '$app/paths';
   import { href } from '$lib/i18n/routing';
-  import { browser } from '$app/environment';
+  import { browser, dev } from '$app/environment';
   import { afterNavigate, replaceState } from '$app/navigation';
   import { page } from '$app/state';
   import { ArrowLeft, MessagesSquare } from '@lucide/svelte';
@@ -12,6 +12,7 @@
   import CitySearch from '$lib/components/CitySearch.svelte';
   import NotifyButton from '$lib/components/NotifyButton.svelte';
   import OutagePanel from '$lib/components/OutagePanel.svelte';
+  import SourceFreshnessNotice from '$lib/components/SourceFreshnessNotice.svelte';
   import UtilitySelector from '$lib/components/UtilitySelector.svelte';
   import { coversCity } from '$lib/domain/provider';
   import { UTILITIES, Utility } from '$lib/domain/utility';
@@ -22,7 +23,9 @@
   import { backLink } from '$lib/navigation/backLink';
   import { panelChoice } from '$lib/navigation/panelChoice.svelte';
   import { reloadCityDataset } from '$lib/data/outageRepository';
+  import { isStaleAt, staleGapsFor } from '$lib/data/freshness';
   import type { Outage } from '$lib/domain/outage';
+  import type { SourceGap } from '$lib/domain/city';
   import { ToastTone, toasts } from '$lib/toasts/toastStore.svelte';
 
   let { data } = $props();
@@ -31,6 +34,58 @@
   const UTILITY_PARAM = 'utility';
 
   const city = $derived(data.dataset.city);
+
+  // Start before any possible dataset timestamp so prerender and hydration agree and
+  // show no time-dependent claim. Once mounted, the real clock lets a static page warn
+  // readers even when publication itself stopped.
+  let freshnessNow = $state(0);
+
+  onMount(() => {
+    const refresh = () => (freshnessNow = Date.now());
+    refresh();
+    const timer = setInterval(refresh, 60_000);
+    return () => clearInterval(timer);
+  });
+
+  const stalePreview = $derived(dev ? page.url.searchParams.get('stale') : null);
+  const previewGap = $derived.by((): SourceGap | null => {
+    const utility = isUtility(stalePreview) ? stalePreview : null;
+
+    if (utility === null) {
+      return null;
+    }
+
+    const provider = data.registry.providers.find(
+      (candidate) => candidate.utility === utility && coversCity(candidate, city.id)
+    );
+
+    return provider
+      ? {
+          providerId: provider.id,
+          utility,
+          cityIds: [city.id],
+          lastReadAt: data.registry.generatedAt,
+          unavailableSince: '2000-01-01T00:00:00.000Z'
+        }
+      : null;
+  });
+  const datasetStale = $derived(
+    stalePreview === 'dataset' || isStaleAt(data.registry.generatedAt, freshnessNow)
+  );
+  const cityGaps = $derived(
+    (data.registry.unavailable ?? []).filter((gap) => gap.cityIds.includes(city.id))
+  );
+  const staleGaps = $derived(
+    previewGap ? [previewGap] : staleGapsFor(data.registry, city.id, freshnessNow)
+  );
+  const unavailable = $derived({
+    [Utility.Electricity]:
+      datasetStale || previewGap?.utility === Utility.Electricity ||
+        cityGaps.some((gap) => gap.utility === Utility.Electricity),
+    [Utility.Water]:
+      datasetStale || previewGap?.utility === Utility.Water ||
+        cityGaps.some((gap) => gap.utility === Utility.Water)
+  });
 
   // What the page was built with, unless a look at the source has turned up more.
   let refreshed = $state<{ city: string; outages: Outage[] } | null>(null);
@@ -222,6 +277,10 @@
   const back = $derived(backLink(data.registry.cities, `/${city.id}`));
 
   const description = $derived.by(() => {
+    if (unavailable[Utility.Electricity] || unavailable[Utility.Water]) {
+      return translator.t('dataUnverified');
+    }
+
     const phrases = [
       phraseFor('metaCountElectricity', counts[Utility.Electricity]),
       phraseFor('metaCountWater', counts[Utility.Water])
@@ -294,7 +353,15 @@
     {/if}
   </header>
 
-  <UtilitySelector {selected} {counts} onSelect={choose} />
+  <SourceFreshnessNotice
+    {datasetStale}
+    generatedAt={data.registry.generatedAt}
+    gaps={staleGaps}
+    providers={data.registry.providers}
+    preview={previewGap !== null || stalePreview === 'dataset'}
+  />
+
+  <UtilitySelector {selected} {counts} {unavailable} onSelect={choose} />
 
   {#each UTILITIES as utility (utility)}
     <div class="panel" data-utility={utility} class:shown={utility === selected}>
@@ -304,6 +371,7 @@
         cityName={city.nameCyrillic}
         highlightedId={highlighted?.id ?? null}
         unwatched={!watchedFor(utility)}
+        unverified={unavailable[utility] && watchedFor(utility)}
       />
     </div>
   {/each}

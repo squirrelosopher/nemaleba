@@ -10,6 +10,8 @@ export interface SourceRun {
   lastNonEmpty: string | null;
   unreadable?: string[];
   lastComplete?: string | null;
+  lastReadAt?: string | null;
+  readableEntries?: number | null;
 }
 
 export type SourceHealth = Record<string, SourceRun>;
@@ -39,17 +41,44 @@ export function record(
   previous: SourceHealth,
   sourceId: string,
   entries: number,
-  unreadable: string[] = []
+  unreadable: string[] = [],
+  readAt: Date = new Date()
 ): SourceRun {
   const now = isoDate(0);
   const before = previous[sourceId];
   const lastNonEmpty = entries > 0 ? now : before?.lastNonEmpty ?? null;
 
   if (unreadable.length === 0) {
-    return { entries, lastNonEmpty, lastComplete: now };
+    return {
+      entries,
+      lastNonEmpty,
+      lastComplete: now,
+      lastReadAt: readAt.toISOString(),
+      readableEntries: entries
+    };
   }
 
-  return { entries, lastNonEmpty, unreadable, lastComplete: before?.lastComplete ?? null };
+  return {
+    entries,
+    lastNonEmpty,
+    unreadable,
+    lastComplete: before?.lastComplete ?? null,
+    lastReadAt: before?.lastReadAt ?? null,
+    readableEntries: lastReadableCount(before)
+  };
+}
+
+// Older records still carry the last readable count when their last run was readable.
+function lastReadableCount(run: SourceRun | undefined): number | null {
+  if (run === undefined) {
+    return null;
+  }
+
+  if (run.readableEntries !== undefined) {
+    return run.readableEntries;
+  }
+
+  return run.unreadable?.length ? null : run.entries;
 }
 
 /**
@@ -74,8 +103,8 @@ export function findRegressions(
   return Object.entries(current)
     .filter(([id]) => !allowedToFallSilent.has(id))
     .filter(([, run]) => !run.unreadable?.length)
-    .filter(([id, run]) => run.entries === 0 && (previous[id]?.entries ?? 0) > 0)
-    .map(([id]) => `${id} returned 0 entries, previously ${previous[id].entries}`);
+    .filter(([id, run]) => run.entries === 0 && (lastReadableCount(previous[id]) ?? 0) > 0)
+    .map(([id]) => `${id} returned 0 entries, previously ${lastReadableCount(previous[id])}`);
 }
 
 export function isOverridden(): boolean {
