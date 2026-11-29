@@ -125,6 +125,24 @@ export const MESSAGES = {
     sr: 'Водовод у овом граду не објављује најаве искључења.',
     en: 'The water utility here publishes no outage announcements.'
   },
+  datasetStale: {
+    sr: 'Подаци нису освежени. Последње ажурирање: {date}.',
+    en: 'Data has not been refreshed. Last update: {date}.'
+  },
+  sourceStale: {
+    sr: 'Подаци из извора {source} нису освежени. Последња успешна провера: {date}.',
+    en: 'Data from {source} is out of date. Last successful check: {date}.'
+  },
+  sourceReadUnknown: {
+    sr: 'Подаци из извора {source} нису освежени. Време последње успешне провере није познато.',
+    en: 'Data from {source} is out of date. The last successful check is unknown.'
+  },
+  stalePreview: { sr: 'Тест приказа', en: 'Test preview' },
+  dataUnverified: { sr: 'Подаци нису потврђени', en: 'Data not verified' },
+  dataUnverifiedDetail: {
+    sr: 'Тренутно стање проверите код надлежног предузећа.',
+    en: 'Check with the utility for current information.'
+  },
 
   recentShow: { sr: 'недавна искључења', en: 'recent outages' },
   recentHide: { sr: 'сакриј недавна', en: 'hide recent' },

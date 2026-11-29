@@ -3,10 +3,13 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { Utility } from '../../src/lib/domain/utility';
 import { CAPTURES } from '../dev/sourceFixtures';
 import type { SourceHealth } from '../registry/sourceHealth';
+import { BvkBeogradSource } from './bvkBeograd';
 import { checkSource } from './checkSource';
 import { collectFrom } from './collectSource';
 import { NaissusNisSource } from './naissusNis';
 import { SOURCES } from './outageSources';
+import { VodovodLeskovacSource } from './vodovodLeskovac';
+import { VodovodPozarevacSource } from './vodovodPozarevac';
 
 const bodies = new Map(CAPTURES.map(({ url, name }) => [
   url, readFileSync(`data/fixtures/${name}`, 'utf-8')
@@ -60,18 +63,25 @@ describe('source adapters with captured HTTP responses', () => {
 });
 
 describe('live diagnostics with simulated upstream responses', () => {
-  it('reports a broken feed while preserving the count from a readable feed', async () => {
-    useFetch((url) => new Response(bodies.get(url)));
-    const source = new NaissusNisSource() as NaissusNisSource & {
-      unreadableFeeds(): string[];
-    };
-    source.unreadableFeeds = () => ['faults: 503'];
+  it.each([new VodovodLeskovacSource(), new VodovodPozarevacSource()])(
+    '$id reports an HTTP failure instead of a quiet day',
+    async (source) => {
+      useFetch(() => new Response(null, { status: 503 }));
+      await expect(checkSource(source, {})).resolves.toMatchObject({
+        status: 'unreadable feed', entries: 0
+      });
+    }
+  );
 
-    const result = await checkSource(source, {});
+  it('reports a broken feed while preserving the count from a readable feed', async () => {
+    useFetch((url) => url.includes('/planirani-radovi/')
+      ? new Response(null, { status: 503 })
+      : new Response(bodies.get(url)));
+    const result = await checkSource(new BvkBeogradSource(), {});
 
     expect(result.status).toBe('unreadable feed');
     expect(result.entries).toBeGreaterThan(0);
-    expect(result.details).toEqual(['faults: 503']);
+    expect(result.details).toEqual([expect.stringContaining('503')]);
   });
 
   it('reports an upstream HTML response to a JSON request as unreadable', async () => {
