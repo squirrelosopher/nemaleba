@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:sources": "tsx scripts/ci/checkSources.ts",
     "data": "tsx scripts/pipeline.ts",
     "test": "svelte-kit sync && vitest run",
     "fixtures": "tsx scripts/dev/captureFixtures.ts",
