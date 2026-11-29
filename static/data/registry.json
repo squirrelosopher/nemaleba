@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T22:58:12.785Z",
+  "generatedAt": "2026-11-29T23:03:09.481Z",
   "summary": {
-    "date": "2026-11-29",
-    "electricityOutages": 133,
-    "waterOutages": 2,
+    "date": "2026-11-30",
+    "electricityOutages": 123,
+    "waterOutages": 0,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
-        "electricityOutages": 23,
+        "electricityOutages": 20,
         "waterOutages": 0
       },
       {
@@ -30,20 +30,14 @@
         "waterOutages": 0
       },
       {
-        "id": "nis",
-        "nameCyrillic": "Ниш",
-        "electricityOutages": 5,
-        "waterOutages": 2
-      },
-      {
-        "id": "zrenjanin",
-        "nameCyrillic": "Зрењанин",
+        "id": "kikinda",
+        "nameCyrillic": "Кикинда",
         "electricityOutages": 5,
         "waterOutages": 0
       },
       {
-        "id": "kikinda",
-        "nameCyrillic": "Кикинда",
+        "id": "nis",
+        "nameCyrillic": "Ниш",
         "electricityOutages": 5,
         "waterOutages": 0
       },
@@ -54,14 +48,14 @@
         "waterOutages": 0
       },
       {
-        "id": "cacak",
-        "nameCyrillic": "Чачак",
-        "electricityOutages": 5,
+        "id": "irig",
+        "nameCyrillic": "Ириг",
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
-        "id": "irig",
-        "nameCyrillic": "Ириг",
+        "id": "cacak",
+        "nameCyrillic": "Чачак",
         "electricityOutages": 4,
         "waterOutages": 0
       },
@@ -72,8 +66,8 @@
         "waterOutages": 0
       },
       {
-        "id": "kursumlija",
-        "nameCyrillic": "Куршумлија",
+        "id": "zrenjanin",
+        "nameCyrillic": "Зрењанин",
         "electricityOutages": 3,
         "waterOutages": 0
       },
@@ -180,12 +174,6 @@
         "waterOutages": 0
       },
       {
-        "id": "arilje",
-        "nameCyrillic": "Ариље",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
         "id": "bogatic",
         "nameCyrillic": "Богатић",
         "electricityOutages": 1,
@@ -234,14 +222,14 @@
         "waterOutages": 0
       },
       {
-        "id": "mionica",
-        "nameCyrillic": "Мионица",
+        "id": "kursumlija",
+        "nameCyrillic": "Куршумлија",
         "electricityOutages": 1,
         "waterOutages": 0
       },
       {
-        "id": "petrovac",
-        "nameCyrillic": "Петровац",
+        "id": "mionica",
+        "nameCyrillic": "Мионица",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -254,11 +242,6 @@
     ]
   },
   "history": [
-    {
-      "date": "2026-10-31",
-      "electricityOutages": 11,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-01",
       "electricityOutages": 15,
@@ -403,6 +386,11 @@
       "date": "2026-11-29",
       "electricityOutages": 10,
       "waterOutages": 2
+    },
+    {
+      "date": "2026-11-30",
+      "electricityOutages": 103,
+      "waterOutages": 0
     }
   ],
   "providers": [
@@ -1586,5 +1574,6 @@
       "nameLatin": "Zvezdara",
       "branchCyrillic": "Београд"
     }
-  ]
+  ],
+  "unavailable": []
 }
