@@ -40,8 +40,12 @@ export async function fetchText(url: string): Promise<string> {
       throw error;
     }
 
-    // fetch rejects on DNS, TLS and connection failures, and on the timeout above.
-    throw new SourceUnreachable(`${(error as Error).message} for ${url}`);
+    // Node fetch puts the specific network error under the generic "fetch failed".
+    const cause = error instanceof Error ? error.cause : undefined;
+    const code = cause && typeof cause === 'object' && 'code' in cause &&
+      typeof cause.code === 'string' ? ` (${cause.code})` : '';
+    const message = error instanceof Error ? error.message : String(error);
+    throw new SourceUnreachable(`${message}${code} for ${url}`, { cause: error });
   } finally {
     clearTimeout(timeout);
   }

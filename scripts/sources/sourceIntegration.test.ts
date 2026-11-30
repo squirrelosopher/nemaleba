@@ -63,6 +63,19 @@ describe('source adapters with captured HTTP responses', () => {
 });
 
 describe('live diagnostics with simulated upstream responses', () => {
+  it('includes the underlying network error code in the diagnostic details', async () => {
+    useFetch(() => {
+      const cause = Object.assign(new Error('socket closed'), { code: 'ECONNRESET' });
+      throw new TypeError('fetch failed', { cause });
+    });
+
+    await expect(checkSource(new NaissusNisSource(), {})).resolves.toMatchObject({
+      status: 'unreadable feed',
+      entries: 0,
+      details: [expect.stringContaining('fetch failed (ECONNRESET)')]
+    });
+  });
+
   it.each([new VodovodLeskovacSource(), new VodovodPozarevacSource()])(
     '$id reports an HTTP failure instead of a quiet day',
     async (source) => {
