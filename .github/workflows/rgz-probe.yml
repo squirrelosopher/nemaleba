@@ -1,4 +1,4 @@
-name: Diagnose RGZ reachability
+name: Diagnose RGZ mirror reachability
 
 on:
   push:
@@ -9,22 +9,22 @@ permissions: {}
 
 jobs:
   network:
-    strategy:
-      fail-fast: false
-      matrix:
-        runner: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
-    runs-on: ${{ matrix.runner }}
+    runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - name: Compare DNS and connection timing
+      - name: Compare Cloudflare responses
         shell: bash
         run: |
-          dig +short download.geosrbija.rs A
-          dig +short download.geosrbija.rs AAAA
-          format='http=%{http_code} ip=%{remote_ip} dns=%{time_namelookup} tcp=%{time_connect} tls=%{time_appconnect} body=%{size_download}\n'
-          curl -sS -I --connect-timeout 12 --max-time 20 -w "$format" \
-            'https://data.gov.rs/sr/datasets/adresni-registar/' -o /dev/null || true
-          curl -4 -fsSL --connect-timeout 25 --max-time 90 -w "$format" \
-            'https://download.geosrbija.rs/download-api/opendata-proxy/export?category=ar&layer=ulica_ar&geometry=true&fileName=ulica_csv&format=csv' \
-            -o "$RUNNER_TEMP/ulica.zip"
-          unzip -t "$RUNNER_TEMP/ulica.zip" ulica.csv
+          url='https://nemaleba-rgz-mirror.topaz-bedbug.workers.dev/ulica.zip'
+          for agent in '' 'nemaleba-rgz/1.0 (+https://github.com/squirrelosopher/nemaleba)'; do
+            options=()
+            if [[ -n "$agent" ]]; then options=(-A "$agent"); fi
+            status=$(curl -sS --connect-timeout 10 --max-time 75 -w '%{http_code}' -D "$RUNNER_TEMP/headers" -o "$RUNNER_TEMP/archive" "${options[@]}" "$url")
+            grep -Ei '^HTTP/|^server:|^cf-ray:|^cf-placement:|^cf-mitigated:|^content-type:|^x-.*(proxy|block)' "$RUNNER_TEMP/headers" || true
+            if [[ "$status" == 200 ]]; then
+              unzip -t "$RUNNER_TEMP/archive" ulica.csv
+              sha256sum "$RUNNER_TEMP/archive"
+            else
+              head -c 1500 "$RUNNER_TEMP/archive"
+            fi
+          done
