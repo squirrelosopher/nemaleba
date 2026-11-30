@@ -70,13 +70,15 @@ shrinks.
 None of this data is ours. The site reads what public utilities publish and shows it back,
 and the places it names come from the state's own register.
 
-**The Address Register (Адресни регистар)** — 168 municipalities, 4,719 settlements and
-96,051 streets, published as open data by the Republic Geodetic Authority (Републички
-геодетски завод) at [data.gov.rs](https://data.gov.rs/sr/datasets/adresni-registar-shifarnik/)
+**The Address Register (Адресни регистар)** is published as open data by the Republic
+Geodetic Authority (Републички геодетски завод) at [data.gov.rs](https://data.gov.rs/sr/datasets/adresni-registar-shifarnik/)
 and [opendata.geosrbija.rs](https://opendata.geosrbija.rs), under the Serbian Open Data
 Licence. That licence permits reuse and redistribution, commercial or not, free of charge,
 and asks that the source be named — which is what this section is for. What is committed
 under `data/rgz/` is derived from it: names and identifiers, with the geometry removed.
+GitHub Actions refreshes this copy on the first day of each month at 02:23 UTC.
+The next regular site refresh publishes the updated street search on GitHub Pages.
+Run `npm run rgz` to fetch the register locally or `npm run rgz -- ulica.csv` to import an existing export.
 
 **The utilities themselves**, each named on every row that comes from it, and linked in
 the footer of the page it appears on:

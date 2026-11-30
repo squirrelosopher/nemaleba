@@ -1,0 +1,55 @@
+name: Refresh RGZ address register
+
+on:
+  schedule:
+    - cron: '23 2 1 * *'
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-rgz
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+      - run: npm run rgz
+      - run: npm test
+
+      - name: Commit the updated register
+        run: |
+          git add data/rgz
+          if git diff --cached --quiet; then
+            echo 'RGZ address register unchanged'
+            exit 0
+          fi
+
+          git config user.name 'nemaleba-bot'
+          git config user.email 'bot@nemaleba.rs'
+          git commit -m 'Refresh RGZ address register'
+
+          # The outage refresh also writes to main. Rebase without overwriting its data.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+
+          echo 'Could not publish the RGZ address register' >&2
+          exit 1

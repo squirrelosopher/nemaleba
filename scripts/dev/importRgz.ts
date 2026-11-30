@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { createReadStream } from 'node:fs';
-import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
@@ -14,8 +14,7 @@ import { toLatin } from '../../src/lib/text/serbianScript';
 //   npm run rgz                 fetches the register and imports it
 //   npm run rgz -- ulica.csv    imports a copy already on disk
 //
-// The register changes slowly -- streets get named, municipalities essentially never
-// change -- so this is a once-a-year job rather than something to schedule.
+// GitHub Actions refreshes the committed copy once a month.
 const OUTPUT_DIRECTORY = 'data/rgz';
 
 // The streets codebook carries settlement and municipality columns, so one download
@@ -36,6 +35,17 @@ const enum Column {
   MunicipalityId = 12,
   MunicipalityName = 13
 }
+
+const REQUIRED_COLUMNS = {
+  [Column.StreetId]: 'streetid',
+  [Column.StreetName]: 'ulica_ime',
+  [Column.StreetType]: 'tip',
+  [Column.Retired]: 'retired',
+  [Column.SettlementId]: 'naselje_maticni_broj',
+  [Column.SettlementName]: 'naselje_ime',
+  [Column.MunicipalityId]: 'opstina_maticni_broj',
+  [Column.MunicipalityName]: 'opstina_ime'
+};
 
 interface Place {
   id: string;
@@ -102,7 +112,7 @@ async function download(into: string): Promise<string> {
 
   console.log('fetching the register (about 50 MB)');
 
-  const response = await fetch(DOWNLOAD_URL);
+  const response = await fetch(DOWNLOAD_URL, { signal: AbortSignal.timeout(180_000) });
 
   if (!response.ok) {
     throw new Error(`${response.status} ${response.statusText} from the register`);
@@ -110,13 +120,18 @@ async function download(into: string): Promise<string> {
 
   await writeFile(archive, Buffer.from(await response.arrayBuffer()));
 
-  try {
-    execFileSync('unzip', ['-q', '-o', archive, '-d', into]);
-  } catch {
-    throw new Error("`unzip` is needed to read the register's archive, and is not on PATH");
-  }
+  execFileSync('unzip', ['-q', archive, 'ulica.csv', '-d', into]);
 
   return join(into, 'ulica.csv');
+}
+
+async function previousCount(file: string): Promise<number> {
+  try {
+    return JSON.parse(await readFile(file, 'utf-8')).length;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return 0;
+    throw error;
+  }
 }
 
 async function read(source: string): Promise<void> {
@@ -129,12 +144,19 @@ async function read(source: string): Promise<void> {
     crlfDelay: Infinity
   });
 
-  let header = true;
+  let lineNumber = 0;
+  let columnCount = 0;
   let retired = 0;
 
   for await (const line of lines) {
-    if (header) {
-      header = false;
+    lineNumber += 1;
+
+    if (lineNumber === 1) {
+      const header = fields(line.replace(/^\uFEFF/, ''));
+      if (Object.entries(REQUIRED_COLUMNS).some(([index, name]) => header[Number(index)] !== name)) {
+        throw new Error('Unexpected columns in the RGZ CSV header');
+      }
+      columnCount = header.length;
       continue;
     }
 
@@ -143,6 +165,10 @@ async function read(source: string): Promise<void> {
     }
 
     const row = fields(line);
+
+    if (row.length !== columnCount) {
+      throw new Error(`Unexpected number of columns on RGZ CSV line ${lineNumber}`);
+    }
 
     // A retired street is one the register has withdrawn; it belongs to no address any
     // reader could give, so it is counted and dropped.
@@ -175,25 +201,30 @@ async function read(source: string): Promise<void> {
   const byName = (left: Place, right: Place) =>
     left.nameLatin.localeCompare(right.nameLatin, 'sr');
 
-  await mkdir(OUTPUT_DIRECTORY, { recursive: true });
-
-  await writeFile(
-    `${OUTPUT_DIRECTORY}/municipalities.json`,
-    `${JSON.stringify([...municipalities.values()].sort(byName), null, 2)}\n`
-  );
-
-  await writeFile(
-    `${OUTPUT_DIRECTORY}/settlements.json`,
-    `${JSON.stringify([...settlements.values()].sort(byName), null, 2)}\n`
-  );
-
   // The same shape as the other two, one level deeper: a street belongs to a settlement
   // the way a settlement belongs to a municipality. Written without indentation because
-  // it is ninety-six thousand rows and nobody reads it by eye.
-  await writeFile(
-    `${OUTPUT_DIRECTORY}/streets.json`,
-    `${JSON.stringify(streets.sort(byName))}\n`
-  );
+  // it contains tens of thousands of rows.
+  const datasets = [
+    { name: 'municipalities', rows: [...municipalities.values()], indent: 2 },
+    { name: 'settlements', rows: [...settlements.values()], indent: 2 },
+    { name: 'streets', rows: streets }
+  ];
+
+  // Check all three outputs before writing any. A valid CSV can still be a partial export.
+  for (const { name, rows } of datasets) {
+    const previous = await previousCount(join(OUTPUT_DIRECTORY, `${name}.json`));
+    if (rows.length === 0 || rows.length < previous * 0.9) {
+      throw new Error(`Incomplete RGZ export: ${rows.length} ${name}, previously ${previous}`);
+    }
+  }
+
+  await mkdir(OUTPUT_DIRECTORY, { recursive: true });
+  for (const { name, rows, indent } of datasets) {
+    await writeFile(
+      join(OUTPUT_DIRECTORY, `${name}.json`),
+      `${JSON.stringify(rows.sort(byName), null, indent)}\n`
+    );
+  }
 
   console.log(`municipalities ${municipalities.size}`);
   console.log(`settlements    ${settlements.size}`);
