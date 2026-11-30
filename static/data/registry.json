@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T07:10:57.770Z",
+  "generatedAt": "2026-11-30T08:10:51.495Z",
   "summary": {
     "date": "2026-11-30",
     "electricityOutages": 123,
-    "waterOutages": 10,
+    "waterOutages": 20,
     "affected": [
       {
         "id": "beograd",
@@ -16,6 +16,12 @@
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 7,
         "waterOutages": 9
+      },
+      {
+        "id": "nis",
+        "nameCyrillic": "Ниш",
+        "electricityOutages": 5,
+        "waterOutages": 10
       },
       {
         "id": "novi-sad",
@@ -32,12 +38,6 @@
       {
         "id": "kikinda",
         "nameCyrillic": "Кикинда",
-        "electricityOutages": 5,
-        "waterOutages": 0
-      },
-      {
-        "id": "nis",
-        "nameCyrillic": "Ниш",
         "electricityOutages": 5,
         "waterOutages": 0
       },
@@ -396,7 +396,7 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 103,
-      "waterOutages": 10
+      "waterOutages": 20
     }
   ],
   "providers": [
