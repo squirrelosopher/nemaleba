@@ -76,9 +76,9 @@ and [opendata.geosrbija.rs](https://opendata.geosrbija.rs), under the Serbian Op
 Licence. That licence permits reuse and redistribution, commercial or not, free of charge,
 and asks that the source be named — which is what this section is for. What is committed
 under `data/rgz/` is derived from it: names and identifiers, with the geometry removed.
-GitHub Actions refreshes this copy on the first day of each month at 02:23 UTC.
-The next regular site refresh publishes the updated street search on GitHub Pages.
-Run `npm run rgz` to fetch the register locally or `npm run rgz -- ulica.csv` to import an existing export.
+The register is refreshed manually each month while GitHub-hosted runners time out
+connecting to GeoSrbija. The next site refresh publishes the updated street search
+on GitHub Pages. See the [manual RGZ refresh guide](docs/rgz-manual-refresh.md).
 
 **The utilities themselves**, each named on every row that comes from it, and linked in
 the footer of the page it appears on:
