@@ -1,0 +1,30 @@
+name: Diagnose RGZ reachability
+
+on:
+  push:
+    branches: [codex/rgz-runner-download]
+    paths: [.github/workflows/rgz-probe.yml]
+
+permissions: {}
+
+jobs:
+  network:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 4
+    steps:
+      - name: Compare DNS and connection timing
+        shell: bash
+        run: |
+          dig +short download.geosrbija.rs A
+          dig +short download.geosrbija.rs AAAA
+          format='http=%{http_code} ip=%{remote_ip} dns=%{time_namelookup} tcp=%{time_connect} tls=%{time_appconnect} body=%{size_download}\n'
+          curl -sS -I --connect-timeout 12 --max-time 20 -w "$format" \
+            'https://data.gov.rs/sr/datasets/adresni-registar/' -o /dev/null || true
+          curl -4 -fsSL --connect-timeout 25 --max-time 90 -w "$format" \
+            'https://download.geosrbija.rs/download-api/opendata-proxy/export?category=ar&layer=ulica_ar&geometry=true&fileName=ulica_csv&format=csv' \
+            -o "$RUNNER_TEMP/ulica.zip"
+          unzip -t "$RUNNER_TEMP/ulica.zip" ulica.csv
