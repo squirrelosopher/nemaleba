@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T06:10:57.223Z",
+  "generatedAt": "2026-11-30T07:10:57.770Z",
   "summary": {
     "date": "2026-11-30",
     "electricityOutages": 123,
-    "waterOutages": 9,
+    "waterOutages": 10,
     "affected": [
       {
         "id": "beograd",
@@ -178,6 +178,12 @@
         "nameCyrillic": "Богатић",
         "electricityOutages": 1,
         "waterOutages": 0
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "brus",
@@ -390,7 +396,7 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 103,
-      "waterOutages": 9
+      "waterOutages": 10
     }
   ],
   "providers": [
