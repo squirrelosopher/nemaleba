@@ -373,6 +373,23 @@
       "reason": null,
       "note": "Због радова на санацији хаварије без воде ће до 16 сати бити Улица Киш Ернеа (од Јована Поповића до Футошког пута).",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-30-11-2026/"
+    },
+    {
+      "id": "714a8b9c5256",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-01",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Петроварадин: Божидара Аџије од пруге према Садовима"
+      ],
+      "reason": null,
+      "note": "Петроварадин: Божидара Аџије од пруге према Садовима",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [

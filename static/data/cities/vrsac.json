@@ -5,7 +5,90 @@
     "nameLatin": "Vršac",
     "branchCyrillic": "Панчево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "afc72847ef76",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-02",
+      "areaLabel": "Вршац",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Игманска 1-35",
+        "2А-38."
+      ],
+      "reason": null,
+      "note": "Игманска 1-35, 2А-38.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "cb3916dac2e2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-02",
+      "areaLabel": "Вршац",
+      "time": {
+        "start": "08:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "Војводе Книћанина 25-57",
+        "18-56",
+        "Цара Лазара 63."
+      ],
+      "reason": null,
+      "note": "Војводе Книћанина 25-57, 18-56, Цара Лазара 63.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "12fd702ef698",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-03",
+      "areaLabel": "Вршац",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Маргитска 2-34",
+        "11-23",
+        "3",
+        "Старине Новака 12-20",
+        "37-41",
+        "Војводе Путника 4-36",
+        "1-25",
+        "Дејана Бранкова 11",
+        "Боре Костића 2."
+      ],
+      "reason": null,
+      "note": "Маргитска 2-34, 11-23, 3, Старине Новака 12-20, 37-41, Војводе Путника 4-36, 1-25, Дејана Бранкова 11, Боре Костића 2.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "7178edc895b8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-03",
+      "areaLabel": "Вршац",
+      "time": {
+        "start": "11:15",
+        "end": "14:00"
+      },
+      "streets": [
+        "Маргитска 48-68",
+        "21-33",
+        "Јосипа Дебељака 2",
+        "Звездана 2А."
+      ],
+      "reason": null,
+      "note": "Маргитска 48-68, 21-33, Јосипа Дебељака 2, Звездана 2А.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-01",
