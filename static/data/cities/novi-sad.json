@@ -339,6 +339,23 @@
       "reason": null,
       "note": "Петроварадин ; Рељковићева 71 А, Крижанић Јураја 4",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "c09e322cd562",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "areaLabel": "Каћ",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица Моше Пијаде (од Радничке улице до Шумадијске улице)"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Моше Пијаде (од Радничке улице до Шумадијске улице) у Каћу.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-30-11-2026/"
     }
   ],
   "history": [
@@ -490,7 +507,7 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 11,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
