@@ -4,23 +4,28 @@ on:
   schedule:
     - cron: '23 2 1 * *'
   workflow_dispatch:
+    inputs:
+      archive_url:
+        description: Trusted HTTPS mirror of the official RGZ ZIP (optional)
+        type: string
+
+permissions:
+  contents: read
 
 concurrency:
-  group: refresh-rgz
+  group: refresh-rgz-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: write
+    outputs:
+      changed: ${{ steps.changes.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
-          fetch-depth: 0
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -28,17 +33,51 @@ jobs:
           cache: npm
 
       - run: npm ci
-      - run: npm run rgz
+      - name: Download and validate the RGZ archive
+        run: npm run rgz
+        env:
+          RGZ_ARCHIVE_URL: ${{ inputs.archive_url || vars.RGZ_ARCHIVE_URL }}
       - run: npm test
+
+      - name: Check for register changes
+        id: changes
+        run: |
+          if git diff --quiet -- data/rgz; then
+            echo 'RGZ address register unchanged'
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git diff --stat -- data/rgz
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && steps.changes.outputs.changed == 'true'
+        with:
+          name: rgz-register
+          path: data/rgz/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    if: github.ref == 'refs/heads/main' && needs.refresh.outputs.changed == 'true'
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: rgz-register
+          path: data/rgz/
 
       - name: Commit the updated register
         run: |
           git add data/rgz
-          if git diff --cached --quiet; then
-            echo 'RGZ address register unchanged'
-            exit 0
-          fi
-
           git config user.name 'nemaleba-bot'
           git config user.email 'bot@nemaleba.rs'
           git commit -m 'Refresh RGZ address register'

@@ -78,7 +78,14 @@ and asks that the source be named — which is what this section is for. What is
 under `data/rgz/` is derived from it: names and identifiers, with the geometry removed.
 GitHub Actions refreshes this copy on the first day of each month at 02:23 UTC.
 The next regular site refresh publishes the updated street search on GitHub Pages.
-Run `npm run rgz` to fetch the register locally or `npm run rgz -- ulica.csv` to import an existing export.
+Run `npm run rgz` (requires `curl` and `unzip`) to fetch the register locally or
+`npm run rgz -- ulica.csv` to import an existing export.
+
+If GitHub-hosted runners cannot connect to GeoSrbija, set the repository Actions variable
+`RGZ_ARCHIVE_URL` to a trusted HTTPS mirror that regularly republishes the official ZIP,
+preserving the timestamp of `ulica.csv` inside it. The importer rejects mirrored exports
+older than 21 days. To test a mirror, run **Refresh RGZ address register** on a feature
+branch and enter its URL in `archive_url`. Only runs on `main` can publish the register.
 
 **The utilities themselves**, each named on every row that comes from it, and linked in
 the footer of the page it appears on:

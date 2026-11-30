@@ -1,6 +1,6 @@
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createReadStream } from 'node:fs';
-import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
@@ -22,6 +22,7 @@ const OUTPUT_DIRECTORY = 'data/rgz';
 const DOWNLOAD_URL =
   'https://download.geosrbija.rs/download-api/opendata-proxy/export' +
   '?category=ar&layer=ulica_ar&geometry=true&fileName=ulica_csv&format=csv';
+const MAX_MIRROR_AGE_DAYS = 21;
 
 // 205 MB of the download is the WKT geometry of every street, thrown away on the way
 // through: the site draws no map, and what is kept is a tenth of the size.
@@ -109,20 +110,38 @@ function place(id: string, upperCaseName: string): Place {
 
 async function download(into: string): Promise<string> {
   const archive = join(into, 'ulica.zip');
+  const csv = join(into, 'ulica.csv');
+  const mirror = process.env.RGZ_ARCHIVE_URL;
+  const url = new URL(mirror || DOWNLOAD_URL);
 
-  console.log('fetching the register (about 50 MB)');
-
-  const response = await fetch(DOWNLOAD_URL, { signal: AbortSignal.timeout(180_000) });
-
-  if (!response.ok) {
-    throw new Error(`${response.status} ${response.statusText} from the register`);
+  if (url.protocol !== 'https:' || url.username || url.password) {
+    throw new Error('The RGZ archive URL must use HTTPS without embedded credentials');
   }
 
-  await writeFile(archive, Buffer.from(await response.arrayBuffer()));
+  console.log(`Fetching the RGZ register from ${url.hostname}`);
+  const transfer = spawnSync('curl', [
+    '--disable', '--fail', '--location', '--silent', '--show-error', '--globoff',
+    '--proto', '=https', '--proto-redir', '=https',
+    '--connect-timeout', '15', '--max-time', '100', '--retry', '2', '--retry-max-time', '150',
+    '--write-out', 'RGZ download: HTTP %{http_code}, TCP %{time_connect}s, TLS %{time_appconnect}s, %{size_download} bytes\n',
+    '--output', archive, '--url', url.href
+  ], { stdio: 'inherit' });
+  if (transfer.status !== 0) {
+    const reason = (transfer.error as NodeJS.ErrnoException | undefined)?.code ?? transfer.status ?? transfer.signal;
+    throw new Error(`RGZ download from ${url.hostname} failed (curl ${reason})`);
+  }
 
   execFileSync('unzip', ['-q', archive, 'ulica.csv', '-d', into]);
 
-  return join(into, 'ulica.csv');
+  if (mirror) {
+    const { mtime } = await stat(csv);
+    console.log(`Mirrored RGZ export timestamp: ${mtime.toISOString()}`);
+    if (Date.now() - mtime.getTime() > MAX_MIRROR_AGE_DAYS * 86_400_000) {
+      throw new Error(`Mirrored RGZ export is older than ${MAX_MIRROR_AGE_DAYS} days`);
+    }
+  }
+
+  return csv;
 }
 
 async function previousCount(file: string): Promise<number> {
