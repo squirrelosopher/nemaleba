@@ -7,159 +7,6 @@
   },
   "outages": [
     {
-      "id": "f6471219aa39",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Авалска"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Аеродром, ул. Авалска ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "e28076ce6ffe",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Белошевац",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Драгише Луковића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Белошевац, ул. Драгише Луковића ( од 08:00 до 12:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "64e9227217f4",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Ердоглија",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Даничићева"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Ердоглија, ул. Даничићева ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "e3c6965eb070",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Трмбас",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Велимира Милосављевића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Трмбас, ул. Велимира Милосављевића ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "0ea847762fec",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Бресница 3",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Ужичке републике"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Бресница 3, ул. Ужичке републике ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "1e0b1da0e4c5",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Мале Пчелице",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Старопланинска"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Мале Пчелице, ул. Старопланинска ( од 16:00 до 19:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "b781edb25258",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Пивара",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Мирјане Ковановић"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Пивара, ул. Мирјане Ковановић ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "7f91fc8718de",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "18:15",
-        "end": "16:00"
-      },
-      "streets": [
-        "Владимира Роловића – Белодримска"
-      ],
-      "reason": "поправка затварача",
-      "note": "Аеродром, ул. Владимира Роловића – Белодримска ( од 18:15 до 16:00 часова ), поправка затварача."
-    },
-    {
-      "id": "45742f775e00",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-23-11-2026/",
-      "areaLabel": "Денино брдо",
-      "time": {
-        "start": "18:15",
-        "end": "12:00"
-      },
-      "streets": [
-        "угао Франше Д Переа – Цветна"
-      ],
-      "reason": "поправка затварача",
-      "note": "Хаваријска искључења на дан 23.11.2026. \n \n Денино брдо, угао Франше Д Переа – Цветна ( од 18:15 до 12:00 часова ), поправка затварача."
-    },
-    {
       "id": "ac835e5b33d6",
       "utility": "water",
       "kind": "emergency",
@@ -1173,11 +1020,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-01",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-02",
       "electricityOutages": 0,
       "waterOutages": 8
@@ -1321,6 +1163,11 @@
       "date": "2026-11-30",
       "electricityOutages": 4,
       "waterOutages": 9
+    },
+    {
+      "date": "2026-12-01",
+      "electricityOutages": 3,
+      "waterOutages": 0
     }
   ]
 }

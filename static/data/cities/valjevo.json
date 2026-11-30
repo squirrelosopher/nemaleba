@@ -7,18 +7,6 @@
   },
   "outages": [
     {
-      "id": "21b2fa553317",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-23",
-      "areaLabel": "Ваљево",
-      "time": null,
-      "streets": [],
-      "reason": null,
-      "note": "Због квара на водоводној мрежи у улици Узун Мирковој, у понедељак, 23.11.2026. године, у периоду од 8:30 до 17х, без водоснабдевања ће бити потрошачи у Пантићевој улици од Хајдук Вељкове до Узун Миркове, Нушицевој улици од Пантићеве до Владике Николаја, насељу Миливоја Бјелице и насељу Збратимљени градови. \n Илустрација комбинованог затварача",
-      "sourceUrl": "https://vodovodva.co.rs/23112026-2/"
-    },
-    {
       "id": "67abc9b89d42",
       "utility": "water",
       "kind": "emergency",
@@ -94,11 +82,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-01",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-02",
       "electricityOutages": 0,
@@ -242,6 +225,11 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-01",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
