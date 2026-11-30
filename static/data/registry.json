@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-11-30T05:10:53.559Z",
+  "generatedAt": "2026-11-30T06:10:57.223Z",
   "summary": {
     "date": "2026-11-30",
     "electricityOutages": 123,
-    "waterOutages": 0,
+    "waterOutages": 9,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 20,
         "waterOutages": 0
+      },
+      {
+        "id": "kragujevac",
+        "nameCyrillic": "Крагујевац",
+        "electricityOutages": 7,
+        "waterOutages": 9
       },
       {
         "id": "novi-sad",
@@ -21,12 +27,6 @@
         "id": "subotica",
         "nameCyrillic": "Суботица",
         "electricityOutages": 8,
-        "waterOutages": 0
-      },
-      {
-        "id": "kragujevac",
-        "nameCyrillic": "Крагујевац",
-        "electricityOutages": 7,
         "waterOutages": 0
       },
       {
@@ -390,7 +390,7 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 103,
-      "waterOutages": 0
+      "waterOutages": 9
     }
   ],
   "providers": [

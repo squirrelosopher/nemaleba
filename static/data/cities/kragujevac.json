@@ -804,6 +804,23 @@
       "note": "Мала вага, ул. Кнеза Михајла ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
     },
     {
+      "id": "163cc34ba052",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Баточина",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Капетана Коче"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Баточина, ул. Капетана Коче ( од 08:00 до 12:00 часова ), поправка уличне линије."
+    },
+    {
       "id": "3e4296631602",
       "utility": "electricity",
       "kind": "planned",
@@ -819,6 +836,40 @@
       "reason": null,
       "note": "Вињишта",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "ef2b94c930b9",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Мале Пчелице",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Љубомира Јовановића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Мале Пчелице, ул. Љубомира Јовановића ( од 08:00 до 12:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "75fee80b4d71",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Станово",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Стеве Книћанина"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Хаваријска искључења на дан 30.11.2026. \n \n Станово, ул. Стеве Книћанина ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
     },
     {
       "id": "c1683295cbae",
@@ -887,6 +938,108 @@
       "reason": null,
       "note": "Банијских бригада, Бранка Миљковића, Далматинских бригада, Иве Андрића, Херцеговачких и Крајишких бригада, Поскурички пут, Симе Матавуља, Војвођанских бригада, Бихорска, Горњомилановачка, Мајевичка, Македонских бригада, Валентина Водника, Вршачка",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "8130f7409af6",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Баточина",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Железничка"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Баточина, ул. Железничка ( од 12:00 до 16:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "369cbd32a5f9",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Илина бода",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Бошка Бухе"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Илина бода, ул. Бошка Бухе ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "014688a6e97f",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Станово",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Марка Симовића"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Станово, ул. Марка Симовића ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "f9ea77cc3c4b",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Баточина",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Кнеза Михајила"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Баточина, ул. Кнеза Михајила ( од 16:00 до 19:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "003af05f92bb",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Вишњак",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Момчила Стефановића"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Вишњак, ул. Момчила Стефановића ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "1e6e18b3ba11",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-30",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-30-11-2026/",
+      "areaLabel": "Центар",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Битољска"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Центар, ул. Битољска ( од 16:00 до 19:00 часова ), поправка уличне линије."
     },
     {
       "id": "cb4afddb9624",
@@ -1096,7 +1249,7 @@
     {
       "date": "2026-11-30",
       "electricityOutages": 4,
-      "waterOutages": 0
+      "waterOutages": 9
     }
   ]
 }
