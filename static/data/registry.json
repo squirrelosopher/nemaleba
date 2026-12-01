@@ -1,20 +1,32 @@
 {
-  "generatedAt": "2026-12-01T06:11:06.264Z",
+  "generatedAt": "2026-12-01T07:11:02.255Z",
   "summary": {
     "date": "2026-12-01",
-    "electricityOutages": 66,
-    "waterOutages": 9,
+    "electricityOutages": 84,
+    "waterOutages": 10,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
-        "electricityOutages": 7,
+        "electricityOutages": 11,
         "waterOutages": 9
       },
       {
         "id": "cuprija",
         "nameCyrillic": "Ћуприја",
-        "electricityOutages": 8,
+        "electricityOutages": 9,
+        "waterOutages": 0
+      },
+      {
+        "id": "vrsac",
+        "nameCyrillic": "Вршац",
+        "electricityOutages": 6,
+        "waterOutages": 0
+      },
+      {
+        "id": "rekovac",
+        "nameCyrillic": "Рековац",
+        "electricityOutages": 5,
         "waterOutages": 0
       },
       {
@@ -24,44 +36,44 @@
         "waterOutages": 0
       },
       {
-        "id": "vrsac",
-        "nameCyrillic": "Вршац",
-        "electricityOutages": 4,
-        "waterOutages": 0
-      },
-      {
-        "id": "rekovac",
-        "nameCyrillic": "Рековац",
-        "electricityOutages": 4,
-        "waterOutages": 0
-      },
-      {
         "id": "golubac",
         "nameCyrillic": "Голубац",
-        "electricityOutages": 3,
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
         "id": "ivanjica",
         "nameCyrillic": "Ивањица",
-        "electricityOutages": 3,
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
         "id": "kursumlija",
         "nameCyrillic": "Куршумлија",
-        "electricityOutages": 3,
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
         "id": "prokuplje",
         "nameCyrillic": "Прокупље",
-        "electricityOutages": 3,
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
         "id": "smederevo",
         "nameCyrillic": "Смедерево",
+        "electricityOutages": 4,
+        "waterOutages": 0
+      },
+      {
+        "id": "sabac",
+        "nameCyrillic": "Шабац",
+        "electricityOutages": 4,
+        "waterOutages": 0
+      },
+      {
+        "id": "paracin",
+        "nameCyrillic": "Параћин",
         "electricityOutages": 3,
         "waterOutages": 0
       },
@@ -72,8 +84,20 @@
         "waterOutages": 0
       },
       {
+        "id": "bogatic",
+        "nameCyrillic": "Богатић",
+        "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
         "id": "vladimirci",
         "nameCyrillic": "Владимирци",
+        "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
+        "id": "gornji-milanovac",
+        "nameCyrillic": "Горњи Милановац",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -84,33 +108,15 @@
         "waterOutages": 0
       },
       {
-        "id": "paracin",
-        "nameCyrillic": "Параћин",
-        "electricityOutages": 2,
-        "waterOutages": 0
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 1,
+        "waterOutages": 1
       },
       {
         "id": "svilajnac",
         "nameCyrillic": "Свилајнац",
         "electricityOutages": 2,
-        "waterOutages": 0
-      },
-      {
-        "id": "sabac",
-        "nameCyrillic": "Шабац",
-        "electricityOutages": 2,
-        "waterOutages": 0
-      },
-      {
-        "id": "bogatic",
-        "nameCyrillic": "Богатић",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "gornji-milanovac",
-        "nameCyrillic": "Горњи Милановац",
-        "electricityOutages": 1,
         "waterOutages": 0
       },
       {
@@ -146,12 +152,6 @@
       {
         "id": "mionica",
         "nameCyrillic": "Мионица",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -318,7 +318,7 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 27,
-      "waterOutages": 9
+      "waterOutages": 10
     }
   ],
   "providers": [
