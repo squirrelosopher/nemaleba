@@ -5,7 +5,25 @@
     "nameLatin": "Subotica",
     "branchCyrillic": "Суботица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "772ef87c0537",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-04",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Келебија: на Мејкутском путу са околином."
+      ],
+      "reason": null,
+      "note": "Келебија: на Мејкутском путу са околином.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-02",
