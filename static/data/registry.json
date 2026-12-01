@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T07:11:02.255Z",
+  "generatedAt": "2026-12-01T08:10:57.669Z",
   "summary": {
     "date": "2026-12-01",
     "electricityOutages": 84,
-    "waterOutages": 10,
+    "waterOutages": 12,
     "affected": [
       {
         "id": "kragujevac",
@@ -72,6 +72,12 @@
         "waterOutages": 0
       },
       {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 1,
+        "waterOutages": 2
+      },
+      {
         "id": "paracin",
         "nameCyrillic": "Параћин",
         "electricityOutages": 3,
@@ -108,16 +114,16 @@
         "waterOutages": 0
       },
       {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
-        "electricityOutages": 1,
-        "waterOutages": 1
-      },
-      {
         "id": "svilajnac",
         "nameCyrillic": "Свилајнац",
         "electricityOutages": 2,
         "waterOutages": 0
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "zajecar",
@@ -318,7 +324,7 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 27,
-      "waterOutages": 10
+      "waterOutages": 12
     }
   ],
   "providers": [
@@ -1503,15 +1509,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-01T05:10:58.108Z",
-      "unavailableSince": "2026-12-01T06:11:06.264Z"
-    }
-  ]
+  "unavailable": []
 }

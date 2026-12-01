@@ -186,6 +186,23 @@
       "reason": null,
       "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Липарије и Торине у Лединцима.",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
+    },
+    {
+      "id": "4309308463fd",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-01",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "10:00"
+      },
+      "streets": [
+        "Булевар Михајла Пупина (бр"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 10 сати бити Булевар Михајла Пупина (бр.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
     }
   ],
   "history": [
@@ -337,7 +354,7 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
-      "waterOutages": 1
+      "waterOutages": 2
     }
   ]
 }
