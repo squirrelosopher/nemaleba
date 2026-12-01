@@ -1,8 +1,8 @@
 name: Refresh RGZ address register
 
+# Scheduled imports are paused while GeoSrbija is unreachable from GitHub runners.
+# See docs/rgz-manual-refresh.md for the monthly manual import.
 on:
-  schedule:
-    - cron: '23 2 1 * *'
   workflow_dispatch:
 
 concurrency:
