@@ -188,6 +188,23 @@
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
     },
     {
+      "id": "ea3f524439fc",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-01",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица Париске комуне"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Париске комуне.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
+    },
+    {
       "id": "c9bba40724e6",
       "utility": "water",
       "kind": "emergency",
@@ -371,7 +388,7 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
-      "waterOutages": 3
+      "waterOutages": 4
     }
   ]
 }
