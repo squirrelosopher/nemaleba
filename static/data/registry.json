@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:11:01.953Z",
+  "generatedAt": "2026-12-01T18:11:02.228Z",
   "summary": {
     "date": "2026-12-01",
     "electricityOutages": 92,
@@ -1527,5 +1527,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2026-12-01T16:11:01.953Z",
+      "unavailableSince": "2026-12-01T18:11:02.228Z"
+    }
+  ]
 }
