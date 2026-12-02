@@ -1,9 +1,8 @@
 name: Check live sources
 
 on:
-  schedule:
-    - cron: '37 7 * * *'
-  workflow_dispatch:
+  push:
+    branches: [codex/source-timeout-live-check]
 
 permissions:
   contents: read
