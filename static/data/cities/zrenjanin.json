@@ -7,81 +7,6 @@
   },
   "outages": [
     {
-      "id": "20432778bc26",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-24",
-      "areaLabel": "Банатски Деспотовац",
-      "time": {
-        "start": null,
-        "end": "17:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "БАНАТСКИ ДЕСПОТОВАЦ – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 17:30 часова.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-24-11-2026-godine/"
-    },
-    {
-      "id": "fd9f64c557a1",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-24",
-      "areaLabel": "Книћанин",
-      "time": {
-        "start": null,
-        "end": "11:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "КНИЋАНИН – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 11:30 часова.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-24-11-2026-godine/"
-    },
-    {
-      "id": "8a5947966b92",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-24",
-      "areaLabel": "Манастирска",
-      "time": {
-        "start": null,
-        "end": "13:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "МАНАСТИРСКА (ЗРЕЊАНИН) – санација квара на мрежи, прекид водоснабдевања до 13:30 часова",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-24-11-2026-godine/"
-    },
-    {
-      "id": "bd8bd52f3802",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-24",
-      "areaLabel": "Перлез",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ПЕРЛЕЗ – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 22:00 часова.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-24-11-2026-godine/"
-    },
-    {
-      "id": "a080275b1809",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-24",
-      "areaLabel": "Фаркаждин",
-      "time": {
-        "start": null,
-        "end": "14:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ФАРКАЖДИН – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 14:30 часова",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-24-11-2026-godine/"
-    },
-    {
       "id": "570892766c8b",
       "utility": "water",
       "kind": "emergency",
@@ -126,15 +51,10 @@
       ],
       "reason": null,
       "note": "Зрењанин: део Југ Богдана (од Ђуре Јакшића до Коче Коларове), део Саве Текелије (од Марка Орешковића до Тоше Јовановића)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 1,
@@ -278,6 +198,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

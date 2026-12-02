@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "4413d98f3bfa",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Владимирци",
-      "time": {
-        "start": "08:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈУ СЕЛА МЕСАРЦИ И СУВО СЕЛО"
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈУ СЕЛА МЕСАРЦИ И СУВО СЕЛО",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "26ecf7e3edc1",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,10 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ СЕЛА МЕСАРЦИ И СУВО СЕЛО",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -190,6 +168,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

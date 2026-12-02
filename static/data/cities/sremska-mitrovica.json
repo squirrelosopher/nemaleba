@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "03feccb97a23",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Сремска Митровица: Петра Прерадовића 69-121."
-      ],
-      "reason": null,
-      "note": "Сремска Митровица: Петра Прерадовића 69-121.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "fe78a9b90b26",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Стара Бингула: део насељеног места",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "02742a2daa0d",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "9edd4d122049",
@@ -72,7 +55,7 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "998611df282e",
@@ -89,15 +72,10 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -241,6 +219,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]

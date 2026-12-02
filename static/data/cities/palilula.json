@@ -5,31 +5,8 @@
     "nameLatin": "Palilula",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "c812d08adec3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Насеље СЛАНЦИ: ЋИЛИМАРСКА: 6,10-12, ИЗВОРСКА: 2-6,1-15,21-27, ЛОЛЕ РИБАРА: 2,8-24А,30-46,5-7,11А,15,45, МАРШАЛА ТИТА: ББ,2-42,50-52,1А-39, СЛАНАЧКИ ПУТ: 18А-18В,22,33-33Б,45-53Б"
-      ],
-      "reason": null,
-      "note": "Насеље СЛАНЦИ: ЋИЛИМАРСКА: 6,10-12, ИЗВОРСКА: 2-6,1-15,21-27, ЛОЛЕ РИБАРА: 2,8-24А,30-46,5-7,11А,15,45, МАРШАЛА ТИТА: ББ,2-42,50-52,1А-39, СЛАНАЧКИ ПУТ: 18А-18В,22,33-33Б,45-53Б,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

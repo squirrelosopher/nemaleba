@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "e801a7f26e6d",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Део села Грабовац"
-      ],
-      "reason": null,
-      "note": "Део села Грабовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "0bc9404e71ea",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,10 @@
       ],
       "reason": null,
       "note": "Део села Бобово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -189,6 +167,11 @@
     },
     {
       "date": "2026-12-01",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
       "electricityOutages": 1,
       "waterOutages": 0
     }

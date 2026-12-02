@@ -5,31 +5,8 @@
     "nameLatin": "Novi Beograd",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "89f4d2f6d7fb",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "БУЛЕВАР ЗОРАНА ЂИНЂИЋА : ББ,150А-150А"
-      ],
-      "reason": null,
-      "note": "БУЛЕВАР ЗОРАНА ЂИНЂИЋА : ББ,150А-150А,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

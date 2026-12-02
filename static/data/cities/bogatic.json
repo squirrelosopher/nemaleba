@@ -7,31 +7,6 @@
   },
   "outages": [
     {
-      "id": "2b222ca7e019",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-01",
-      "areaLabel": "Богатић",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈЕ ДЕО БОГАТИЋА ДРАЖЕ УЛАРЏИЋА",
-        "НИКОЛЕ БЕРИЋА",
-        "МОНАРХ",
-        "ПУТ ЗА СОВЉАК",
-        "ДРУГИ ДЕО УЛ. НЕБОЈШЕ ЈЕРКОВИЋА",
-        "СПАСОЈА ЈОКИЋА",
-        "ДРУГИ ДЕО МЛАЂЕ МИЛОШЕВИЋА",
-        "МАЧВАНСКА",
-        "МИКЕ МИТРОВИЋА."
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈЕ ДЕО БОГАТИЋА ДРАЖЕ УЛАРЏИЋА,НИКОЛЕ БЕРИЋА,МОНАРХ,ПУТ ЗА СОВЉАК,ДРУГИ ДЕО УЛ. НЕБОЈШЕ ЈЕРКОВИЋА, СПАСОЈА ЈОКИЋА, ДРУГИ ДЕО МЛАЂЕ МИЛОШЕВИЋА,МАЧВАНСКА,МИКЕ МИТРОВИЋА.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "1b2511c96ddd",
       "utility": "electricity",
       "kind": "planned",
@@ -46,15 +21,10 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈЕ СЕЛО МАЧВАНСКИ МЕТКОВИЋ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-03",
       "electricityOutages": 0,
@@ -198,6 +168,11 @@
     {
       "date": "2026-12-01",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-02",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
