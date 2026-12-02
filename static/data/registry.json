@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-12-02T08:10:59.496Z",
+  "generatedAt": "2026-12-02T09:10:59.870Z",
   "summary": {
     "date": "2026-12-02",
     "electricityOutages": 67,
-    "waterOutages": 11,
+    "waterOutages": 21,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 9,
         "waterOutages": 9
+      },
+      {
+        "id": "nis",
+        "nameCyrillic": "Ниш",
+        "electricityOutages": 0,
+        "waterOutages": 10
       },
       {
         "id": "vrsac",
@@ -312,7 +318,7 @@
     {
       "date": "2026-12-02",
       "electricityOutages": 28,
-      "waterOutages": 11
+      "waterOutages": 21
     }
   ],
   "providers": [
