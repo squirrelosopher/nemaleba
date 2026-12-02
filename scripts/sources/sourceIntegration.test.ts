@@ -6,8 +6,10 @@ import type { SourceHealth } from '../registry/sourceHealth';
 import { BvkBeogradSource } from './bvkBeograd';
 import { checkSource } from './checkSource';
 import { collectFrom } from './collectSource';
+import { JkpGornjiMilanovacSource } from './jkpGornjiMilanovac';
 import { NaissusNisSource } from './naissusNis';
 import { SOURCES } from './outageSources';
+import { VodovodCacakSource } from './vodovodCacak';
 import { VodovodLeskovacSource } from './vodovodLeskovac';
 import { VodovodPozarevacSource } from './vodovodPozarevac';
 
@@ -23,17 +25,15 @@ function host(url: string): string {
 }
 
 function useFetch(reply: (url: string) => Response) {
-  // Let the client take its real retry path without waiting for the backoff.
-  vi.stubGlobal('setTimeout', (callback: () => void) => {
-    queueMicrotask(callback);
-    return 0;
-  });
   const fetcher = vi.fn(async (url: string) => reply(url));
   vi.stubGlobal('fetch', fetcher);
   return fetcher;
 }
 
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
 
 describe('source adapters with captured HTTP responses', () => {
   it.each(adapterCases)('$id requests and parses its feeds', async ({ source }) => {
@@ -64,7 +64,7 @@ describe('source adapters with captured HTTP responses', () => {
 
 describe('live diagnostics with simulated upstream responses', () => {
   it('includes the underlying network error code in the diagnostic details', async () => {
-    useFetch(() => {
+    const fetcher = useFetch(() => {
       const cause = Object.assign(new Error('socket closed'), { code: 'ECONNRESET' });
       throw new TypeError('fetch failed', { cause });
     });
@@ -74,15 +74,65 @@ describe('live diagnostics with simulated upstream responses', () => {
       entries: 0,
       details: [expect.stringContaining('fetch failed (ECONNRESET)')]
     });
+    expect(fetcher).toHaveBeenCalledTimes(1);
+  });
+
+  it.each([new JkpGornjiMilanovacSource(), new VodovodCacakSource()])(
+    '$id retries a connection timeout and parses the response',
+    async (source) => {
+      const fetcher = useFetch((url) => new Response(bodies.get(url)));
+      fetcher.mockRejectedValueOnce(new TypeError('fetch failed', {
+        cause: { code: 'UND_ERR_CONNECT_TIMEOUT' }
+      }));
+
+      const result = await checkSource(source, {});
+
+      expect(result.status).toBe('readable');
+      expect(result.entries).toBeGreaterThan(0);
+      expect(fetcher).toHaveBeenCalledTimes(2);
+      expect(fetcher.mock.calls[1][0]).toBe(fetcher.mock.calls[0][0]);
+    }
+  );
+
+  it('reports an unreadable feed after two connection timeouts', async () => {
+    const fetcher = useFetch(() => {
+      throw new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } });
+    });
+
+    await expect(checkSource(new JkpGornjiMilanovacSource(), {})).resolves.toMatchObject({
+      status: 'unreadable feed',
+      details: [expect.stringContaining('fetch failed (UND_ERR_CONNECT_TIMEOUT)')]
+    });
+    expect(fetcher).toHaveBeenCalledTimes(2);
+  });
+
+  it('gives the retry a fresh deadline after the first attempt is aborted', async () => {
+    vi.useFakeTimers();
+    const fetcher = vi.fn<typeof fetch>()
+      .mockImplementationOnce(async (_url, options) => new Promise<Response>((_, reject) => {
+        const signal = options?.signal;
+        signal?.addEventListener('abort', () => reject(signal.reason), { once: true });
+      }))
+      .mockResolvedValueOnce(Response.json([]));
+    vi.stubGlobal('fetch', fetcher);
+
+    const result = checkSource(new JkpGornjiMilanovacSource(), {});
+    await vi.advanceTimersByTimeAsync(30_000);
+
+    await expect(result).resolves.toMatchObject({ status: 'readable, no rows' });
+    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(fetcher.mock.calls[0][1]?.signal?.aborted).toBe(true);
+    expect(fetcher.mock.calls[1][1]?.signal?.aborted).toBe(false);
   });
 
   it.each([new VodovodLeskovacSource(), new VodovodPozarevacSource()])(
     '$id reports an HTTP failure instead of a quiet day',
     async (source) => {
-      useFetch(() => new Response(null, { status: 503 }));
+      const fetcher = useFetch(() => new Response(null, { status: 503 }));
       await expect(checkSource(source, {})).resolves.toMatchObject({
         status: 'unreadable feed', entries: 0
       });
+      expect(fetcher).toHaveBeenCalledTimes(1);
     }
   );
 
