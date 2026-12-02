@@ -190,6 +190,23 @@
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
     },
     {
+      "id": "d6995c5fffd1",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-02",
+      "areaLabel": "Сремским Карловцима",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Виноградарска улица"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Виноградарска улица у Сремским Карловцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-2-12-2026/"
+    },
+    {
       "id": "3119d8a6164e",
       "utility": "water",
       "kind": "emergency",
@@ -205,6 +222,23 @@
       "reason": null,
       "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Прерадовићева и околне улице у Сремским Карловцима.",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-2-12-2026/"
+    },
+    {
+      "id": "7af87651d629",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-03",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "улице Пионирска и Булевар Михајла Пупина (бр"
+      ],
+      "reason": null,
+      "note": "Због планираних радова на водоводној мрежи без воде ће од 8 до 16 сати бити улице Пионирска и Булевар Михајла Пупина (бр.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-cetvrtak-3-12-2026/"
     },
     {
       "id": "6ff58d0be32c",
@@ -373,7 +407,7 @@
     {
       "date": "2026-12-02",
       "electricityOutages": 0,
-      "waterOutages": 1
+      "waterOutages": 2
     }
   ]
 }
