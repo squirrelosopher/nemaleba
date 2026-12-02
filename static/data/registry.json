@@ -1,26 +1,38 @@
 {
-  "generatedAt": "2026-12-02T12:11:00.064Z",
+  "generatedAt": "2026-12-02T14:10:59.579Z",
   "summary": {
     "date": "2026-12-02",
-    "electricityOutages": 67,
-    "waterOutages": 25,
+    "electricityOutages": 78,
+    "waterOutages": 26,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
-        "electricityOutages": 9,
+        "electricityOutages": 10,
         "waterOutages": 9
       },
       {
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 0,
-        "waterOutages": 11
+        "waterOutages": 12
       },
       {
         "id": "vrsac",
         "nameCyrillic": "Вршац",
         "electricityOutages": 6,
+        "waterOutages": 0
+      },
+      {
+        "id": "rekovac",
+        "nameCyrillic": "Рековац",
+        "electricityOutages": 6,
+        "waterOutages": 0
+      },
+      {
+        "id": "vrnjacka-banja",
+        "nameCyrillic": "Врњачка Бања",
+        "electricityOutages": 5,
         "waterOutages": 0
       },
       {
@@ -40,12 +52,6 @@
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 1,
         "waterOutages": 3
-      },
-      {
-        "id": "rekovac",
-        "nameCyrillic": "Рековац",
-        "electricityOutages": 4,
-        "waterOutages": 0
       },
       {
         "id": "sabac",
@@ -120,8 +126,20 @@
         "waterOutages": 1
       },
       {
+        "id": "bujanovac",
+        "nameCyrillic": "Бујановац",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
         "id": "vladimirci",
         "nameCyrillic": "Владимирци",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
+        "id": "vladicin-han",
+        "nameCyrillic": "Владичин Хан",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -152,6 +170,12 @@
       {
         "id": "loznica",
         "nameCyrillic": "Лозница",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
+        "id": "nova-varos",
+        "nameCyrillic": "Нова Варош",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -324,7 +348,7 @@
     {
       "date": "2026-12-02",
       "electricityOutages": 28,
-      "waterOutages": 24
+      "waterOutages": 25
     }
   ],
   "providers": [
@@ -1509,15 +1533,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-02T10:10:56.808Z",
-      "unavailableSince": "2026-12-02T12:11:00.064Z"
-    }
-  ]
+  "unavailable": []
 }

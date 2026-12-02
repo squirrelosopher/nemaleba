@@ -5,7 +5,25 @@
     "nameLatin": "Bujanovac",
     "branchCyrillic": "Врање"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "ad086371974e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-03",
+      "areaLabel": "Бујановац",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "комплетно подручје Самољица"
+      ],
+      "reason": null,
+      "note": "комплетно подручје Самољица",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-03",

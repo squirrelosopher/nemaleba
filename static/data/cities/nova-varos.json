@@ -5,7 +5,32 @@
     "nameLatin": "Nova Varoš",
     "branchCyrillic": "Ужице"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "d2cd7faa5df5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-03",
+      "areaLabel": "Нова Варош",
+      "time": {
+        "start": "11:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "\"Сеоска подручја",
+        "Комарана",
+        "Гујаничке мале",
+        "Вршевина",
+        "МЗ Божетићи",
+        "Љепојевићи",
+        "Тисовица",
+        "Штитково и Божетићко Трудово.\r\n\r\n\""
+      ],
+      "reason": null,
+      "note": "\"Сеоска подручја , Комарана, Гујаничке мале, Вршевина, МЗ Божетићи, Љепојевићи, Тисовица,Штитково и Божетићко Трудово.\r\n\r\n\"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-03",
