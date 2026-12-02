@@ -5,7 +5,23 @@
     "nameLatin": "Pančevo",
     "branchCyrillic": "Панчево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "7b2a4455b18d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-02",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "11:15",
+        "end": null
+      },
+      "streets": [],
+      "reason": null,
+      "note": "Због хаварије на водоводној мрежи, данас у 11.15 часова, без воде је остао део Улице Oслобођења, на потезу од Улице Јосифа Маринковића до Улице кнеза Михаила Обреновића.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/02/2-12-2026/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-03",
@@ -155,7 +171,7 @@
     {
       "date": "2026-12-02",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
