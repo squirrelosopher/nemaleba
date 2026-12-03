@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T09:10:47.346Z",
+  "generatedAt": "2026-12-03T10:10:49.075Z",
   "summary": {
     "date": "2026-12-03",
     "electricityOutages": 54,
-    "waterOutages": 19,
+    "waterOutages": 20,
     "affected": [
       {
         "id": "kragujevac",
@@ -154,6 +154,12 @@
         "nameCyrillic": "Нова Варош",
         "electricityOutages": 1,
         "waterOutages": 0
+      },
+      {
+        "id": "pancevo",
+        "nameCyrillic": "Панчево",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "smederevo",
@@ -318,7 +324,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 22,
-      "waterOutages": 19
+      "waterOutages": 20
     }
   ],
   "providers": [
@@ -1504,6 +1510,15 @@
     }
   ],
   "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2026-12-03T09:10:47.346Z",
+      "unavailableSince": "2026-12-03T10:10:49.075Z"
+    },
     {
       "providerId": "jkp-vodovod-cacak",
       "utility": "water",
