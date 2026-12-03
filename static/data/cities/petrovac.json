@@ -7,27 +7,27 @@
   },
   "outages": [
     {
-      "id": "eeb6729d2668",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-02",
-      "areaLabel": "Петровац",
-      "time": {
-        "start": "07:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)"
-      ],
-      "reason": null,
-      "note": "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "ac6c42396040",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-05",
+      "areaLabel": "Петровац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "засеоци у Мелници: Дражилоње, Гршљана и Црвени Брег, Витовница, Мелница, Кладурово, Кладурово Велика Претржа, Брезовица"
+      ],
+      "reason": null,
+      "note": "засеоци у Мелници: Дражилоње, Гршљана и Црвени Брег, Витовница, Мелница, Кладурово, Кладурово Велика Претржа, Брезовица",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "351338247b2b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-06",
       "areaLabel": "Петровац",
       "time": {
         "start": "08:00",

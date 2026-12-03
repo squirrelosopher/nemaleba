@@ -1,20 +1,26 @@
 {
-  "generatedAt": "2026-12-03T06:10:51.277Z",
+  "generatedAt": "2026-12-03T07:10:50.100Z",
   "summary": {
     "date": "2026-12-03",
-    "electricityOutages": 52,
-    "waterOutages": 1,
+    "electricityOutages": 54,
+    "waterOutages": 9,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 8,
-        "waterOutages": 0
+        "waterOutages": 8
       },
       {
         "id": "vrnjacka-banja",
         "nameCyrillic": "Врњачка Бања",
         "electricityOutages": 5,
+        "waterOutages": 0
+      },
+      {
+        "id": "beograd",
+        "nameCyrillic": "Београд",
+        "electricityOutages": 4,
         "waterOutages": 0
       },
       {
@@ -27,12 +33,6 @@
         "id": "rekovac",
         "nameCyrillic": "Рековац",
         "electricityOutages": 4,
-        "waterOutages": 0
-      },
-      {
-        "id": "beograd",
-        "nameCyrillic": "Београд",
-        "electricityOutages": 3,
         "waterOutages": 0
       },
       {
@@ -62,6 +62,12 @@
       {
         "id": "paracin",
         "nameCyrillic": "Параћин",
+        "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
+        "id": "petrovac",
+        "nameCyrillic": "Петровац",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -134,12 +140,6 @@
       {
         "id": "nova-varos",
         "nameCyrillic": "Нова Варош",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "petrovac",
-        "nameCyrillic": "Петровац",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -306,7 +306,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 22,
-      "waterOutages": 1
+      "waterOutages": 9
     }
   ],
   "providers": [
