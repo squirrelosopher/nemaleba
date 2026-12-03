@@ -24,6 +24,25 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "7957573d6edb",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-03",
+      "areaLabel": "Сремска Митровица",
+      "time": null,
+      "streets": [
+        "Паланка (од Камените ћуприје до Станице саобраћајне полиције)",
+        "у Улици Румски друм",
+        "као",
+        "насељима Камењар",
+        "25. мај",
+        "Шашинци"
+      ],
+      "reason": null,
+      "note": "У току је хитна интервенција на водоводној мрежи у Улици Мирослава Антића у Насељу 25. мај, због које су без воде или у режиму умањеног притиска остали потрошачи у делу Улице Паланка (од Камените ћуприје до Станице саобраћајне полиције), у Улици Румски друм, као и насељима Камењар, 25. мај и Шашинци.",
+      "sourceUrl": "https://vodovodsm.rs/strana/10227"
+    },
+    {
       "id": "998611df282e",
       "utility": "electricity",
       "kind": "planned",
@@ -190,7 +209,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

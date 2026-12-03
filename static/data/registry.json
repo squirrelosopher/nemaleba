@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T08:10:42.173Z",
+  "generatedAt": "2026-12-03T09:10:47.346Z",
   "summary": {
     "date": "2026-12-03",
     "electricityOutages": 54,
-    "waterOutages": 18,
+    "waterOutages": 19,
     "affected": [
       {
         "id": "kragujevac",
@@ -48,6 +48,12 @@
         "waterOutages": 2
       },
       {
+        "id": "sremska-mitrovica",
+        "nameCyrillic": "Сремска Митровица",
+        "electricityOutages": 2,
+        "waterOutages": 1
+      },
+      {
         "id": "golubac",
         "nameCyrillic": "Голубац",
         "electricityOutages": 2,
@@ -80,12 +86,6 @@
       {
         "id": "prokuplje",
         "nameCyrillic": "Прокупље",
-        "electricityOutages": 2,
-        "waterOutages": 0
-      },
-      {
-        "id": "sremska-mitrovica",
-        "nameCyrillic": "Сремска Митровица",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -318,7 +318,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 22,
-      "waterOutages": 18
+      "waterOutages": 19
     }
   ],
   "providers": [
@@ -1503,5 +1503,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-03T08:10:42.173Z",
+      "unavailableSince": "2026-12-03T09:10:47.346Z"
+    }
+  ]
 }
