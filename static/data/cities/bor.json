@@ -77,6 +77,21 @@
       "reason": "Санација кварова на водоводној мрежи",
       "note": "Улица Ђуре Ђаковића Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-sreda-02-12-2026-god/"
+    },
+    {
+      "id": "d67491ca4d2c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-03",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Његошева улица",
+        "Улица Брковића Црног"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Његошева улица Улица Брковића Црног Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-cetvrtak-03-12-2026-god/"
     }
   ],
   "history": [
@@ -228,7 +243,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-12-03T07:10:50.100Z",
+  "generatedAt": "2026-12-03T08:10:42.173Z",
   "summary": {
     "date": "2026-12-03",
     "electricityOutages": 54,
-    "waterOutages": 9,
+    "waterOutages": 18,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 8,
         "waterOutages": 8
+      },
+      {
+        "id": "nis",
+        "nameCyrillic": "Ниш",
+        "electricityOutages": 0,
+        "waterOutages": 7
       },
       {
         "id": "vrnjacka-banja",
@@ -36,6 +42,12 @@
         "waterOutages": 0
       },
       {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 1,
+        "waterOutages": 2
+      },
+      {
         "id": "golubac",
         "nameCyrillic": "Голубац",
         "electricityOutages": 2,
@@ -52,12 +64,6 @@
         "nameCyrillic": "Куршумлија",
         "electricityOutages": 2,
         "waterOutages": 0
-      },
-      {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
-        "electricityOutages": 1,
-        "waterOutages": 1
       },
       {
         "id": "paracin",
@@ -100,6 +106,12 @@
         "nameCyrillic": "Богатић",
         "electricityOutages": 1,
         "waterOutages": 0
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "bujanovac",
@@ -306,7 +318,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 22,
-      "waterOutages": 9
+      "waterOutages": 18
     }
   ],
   "providers": [
@@ -1491,24 +1503,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-03T05:10:43.949Z",
-      "unavailableSince": "2026-12-03T06:10:51.277Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-03T05:10:43.949Z",
-      "unavailableSince": "2026-12-03T06:10:51.277Z"
-    }
-  ]
+  "unavailable": []
 }
