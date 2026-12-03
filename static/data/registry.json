@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T03:10:56.418Z",
+  "generatedAt": "2026-12-03T04:10:37.491Z",
   "summary": {
     "date": "2026-12-03",
     "electricityOutages": 52,
-    "waterOutages": 0,
+    "waterOutages": 1,
     "affected": [
       {
         "id": "kragujevac",
@@ -52,6 +52,12 @@
         "nameCyrillic": "Куршумлија",
         "electricityOutages": 2,
         "waterOutages": 0
+      },
+      {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 1,
+        "waterOutages": 1
       },
       {
         "id": "paracin",
@@ -128,12 +134,6 @@
       {
         "id": "nova-varos",
         "nameCyrillic": "Нова Варош",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -306,7 +306,7 @@
     {
       "date": "2026-12-03",
       "electricityOutages": 22,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ],
   "providers": [
@@ -1491,33 +1491,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-vik-novi-sad",
-      "utility": "water",
-      "cityIds": [
-        "novi-sad"
-      ],
-      "lastReadAt": "2026-12-03T02:06:45.036Z",
-      "unavailableSince": "2026-12-03T03:10:56.418Z"
-    },
-    {
-      "providerId": "jkp-vodovod-pozarevac",
-      "utility": "water",
-      "cityIds": [
-        "pozarevac"
-      ],
-      "lastReadAt": "2026-12-03T02:06:45.036Z",
-      "unavailableSince": "2026-12-03T03:10:56.418Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-02T20:10:37.587Z",
-      "unavailableSince": "2026-12-03T02:06:45.036Z"
-    }
-  ]
+  "unavailable": []
 }
