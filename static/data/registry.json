@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T14:10:37.087Z",
+  "generatedAt": "2026-12-03T16:10:36.598Z",
   "summary": {
     "date": "2026-12-03",
-    "electricityOutages": 60,
+    "electricityOutages": 62,
     "waterOutages": 21,
     "affected": [
       {
@@ -16,6 +16,12 @@
         "nameCyrillic": "Ниш",
         "electricityOutages": 3,
         "waterOutages": 7
+      },
+      {
+        "id": "beograd",
+        "nameCyrillic": "Београд",
+        "electricityOutages": 5,
+        "waterOutages": 0
       },
       {
         "id": "vrnjacka-banja",
@@ -46,12 +52,6 @@
         "nameCyrillic": "Сремска Митровица",
         "electricityOutages": 3,
         "waterOutages": 1
-      },
-      {
-        "id": "beograd",
-        "nameCyrillic": "Београд",
-        "electricityOutages": 3,
-        "waterOutages": 0
       },
       {
         "id": "bujanovac",
