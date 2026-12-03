@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T12:30:02.153Z",
+  "generatedAt": "2026-12-03T14:10:37.087Z",
   "summary": {
     "date": "2026-12-03",
-    "electricityOutages": 53,
+    "electricityOutages": 60,
     "waterOutages": 21,
     "affected": [
       {
@@ -14,7 +14,7 @@
       {
         "id": "nis",
         "nameCyrillic": "Ниш",
-        "electricityOutages": 0,
+        "electricityOutages": 3,
         "waterOutages": 7
       },
       {
@@ -42,16 +42,28 @@
         "waterOutages": 0
       },
       {
+        "id": "sremska-mitrovica",
+        "nameCyrillic": "Сремска Митровица",
+        "electricityOutages": 3,
+        "waterOutages": 1
+      },
+      {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 3,
         "waterOutages": 0
       },
       {
-        "id": "sremska-mitrovica",
-        "nameCyrillic": "Сремска Митровица",
+        "id": "bujanovac",
+        "nameCyrillic": "Бујановац",
         "electricityOutages": 2,
-        "waterOutages": 1
+        "waterOutages": 0
+      },
+      {
+        "id": "vladicin-han",
+        "nameCyrillic": "Владичин Хан",
+        "electricityOutages": 2,
+        "waterOutages": 0
       },
       {
         "id": "golubac",
@@ -114,20 +126,8 @@
         "waterOutages": 1
       },
       {
-        "id": "bujanovac",
-        "nameCyrillic": "Бујановац",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
         "id": "vladimirci",
         "nameCyrillic": "Владимирци",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "vladicin-han",
-        "nameCyrillic": "Владичин Хан",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -140,6 +140,12 @@
       {
         "id": "jagodina",
         "nameCyrillic": "Јагодина",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
+        "id": "kikinda",
+        "nameCyrillic": "Кикинда",
         "electricityOutages": 1,
         "waterOutages": 0
       },
