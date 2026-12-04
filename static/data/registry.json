@@ -1,20 +1,26 @@
 {
-  "generatedAt": "2026-12-04T06:10:34.288Z",
+  "generatedAt": "2026-12-04T07:10:49.371Z",
   "summary": {
     "date": "2026-12-04",
-    "electricityOutages": 40,
+    "electricityOutages": 57,
     "waterOutages": 9,
     "affected": [
       {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
-        "electricityOutages": 6,
+        "electricityOutages": 8,
         "waterOutages": 9
       },
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
-        "electricityOutages": 5,
+        "electricityOutages": 11,
+        "waterOutages": 0
+      },
+      {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 8,
         "waterOutages": 0
       },
       {
@@ -96,6 +102,12 @@
         "waterOutages": 0
       },
       {
+        "id": "jagodina",
+        "nameCyrillic": "Јагодина",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
         "id": "kikinda",
         "nameCyrillic": "Кикинда",
         "electricityOutages": 1,
@@ -108,12 +120,6 @@
         "waterOutages": 0
       },
       {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
         "id": "paracin",
         "nameCyrillic": "Параћин",
         "electricityOutages": 1,
@@ -122,6 +128,12 @@
       {
         "id": "prokuplje",
         "nameCyrillic": "Прокупље",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
+        "id": "svilajnac",
+        "nameCyrillic": "Свилајнац",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -1479,5 +1491,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-04T06:10:34.288Z",
+      "unavailableSince": "2026-12-04T07:10:49.371Z"
+    }
+  ]
 }

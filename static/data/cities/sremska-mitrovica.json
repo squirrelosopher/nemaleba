@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "9edd4d122049",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-03",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б"
-      ],
-      "reason": null,
-      "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "7957573d6edb",
       "utility": "water",
       "kind": "emergency",
@@ -57,7 +40,7 @@
       ],
       "reason": null,
       "note": "Стара Бингула: Део насељеног места",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "998611df282e",
@@ -74,7 +57,7 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [

@@ -5,7 +5,25 @@
     "nameLatin": "Zemun",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "075111ca8c36",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-07",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "08:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "РАДЕ КОНЧАРА: 18-34А,46-50,62-64,19-35,49-49,61, ЗАГОРСКА: 9-13В"
+      ],
+      "reason": null,
+      "note": "РАДЕ КОНЧАРА: 18-34А,46-50,62-64,19-35,49-49,61, ЗАГОРСКА: 9-13В,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-05",

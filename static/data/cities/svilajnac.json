@@ -5,7 +5,25 @@
     "nameLatin": "Svilajnac",
     "branchCyrillic": "Јагодина"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "85b8cd9b7589",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-07",
+      "areaLabel": "Свилајнац",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Део села Грабовац"
+      ],
+      "reason": null,
+      "note": "Део села Грабовац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-05",
