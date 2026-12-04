@@ -5,7 +5,22 @@
     "nameLatin": "Ruma",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "0f7de7e934df",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-11-27",
+      "areaLabel": "Рума",
+      "time": null,
+      "streets": [
+        "ЈНА"
+      ],
+      "reason": null,
+      "note": "Тренутно је у току санација квара на водоводној мрежи у улици ЈНА у Руми.",
+      "sourceUrl": "https://www.vodovod-ruma.co.rs/obavestenja/obavestenje-ruma-92/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-05",
