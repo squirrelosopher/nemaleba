@@ -5,7 +5,26 @@
     "nameLatin": "Požarevac",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "4e8fb5a4d366",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-07",
+      "areaLabel": "Пожаревац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "део око ауто центра ''Топлица'' и ресторана ''Витез'' део Меминца код игралишта око улице Љубљанска",
+        "део Лучичког пута код стоваришта Керамика"
+      ],
+      "reason": null,
+      "note": "део око ауто центра ''Топлица'' и ресторана ''Витез'' део Меминца код игралишта око улице Љубљанска, део Лучичког пута код стоваришта Керамика",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-05",
