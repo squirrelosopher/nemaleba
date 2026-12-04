@@ -277,6 +277,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "cec7fa1f59ea",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-04",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Булевар кнеза Милоша (непарна страна)"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Булевар кнеза Милоша (непарна страна).",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-4-12-2026/"
+    },
+    {
       "id": "61389ffd4c64",
       "utility": "electricity",
       "kind": "planned",
@@ -554,7 +571,7 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
