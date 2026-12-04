@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T07:10:49.371Z",
+  "generatedAt": "2026-12-04T08:11:27.300Z",
   "summary": {
     "date": "2026-12-04",
     "electricityOutages": 57,
-    "waterOutages": 9,
+    "waterOutages": 16,
     "affected": [
       {
         "id": "kragujevac",
@@ -18,15 +18,15 @@
         "waterOutages": 0
       },
       {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
-        "electricityOutages": 8,
-        "waterOutages": 0
-      },
-      {
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 3,
+        "waterOutages": 6
+      },
+      {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 8,
         "waterOutages": 0
       },
       {
@@ -70,6 +70,12 @@
         "nameCyrillic": "Богатић",
         "electricityOutages": 1,
         "waterOutages": 0
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "bujanovac",
@@ -306,7 +312,7 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 33,
-      "waterOutages": 9
+      "waterOutages": 16
     }
   ],
   "providers": [
