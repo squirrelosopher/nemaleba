@@ -7,29 +7,24 @@
   },
   "outages": [
     {
-      "id": "772ef87c0537",
+      "id": "44a9d4ec51a4",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "areaLabel": "Суботица",
       "time": {
-        "start": "09:00",
-        "end": "13:00"
+        "start": "10:00",
+        "end": "11:00"
       },
       "streets": [
-        "Келебија: на Мејкутском путу са околином."
+        "Суботица: Стевана Филиповића (између Петра Свачића и Антуна Михановића) и почетак Луке Перковића са околином."
       ],
       "reason": null,
-      "note": "Келебија: на Мејкутском путу са околином.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+      "note": "Суботица: Стевана Филиповића (између Петра Свачића и Антуна Михановића) и почетак Луке Перковића са околином.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 4,
@@ -173,6 +168,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

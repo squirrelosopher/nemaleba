@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "47b14000bb01",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Владичин Хан",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "комплетно подручје Ружиће -Козница"
-      ],
-      "reason": null,
-      "note": "комплетно подручје Ружиће -Козница",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "555da5c5a092",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,10 @@
       ],
       "reason": null,
       "note": "комплетно подручје Ружиће -Козница",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -190,6 +168,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

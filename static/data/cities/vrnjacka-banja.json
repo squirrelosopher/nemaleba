@@ -5,51 +5,8 @@
     "nameLatin": "Vrnjačka Banja",
     "branchCyrillic": "Краљево"
   },
-  "outages": [
-    {
-      "id": "776d7bf8563e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Врњачка Бања",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Делови насеља Врњци испод школе око Дреашковића и Степића а Лозна и Руђинци испод пруге два пута по пола сата за време трајања манипулација."
-      ],
-      "reason": null,
-      "note": "Делови насеља Врњци испод школе око Дреашковића и Степића а Лозна и Руђинци испод пруге два пута по пола сата за време трајања манипулација.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "710c5d19220b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Врњачка Бања",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Потрошачи који се напајају из ТС Меркур",
-        "ТЈ.потрошачи у ул. Цара Душана",
-        "око старог Меркура",
-        "Црква у парку"
-      ],
-      "reason": null,
-      "note": "Потрошачи који се напајају из ТС Меркур,ТЈ.потрошачи у ул. Цара Душана,око старог Меркура,Црква у парку",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -193,6 +150,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

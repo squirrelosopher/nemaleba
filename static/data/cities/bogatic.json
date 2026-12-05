@@ -5,31 +5,8 @@
     "nameLatin": "Bogatić",
     "branchCyrillic": "Шабац"
   },
-  "outages": [
-    {
-      "id": "1b2511c96ddd",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Богатић",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈЕ СЕЛО МАЧВАНСКИ МЕТКОВИЋ"
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈЕ СЕЛО МАЧВАНСКИ МЕТКОВИЋ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

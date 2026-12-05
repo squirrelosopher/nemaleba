@@ -5,13 +5,27 @@
     "nameLatin": "Sremski Karlovci",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
+      "id": "bdaf665db9a0",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Сремски Карловци",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Чортановци ; Део насеља Банстол",
+        "Кружна улица."
+      ],
+      "reason": null,
+      "note": "Чортановци ; Део насеља Банстол, Кружна улица.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -154,6 +168,11 @@
     },
     {
       "date": "2026-12-04",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
       "electricityOutages": 0,
       "waterOutages": 0
     }

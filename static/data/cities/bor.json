@@ -7,20 +7,6 @@
   },
   "outages": [
     {
-      "id": "0bb12ef444d9",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-27",
-      "areaLabel": "Бор",
-      "time": null,
-      "streets": [
-        "Савача"
-      ],
-      "reason": "Санација кварова на водоводној мрежи",
-      "note": "Савача Кварови на мерним местима – у шахтама",
-      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-petak-27-11-2026-god/"
-    },
-    {
       "id": "c242a124ce22",
       "utility": "water",
       "kind": "emergency",
@@ -95,11 +81,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -244,6 +225,11 @@
       "date": "2026-12-04",
       "electricityOutages": 0,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }

@@ -5,13 +5,68 @@
     "nameLatin": "Lazarevac",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
+      "id": "8d0a6c24b35f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Мионица: насеље Горња Топлица-Попадић засеок Врујачки рај,Вишњице, Јаревац 1,2."
+      ],
+      "reason": null,
+      "note": "Мионица: насеље Горња Топлица-Попадић засеок Врујачки рај,Вишњице, Јаревац 1,2.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     },
+    {
+      "id": "14cb9dd09bb0",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Николе Вујачића 15",
+        "17",
+        "19",
+        "32",
+        "34",
+        "34а",
+        "36",
+        "Дула Караклајића 45",
+        "Вељка Влаховића 4-16 насеље \"И месна заједница Мост\"."
+      ],
+      "reason": null,
+      "note": "Николе Вујачића 15,17,19,32,34,34а,36, Дула Караклајића 45, Вељка Влаховића 4-16 насеље \"И месна заједница Мост\".",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "fd14402040be",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Љиг: насеље Кадина Лука засеок Мишковића брдо-према Ћирјанићима."
+      ],
+      "reason": null,
+      "note": "Љиг: насеље Кадина Лука засеок Мишковића брдо-према Ћирјанићима.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -154,6 +209,11 @@
     },
     {
       "date": "2026-12-04",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
       "electricityOutages": 0,
       "waterOutages": 0
     }

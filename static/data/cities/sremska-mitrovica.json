@@ -26,40 +26,6 @@
       "sourceUrl": "https://vodovodsm.rs/strana/10227"
     },
     {
-      "id": "7985befa1007",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "09:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Стара Бингула: Део насељеног места"
-      ],
-      "reason": null,
-      "note": "Стара Бингула: Део насељеног места",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "998611df282e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-04",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121"
-      ],
-      "reason": null,
-      "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "8ed39ffd1d22",
       "utility": "electricity",
       "kind": "planned",
@@ -74,15 +40,27 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "fb6fb769699e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "09:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б"
+      ],
+      "reason": null,
+      "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 43-69б",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -226,6 +204,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

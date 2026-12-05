@@ -21,15 +21,27 @@
       ],
       "reason": null,
       "note": "РАДЕ КОНЧАРА: 18-34А,46-50,62-64,19-35,49-49,61, ЗАГОРСКА: 9-13В,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "8e303b561772",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "БРАНКА ПЕШИЋА : 2-4,1-3, ЦАРА ДУШАНА: 46,76-94,120-134,121, ДЕСПОТА ЂУРЂА: 2-20,1-31, ДУНАВСКА: 2-16,1А-23А, КЛАОНИЧКА: 2-16В/1, НАДЕ ДИМИЋ: бб,4-6,1Ц-1Д,5-7, ПРЕГРЕВИЦА : 2-56,60-78,82-94а,98-106,1-53В/2,57-87, СИБИЊАНИН ЈАНКА: 26-40,44А-44А, СЛАВОНСКА: 2-14,1-7Б"
+      ],
+      "reason": null,
+      "note": "БРАНКА ПЕШИЋА : 2-4,1-3, ЦАРА ДУШАНА: 46,76-94,120-134,121, ДЕСПОТА ЂУРЂА: 2-20,1-31, ДУНАВСКА: 2-16,1А-23А, КЛАОНИЧКА: 2-16В/1, НАДЕ ДИМИЋ: бб,4-6,1Ц-1Д,5-7, ПРЕГРЕВИЦА : 2-56,60-78,82-94а,98-106,1-53В/2,57-87, СИБИЊАНИН ЈАНКА: 26-40,44А-44А, СЛАВОНСКА: 2-14,1-7Б,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 1,
@@ -172,6 +184,11 @@
     },
     {
       "date": "2026-12-04",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
       "electricityOutages": 0,
       "waterOutages": 0
     }

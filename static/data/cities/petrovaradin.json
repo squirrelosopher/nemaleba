@@ -5,13 +5,39 @@
     "nameLatin": "Petrovaradin",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-05",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
+      "id": "7b098044c5db",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Петроварадин",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "\"Сремска Каменица ; Раде КОнчара 42 – 70",
+        "43 – 71",
+        "Славка Родића 38 А – 58",
+        "39 – 57",
+        "Владимира Назора 28 – 48 А",
+        "29 – 47",
+        "Светог Илије",
+        "Мишелук 2",
+        "Нова 1",
+        "Нова 2",
+        "Др. Голдман",
+        "РЕПЕТИТОР ЛАЛА",
+        "АУТО-КУЋА ПЕТРОВИЋ",
+        "ИПАН \""
+      ],
+      "reason": null,
+      "note": "\"Сремска Каменица ; Раде КОнчара 42 – 70, 43 – 71, Славка Родића 38 А – 58, 39 – 57,\r\nВладимира Назора 28 – 48 А, 29 – 47, Светог Илије, Мишелук 2, Нова 1, Нова 2, Др. Голдман, РЕПЕТИТОР ЛАЛА, АУТО-КУЋА ПЕТРОВИЋ, ИПАН \"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-06",
       "electricityOutages": 0,
@@ -154,6 +180,11 @@
     },
     {
       "date": "2026-12-04",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
       "electricityOutages": 0,
       "waterOutages": 0
     }

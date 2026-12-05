@@ -21,7 +21,7 @@
       ],
       "reason": null,
       "note": "ПРЕКОНОШКА УЛИЦА: 28Б-28В,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "1c987028845e",
@@ -38,7 +38,7 @@
       ],
       "reason": null,
       "note": "ДУШАНА ВУКАСОВИЋА: 16-36А,5Б-19,35Б-35Б, СУРЧИНСКА: 1А-7Б, СУРЧИНСКИ ПУТ: 3-3, ВИНОГРАДСКА: 2,36-44А,48-98,102-116А,126-130,9г,31е-31и,35Б-41в,93,151, ВОЈВОЂАНСКА: ББ,ББ,80-152,113, Насеље НОВИ БЕОГРАД: АЛЕКСЕ ЖУЈОВИЋА: 10-12,16-18, ЖЕЉКА ТОНШИЋА: 16-18,22,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "ef36750fa4e0",
@@ -55,15 +55,27 @@
       ],
       "reason": null,
       "note": "ЈУРИЈА ГАГАРИНА: 191-193,199-201,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "84cf3efde0e3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "ДР ИВАНА РИБАРА: 174-178,186-188"
+      ],
+      "reason": null,
+      "note": "ДР ИВАНА РИБАРА: 174-178,186-188,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-06",
       "electricityOutages": 1,
@@ -207,6 +219,11 @@
     {
       "date": "2026-12-04",
       "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-05",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]
