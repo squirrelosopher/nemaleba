@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T09:11:21.148Z",
+  "generatedAt": "2026-12-05T10:12:06.146Z",
   "summary": {
     "date": "2026-12-05",
     "electricityOutages": 84,
-    "waterOutages": 3,
+    "waterOutages": 2,
     "affected": [
       {
         "id": "novi-sad",
@@ -18,16 +18,16 @@
         "waterOutages": 0
       },
       {
-        "id": "kragujevac",
-        "nameCyrillic": "Крагујевац",
-        "electricityOutages": 6,
-        "waterOutages": 1
-      },
-      {
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 5,
         "waterOutages": 2
+      },
+      {
+        "id": "kragujevac",
+        "nameCyrillic": "Крагујевац",
+        "electricityOutages": 6,
+        "waterOutages": 0
       },
       {
         "id": "prokuplje",
@@ -306,7 +306,7 @@
     {
       "date": "2026-12-05",
       "electricityOutages": 4,
-      "waterOutages": 2
+      "waterOutages": 1
     }
   ],
   "providers": [
@@ -1491,5 +1491,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vik-kragujevac",
+      "utility": "water",
+      "cityIds": [
+        "kragujevac"
+      ],
+      "lastReadAt": "2026-12-05T09:11:21.148Z",
+      "unavailableSince": "2026-12-05T10:12:06.146Z"
+    }
+  ]
 }
