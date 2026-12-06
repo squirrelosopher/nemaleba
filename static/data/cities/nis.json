@@ -7,21 +7,6 @@
   },
   "outages": [
     {
-      "id": "b8f02aae0273",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-11-28",
-      "areaLabel": "Горњи Матејевац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ПЛАНИРАНИ РАДОВИ У СЕЛУ ГОРЊИ МАТЕЈЕВАЦ суботу 28. новембра планирају се ископи у Обилићевој улици код броја 40 и у Водоводској улици код броја 6. Због поправке водоводне мреже биће у прекиду  водоснабдевање од 8 до 15 часова у делу села Горњи Матејевац, а то су улице поред гробља: Обилићева, Водоводска, Мајина, Церска, Калемарова, Чегарска, Раићева, Поточка, Студеничка и Тихомира Бранковића",
-      "sourceUrl": "https://jkpnaissus.co.rs/%d0%bf%d0%bb%d0%b0%d0%bd%d0%b8%d1%80%d0%b0%d0%bd%d0%b8-%d1%80%d0%b0%d0%b4%d0%be%d0%b2%d0%b8-%d0%b7%d0%b0-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%be%d1%98%d0%b5%d1%9b%d0%b8-%d0%b2%d0%b8%d0%ba%d0%b5-79/"
-    },
-    {
       "id": "e9e542b6f648",
       "utility": "water",
       "kind": "planned",
@@ -693,7 +678,7 @@
       ],
       "reason": null,
       "note": "делови улица Бојана Митровића, Бранка Јекића и Булевара Шабана Бајрамовића (9,10);",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "3c5ba3d99560",
@@ -713,7 +698,7 @@
       ],
       "reason": null,
       "note": "делови улица Слободана Марковића, Ратка Павловића, Свете Петке, Винарске и Врежинског Булевара;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "f6364b27715f",
@@ -733,7 +718,7 @@
       ],
       "reason": null,
       "note": "делови улица Др Веселина Крајачића, Академика Ђорђа Лазаревића, Дерокове, Милутина Миланковића и Матије Бана;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "e38d0c51a1af",
@@ -752,7 +737,7 @@
       ],
       "reason": null,
       "note": "делови улица Требињске, Танасија Михајловића – Шпанца, Калач Брда и Бубањске долине;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "d4e4fe6cbee0",
@@ -769,15 +754,10 @@
       ],
       "reason": null,
       "note": "делови улица Пролетерске и Јустина Поповића;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-06",
-      "electricityOutages": 3,
-      "waterOutages": 7
-    },
     {
       "date": "2026-11-07",
       "electricityOutages": 0,
@@ -920,6 +900,11 @@
     },
     {
       "date": "2026-12-05",
+      "electricityOutages": 0,
+      "waterOutages": 1
+    },
+    {
+      "date": "2026-12-06",
       "electricityOutages": 0,
       "waterOutages": 1
     }

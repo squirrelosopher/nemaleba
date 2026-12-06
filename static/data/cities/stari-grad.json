@@ -21,15 +21,28 @@
       ],
       "reason": null,
       "note": "Маршала Бирјузова 48.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "677a24333e56",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Доситејева 51",
+        "Гундулићев венац 59а."
+      ],
+      "reason": null,
+      "note": "Доситејева 51, Гундулићев венац 59а.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-06",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-07",
       "electricityOutages": 0,
@@ -172,6 +185,11 @@
     },
     {
       "date": "2026-12-05",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-06",
       "electricityOutages": 0,
       "waterOutages": 0
     }

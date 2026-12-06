@@ -5,13 +5,26 @@
     "nameLatin": "Grocka",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-06",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
+      "id": "078d829788e5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Гроцка",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље КАЛУЂЕРИЦА: ХЕРЦЕГОВАЧКА: 30-32А,40-40Б,43-63, СТУДЕНИЧКА: 4,8"
+      ],
+      "reason": null,
+      "note": "Насеље КАЛУЂЕРИЦА: ХЕРЦЕГОВАЧКА: 30-32А,40-40Б,43-63, СТУДЕНИЧКА: 4,8,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-07",
       "electricityOutages": 0,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-05",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-06",
       "electricityOutages": 0,
       "waterOutages": 0
     }
