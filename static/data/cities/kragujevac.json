@@ -770,6 +770,57 @@
       "note": "Најава за искључење воде 05.12.2026. \n Због неопходних радова на магистралном цевоводу дн 400 мм у Лазе Маринковића у суботу 05.12.2026. године у временском периоду од 09:00 до 17:00 сати без воде ће остати потрошачи у следећим улицама: Таковској, Скопљанској, Дрварској, Мирослава Антића, део Булевар Краљице Марије од Лазе Маринковића до Даничићеве, Лазе Маринковића, Драгољуба Божовића и Војводе Глигора. \n Приликом пуштања воде може доћи до благог замућења па је потребно воду испустити док се не избистри. \n Моле се потрошачи да обезбеде воду за неопходне потребе."
     },
     {
+      "id": "decb95a1a4bb",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Балканска"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Аеродром, ул. Балканска ( од 08:00 до 12:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "96d01c02205d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Виногради",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Николе Савалијева"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Виногради, ул. Николе Савалијева ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "c3376b072caa",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Грошница",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Октобарских Жртава"
+      ],
+      "reason": "линија фи 500",
+      "note": "Хаваријска искључења на дан 07.12.2026. \n \n Грошница, ул. Октобарских Жртава ( од 08:00 до 15:00 часова ), линија фи 500."
+    },
+    {
       "id": "c75087037bf2",
       "utility": "electricity",
       "kind": "planned",
@@ -784,7 +835,7 @@
       ],
       "reason": null,
       "note": "Вињишта",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "4e967807e117",
@@ -805,7 +856,58 @@
       ],
       "reason": null,
       "note": "Бозман, Јовановац - Аксићи, Гај, Кула, Игралиште",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "4db637eb8f7e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Краљице Наталије"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Аеродром, ул. Краљице Наталије ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "e0da980966bc",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Станово",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Крсте Мандића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Станово, ул. Крсте Мандића ( од 12:00 до 16:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "b0e14072cb3e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
+      "areaLabel": "Грошница",
+      "time": {
+        "start": "15:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Октобарских Жртава"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Грошница, ул. Октобарских Жртава ( од 15:00 до 19:00 часова ), поправка уличне линије."
     },
     {
       "id": "d392f10b2a91",
@@ -827,7 +929,7 @@
       ],
       "reason": null,
       "note": "Станово - Циглана, Велико Поље - Кула, Доње Поље, Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "f7a5345c4fb1",
@@ -845,7 +947,7 @@
       ],
       "reason": null,
       "note": "Корман, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -997,7 +1099,7 @@
     {
       "date": "2026-12-07",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 6
     }
   ]
 }
