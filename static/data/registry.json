@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T20:11:33.278Z",
+  "generatedAt": "2026-12-07T01:50:17.094Z",
   "summary": {
-    "date": "2026-12-06",
-    "electricityOutages": 87,
-    "waterOutages": 1,
+    "date": "2026-12-07",
+    "electricityOutages": 84,
+    "waterOutages": 0,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
-        "electricityOutages": 25,
+        "electricityOutages": 24,
         "waterOutages": 0
       },
       {
@@ -21,7 +21,7 @@
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 5,
-        "waterOutages": 1
+        "waterOutages": 0
       },
       {
         "id": "kragujevac",
@@ -56,12 +56,6 @@
       {
         "id": "osecina",
         "nameCyrillic": "Осечина",
-        "electricityOutages": 2,
-        "waterOutages": 0
-      },
-      {
-        "id": "petrovac",
-        "nameCyrillic": "Петровац",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -126,14 +120,14 @@
         "waterOutages": 0
       },
       {
-        "id": "kikinda",
-        "nameCyrillic": "Кикинда",
+        "id": "kursumlija",
+        "nameCyrillic": "Куршумлија",
         "electricityOutages": 1,
         "waterOutages": 0
       },
       {
-        "id": "kursumlija",
-        "nameCyrillic": "Куршумлија",
+        "id": "petrovac",
+        "nameCyrillic": "Петровац",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -158,11 +152,6 @@
     ]
   },
   "history": [
-    {
-      "date": "2026-11-07",
-      "electricityOutages": 9,
-      "waterOutages": 3
-    },
     {
       "date": "2026-11-08",
       "electricityOutages": 2,
@@ -307,6 +296,11 @@
       "date": "2026-12-06",
       "electricityOutages": 3,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-07",
+      "electricityOutages": 49,
+      "waterOutages": 0
     }
   ],
   "providers": [
@@ -1491,5 +1485,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2026-12-06T20:11:33.278Z",
+      "unavailableSince": "2026-12-07T01:50:17.094Z"
+    }
+  ]
 }
