@@ -5,7 +5,25 @@
     "nameLatin": "Ruma",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "be7b435c5c49",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Рума",
+      "time": {
+        "start": "12:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Рума : НАСЕЉЕ ЦЕРЈЕ, кланица живине \"Радић\""
+      ],
+      "reason": null,
+      "note": "Рума : НАСЕЉЕ ЦЕРЈЕ, кланица живине \"Радић\"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

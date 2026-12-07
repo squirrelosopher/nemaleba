@@ -5,7 +5,26 @@
     "nameLatin": "Kovačica",
     "branchCyrillic": "Панчево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "885429604950",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Ковачица",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Падина",
+        "улице Алберта Мартиша и 7.јула"
+      ],
+      "reason": null,
+      "note": "Падина, улице Алберта Мартиша и 7.јула",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

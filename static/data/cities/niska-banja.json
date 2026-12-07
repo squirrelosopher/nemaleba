@@ -5,7 +5,26 @@
     "nameLatin": "Niška Banja",
     "branchCyrillic": "Ниш"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "a992ffc6d6f0",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Нишка бања",
+      "time": {
+        "start": "08:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "Насеље Никола Тесла - делови улице Ботаничке",
+        "Ужичке и Васе Кољевића;"
+      ],
+      "reason": null,
+      "note": "Насеље Никола Тесла - делови улице Ботаничке, Ужичке и Васе Кољевића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

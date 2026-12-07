@@ -5,7 +5,27 @@
     "nameLatin": "Knić",
     "branchCyrillic": "Крагујевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "629d102fa38c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Кнић",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Вучковица",
+        "Равни гај - Хотел",
+        "Љубић"
+      ],
+      "reason": null,
+      "note": "Вучковица, Равни гај - Хотел, Љубић",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

@@ -5,7 +5,91 @@
     "nameLatin": "Blace",
     "branchCyrillic": "Прокупље"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "2b3e098dff04",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Блаце",
+      "time": {
+        "start": "10:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Стевана Немање",
+        "Милоја Зајића",
+        "Стубал",
+        "Суви До",
+        "Чунгула",
+        "Међухана",
+        "Придворица",
+        "Претрешња",
+        "Горња Јошаница",
+        "Суваја",
+        "Алабана",
+        "Криваја",
+        "Драгуша",
+        "Доња Јошаница",
+        "Сварче",
+        "Претежана и Лазаревац"
+      ],
+      "reason": null,
+      "note": "Стевана Немање, Милоја Зајића, Стубал, Суви До, Чунгула, Међухана, Придворица, Претрешња, Горња Јошаница, Суваја, Алабана, Криваја, Драгуша, Доња Јошаница, Сварче, Претежана и Лазаревац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "63b50b8b153f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Блаце",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Стубал - Бела Земља"
+      ],
+      "reason": null,
+      "note": "Стубал - Бела Земља",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "939eea72a046",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Блаце",
+      "time": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Горња Чунгула"
+      ],
+      "reason": null,
+      "note": "Горња Чунгула",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "504f4b7a9e98",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Блаце",
+      "time": {
+        "start": "12:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Горње Трбуње"
+      ],
+      "reason": null,
+      "note": "Горње Трбуње",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

@@ -5,7 +5,25 @@
     "nameLatin": "Sombor",
     "branchCyrillic": "Сомбор"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "e38a177738c9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Сомбор",
+      "time": {
+        "start": "12:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "СОМБОР: БАТИНСКА 13"
+      ],
+      "reason": null,
+      "note": "СОМБОР: БАТИНСКА 13",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

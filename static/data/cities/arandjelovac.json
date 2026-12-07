@@ -5,7 +5,42 @@
     "nameLatin": "Aranđelovac",
     "branchCyrillic": "Крагујевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "dc3c257c5ce5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Аранђеловац",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "зграда Општине и насеље око Општине"
+      ],
+      "reason": null,
+      "note": "зграда Општине и насеље око Општине",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "7ed7b372e4b4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Аранђеловац",
+      "time": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "зграда Солитера и околни објекти"
+      ],
+      "reason": null,
+      "note": "зграда Солитера и околни објекти",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

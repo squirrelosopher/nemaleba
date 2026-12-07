@@ -5,7 +5,25 @@
     "nameLatin": "Kruševac",
     "branchCyrillic": "Крушевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "4d6378c1dc8c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Крушевац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Насељенно место Себечевац."
+      ],
+      "reason": null,
+      "note": "Насељенно место Себечевац.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

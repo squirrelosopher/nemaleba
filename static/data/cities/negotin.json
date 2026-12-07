@@ -5,7 +5,59 @@
     "nameLatin": "Negotin",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "1d0c8f03b3af",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Неготин",
+      "time": {
+        "start": "07:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Село Плавна"
+      ],
+      "reason": null,
+      "note": "Село Плавна",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "c3f34c26343e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Неготин",
+      "time": {
+        "start": "07:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Село Плавна"
+      ],
+      "reason": null,
+      "note": "Село Плавна",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "63649c8a66da",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Неготин",
+      "time": {
+        "start": "07:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Село Плавна"
+      ],
+      "reason": null,
+      "note": "Село Плавна",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

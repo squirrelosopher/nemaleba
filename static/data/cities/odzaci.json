@@ -5,7 +5,25 @@
     "nameLatin": "Odžaci",
     "branchCyrillic": "Сомбор"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "a397796f0aa0",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-09",
+      "areaLabel": "Оџаци",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "ВАЈСКА: ЗМАЈ ЈОВИНА, М.ОРЕШКОВИЋА, М.СТОЈАНОВИЋА, ЊЕГОШЕВА, ДЕО ВАСЕ МИСКИНА И С.КОВАЧЕВИЋА"
+      ],
+      "reason": null,
+      "note": "ВАЈСКА: ЗМАЈ ЈОВИНА, М.ОРЕШКОВИЋА, М.СТОЈАНОВИЋА, ЊЕГОШЕВА, ДЕО ВАСЕ МИСКИНА И С.КОВАЧЕВИЋА",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",
