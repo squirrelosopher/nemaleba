@@ -5,7 +5,25 @@
     "nameLatin": "Šid",
     "branchCyrillic": "Сремска Митровица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "1d3ca808edc5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-08",
+      "areaLabel": "Шид",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Шид: Ул. Николе Влашког 39-75, 50-98"
+      ],
+      "reason": null,
+      "note": "Шид: Ул. Николе Влашког 39-75, 50-98",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-08",

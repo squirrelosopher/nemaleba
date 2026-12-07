@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-07T14:11:43.211Z",
+  "generatedAt": "2026-12-07T16:10:52.853Z",
   "summary": {
     "date": "2026-12-07",
-    "electricityOutages": 171,
+    "electricityOutages": 187,
     "waterOutages": 18,
     "affected": [
+      {
+        "id": "beograd",
+        "nameCyrillic": "Београд",
+        "electricityOutages": 36,
+        "waterOutages": 0
+      },
       {
         "id": "nis",
         "nameCyrillic": "Ниш",
@@ -16,12 +22,6 @@
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 25,
         "waterOutages": 2
-      },
-      {
-        "id": "beograd",
-        "nameCyrillic": "Београд",
-        "electricityOutages": 25,
-        "waterOutages": 0
       },
       {
         "id": "kragujevac",
@@ -144,8 +144,20 @@
         "waterOutages": 0
       },
       {
+        "id": "kula",
+        "nameCyrillic": "Кула",
+        "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
         "id": "osecina",
         "nameCyrillic": "Осечина",
+        "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
+        "id": "odzaci",
+        "nameCyrillic": "Оџаци",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -177,6 +189,12 @@
         "id": "subotica",
         "nameCyrillic": "Суботица",
         "electricityOutages": 2,
+        "waterOutages": 0
+      },
+      {
+        "id": "apatin",
+        "nameCyrillic": "Апатин",
+        "electricityOutages": 1,
         "waterOutages": 0
       },
       {
@@ -252,12 +270,6 @@
         "waterOutages": 0
       },
       {
-        "id": "odzaci",
-        "nameCyrillic": "Оџаци",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
         "id": "pancevo",
         "nameCyrillic": "Панчево",
         "electricityOutages": 1,
@@ -296,6 +308,12 @@
       {
         "id": "cacak",
         "nameCyrillic": "Чачак",
+        "electricityOutages": 1,
+        "waterOutages": 0
+      },
+      {
+        "id": "sid",
+        "nameCyrillic": "Шид",
         "electricityOutages": 1,
         "waterOutages": 0
       }
@@ -1644,6 +1662,15 @@
       ],
       "lastReadAt": "2026-12-07T13:13:54.464Z",
       "unavailableSince": "2026-12-07T14:11:43.211Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-07T14:11:43.211Z",
+      "unavailableSince": "2026-12-07T16:10:52.853Z"
     }
   ]
 }
