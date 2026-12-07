@@ -339,6 +339,40 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "73fd0a83a6b0",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "areaLabel": "Лединцима",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Липарије и Торине"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Липарије и Торине у Лединцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-7-12-2026/"
+    },
+    {
+      "id": "9e486fabbb34",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-07",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица браће Рибникар"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица браће Рибникар.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-7-12-2026/"
+    },
+    {
       "id": "603b27de509a",
       "utility": "electricity",
       "kind": "planned",
@@ -605,7 +639,7 @@
     {
       "date": "2026-12-07",
       "electricityOutages": 14,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }
