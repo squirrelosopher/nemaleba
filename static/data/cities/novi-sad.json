@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "c09e322cd562",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-30",
-      "areaLabel": "Каћ",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Улица Моше Пијаде (од Радничке улице до Шумадијске улице)"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Моше Пијаде (од Радничке улице до Шумадијске улице) у Каћу.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-30-11-2026/"
-    },
-    {
-      "id": "9b2c7c14c44a",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-11-30",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "16:00"
-      },
-      "streets": [
-        "Улица Киш Ернеа (од Јована Поповића до Футошког пута)"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 16 сати бити Улица Киш Ернеа (од Јована Поповића до Футошког пута).",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-30-11-2026/"
-    },
-    {
       "id": "f91a81d5e4a3",
       "utility": "water",
       "kind": "emergency",
@@ -580,11 +546,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-08",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-09",
       "electricityOutages": 6,
       "waterOutages": 3
@@ -728,6 +689,11 @@
       "date": "2026-12-07",
       "electricityOutages": 14,
       "waterOutages": 2
+    },
+    {
+      "date": "2026-12-08",
+      "electricityOutages": 6,
+      "waterOutages": 0
     }
   ]
 }
