@@ -5,7 +5,28 @@
     "nameLatin": "Gornji Milanovac",
     "branchCyrillic": "Чачак"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "b91d0f5247de",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Горњи Милановац",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Накучани",
+        "Шилопај",
+        "Давидовица",
+        "Крива река и Мутањ"
+      ],
+      "reason": null,
+      "note": "Накучани,Шилопај,Давидовица,Крива река и Мутањ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-09",

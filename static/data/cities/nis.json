@@ -820,6 +820,21 @@
       "sourceUrl": "https://jkpnaissus.co.rs/%d1%80%d0%b0%d0%b4%d0%be%d0%b2%d0%b8-%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-228/"
     },
     {
+      "id": "d4f1f38d5557",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-08",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": null,
+        "end": "18:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "У току је интервенција услед сложене хаварије у Горичкој улици код броја 49. Због поправке водоводне мреже биће у прекиду водоснабдевање до 18 часова у наведеној улици и у околним улицама на простору од Рудничке до Гостиварске улице.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%bf%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%ba%d0%b2%d0%b0%d1%80%d0%b0-%d1%83-%d0%bd%d0%b0%d1%81%d0%b5%d1%99%d1%83-%d0%bf%d0%b0%d0%bb%d0%b8%d0%bb%d1%83%d0%bb%d0%b0/"
+    },
+    {
       "id": "5d3fe7910ab3",
       "utility": "water",
       "kind": "emergency",
@@ -998,6 +1013,96 @@
       "reason": null,
       "note": "делови улице Ратка Јовића (10,31,33), Сокобањске (30-49);",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "cdf1c771cef2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "09:00",
+        "end": "11:30"
+      },
+      "streets": [
+        "делови улица Боре Вукмировића",
+        "Јужноморавских бригада и Вере Благојевић"
+      ],
+      "reason": null,
+      "note": "делови улица Боре Вукмировића, Јужноморавских бригада и Вере Благојевић",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "c61f48c6b162",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "делови улица Марка Јовановића",
+        "Васе Чарапића",
+        "Здравке Вучковић и Димитрија Туцовића (182",
+        "226",
+        "бб);"
+      ],
+      "reason": null,
+      "note": "делови улица Марка Јовановића, Васе Чарапића, Здравке Вучковић и Димитрија Туцовића (182,226, бб);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "9353f59f6c9f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део Насеља Доње Власе;"
+      ],
+      "reason": null,
+      "note": "део Насеља Доње Власе;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "512fb42f08d5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Пантелеј",
+      "time": {
+        "start": "11:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "делови улица Колубарске и Мавровске;"
+      ],
+      "reason": null,
+      "note": "делови улица Колубарске и Мавровске;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "b3bf869a95ca",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "11:30",
+        "end": "13:30"
+      },
+      "streets": [
+        "делови улица Ђердапске и Јелке Радуловић;"
+      ],
+      "reason": null,
+      "note": "делови улица Ђердапске и Јелке Радуловић;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -1149,7 +1254,7 @@
     {
       "date": "2026-12-08",
       "electricityOutages": 8,
-      "waterOutages": 8
+      "waterOutages": 9
     }
   ]
 }
