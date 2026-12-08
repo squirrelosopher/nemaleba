@@ -328,6 +328,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "16455846525c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-08",
+      "areaLabel": "Сремским Карловцима",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Теодора Крачуна, Карађорђевa улицa, као и околне улице"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Теодора Крачуна, Карађорђевa улицa, као и околне улице у Сремским Карловцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-8-12-2026/"
+    },
+    {
       "id": "f9e37ccd6574",
       "utility": "electricity",
       "kind": "planned",
@@ -565,7 +582,7 @@
     {
       "date": "2026-12-08",
       "electricityOutages": 6,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

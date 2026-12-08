@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:10:50.896Z",
+  "generatedAt": "2026-12-08T10:10:50.454Z",
   "summary": {
     "date": "2026-12-08",
     "electricityOutages": 159,
-    "waterOutages": 17,
+    "waterOutages": 18,
     "affected": [
       {
         "id": "beograd",
@@ -27,7 +27,7 @@
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 11,
-        "waterOutages": 0
+        "waterOutages": 1
       },
       {
         "id": "vrsac",
@@ -444,7 +444,7 @@
     {
       "date": "2026-12-08",
       "electricityOutages": 53,
-      "waterOutages": 17
+      "waterOutages": 18
     }
   ],
   "providers": [
@@ -1631,13 +1631,13 @@
   ],
   "unavailable": [
     {
-      "providerId": "jkp-vodovod-cacak",
+      "providerId": "jkp-gornji-milanovac",
       "utility": "water",
       "cityIds": [
-        "cacak"
+        "gornji-milanovac"
       ],
-      "lastReadAt": "2026-12-08T08:10:42.108Z",
-      "unavailableSince": "2026-12-08T09:10:50.896Z"
+      "lastReadAt": "2026-12-08T09:10:50.896Z",
+      "unavailableSince": "2026-12-08T10:10:50.454Z"
     }
   ]
 }
