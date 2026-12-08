@@ -21,7 +21,7 @@
       ],
       "reason": null,
       "note": "Село Плавна",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "c3f34c26343e",
@@ -38,13 +38,30 @@
       ],
       "reason": null,
       "note": "Село Плавна",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "63649c8a66da",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-10",
+      "areaLabel": "Неготин",
+      "time": {
+        "start": "07:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Село Плавна"
+      ],
+      "reason": null,
+      "note": "Село Плавна",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "016f57364572",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
       "areaLabel": "Неготин",
       "time": {
         "start": "07:00",

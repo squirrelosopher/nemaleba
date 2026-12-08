@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "4e8fb5a4d366",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Пожаревац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "део око ауто центра ''Топлица'' и ресторана ''Витез'' део Меминца код игралишта око улице Љубљанска",
-        "део Лучичког пута код стоваришта Керамика"
-      ],
-      "reason": null,
-      "note": "део око ауто центра ''Топлица'' и ресторана ''Витез'' део Меминца код игралишта око улице Љубљанска, део Лучичког пута код стоваришта Керамика",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "8d3bce3c4c6e",
       "utility": "electricity",
       "kind": "planned",
@@ -39,7 +21,7 @@
       ],
       "reason": null,
       "note": "улица Лоле Рибара у Пољани",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "655bd2777293",
@@ -61,7 +43,7 @@
       ],
       "reason": null,
       "note": "стамбени блок у улици Илије Гојковића, хиподром, део код ресторана Дорат, улица Моравска од хиподрома до краја, насеља Душановац и Драговац, СТР ''Маја'' у ул Ђуре Ђаковића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "51fc116b5ffd",
@@ -78,6 +60,45 @@
       ],
       "reason": null,
       "note": "улица Милоја Марковића у Пругову",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "255980bde416",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пожаревац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "стамбени блок у улици Илије Гојковића",
+        "хиподром",
+        "део код ресторана Дорат",
+        "улица Моравска од хиподрома до краја",
+        "насеља Душановац и Драговац",
+        "СТР ''Маја'' у ул Ђуре Ђаковића"
+      ],
+      "reason": null,
+      "note": "стамбени блок у улици Илије Гојковића, хиподром, део код ресторана Дорат, улица Моравска од хиподрома до краја, насеља Душановац и Драговац, СТР ''Маја'' у ул Ђуре Ђаковића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "046aaef5c5c8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пожаревац",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "јужни део насеља Забела (према викендицама)"
+      ],
+      "reason": null,
+      "note": "јужни део насеља Забела (према викендицама)",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     }
   ],

@@ -7,85 +7,6 @@
   },
   "outages": [
     {
-      "id": "33cfac127867",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "08:00",
-        "end": "10:30"
-      },
-      "streets": [
-        "Доња и Горња Трнава",
-        "Булатовац",
-        "Пашинац",
-        "Доња Речица",
-        "Рељинац",
-        "Шумаревац",
-        "Југовац и Баботинац и улице Хиландарска",
-        "Светозара Марковића",
-        "Боре Станковића",
-        "Врањанска и Шекспирова"
-      ],
-      "reason": null,
-      "note": "Доња и Горња Трнава, Булатовац, Пашинац, Доња Речица, Рељинац, Шумаревац, Југовац и Баботинац и улице Хиландарска, Светозара Марковића, Боре Станковића, Врањанска и Шекспирова",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "b3e405dee211",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Ћуковац",
-        "Водице",
-        "Бела Вода и Војна База"
-      ],
-      "reason": null,
-      "note": "Ћуковац, Водице, Бела Вода и Војна База",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "46bdaf472aae",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Белољин"
-      ],
-      "reason": null,
-      "note": "Белољин",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "1294174dc031",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "10:00",
-        "end": "12:30"
-      },
-      "streets": [
-        "Делови улица Новоселске и Моравске"
-      ],
-      "reason": null,
-      "note": "Делови улица Новоселске и Моравске",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "086d38bef020",
       "utility": "electricity",
       "kind": "planned",
@@ -102,7 +23,7 @@
       ],
       "reason": null,
       "note": "Мала Плана код Циглане, Губетин, Сува Чесма и Тасић Коп",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "0d6ad73f0eb9",
@@ -119,7 +40,7 @@
       ],
       "reason": null,
       "note": "Белољин",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "65f2583882cb",
@@ -139,7 +60,7 @@
       ],
       "reason": null,
       "note": "Бошка Југовића, Балканска, Јаворова, Раданска и Хисарска",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "af6ef8ddcbc2",
@@ -158,7 +79,26 @@
       ],
       "reason": null,
       "note": "Ћуковац, Водице, Бела Вода и Војна База",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "0b787abfd0eb",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Прокупље",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Ћуковац",
+        "Водице",
+        "Бела Вода и Војна База"
+      ],
+      "reason": null,
+      "note": "Ћуковац, Водице, Бела Вода и Војна База",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

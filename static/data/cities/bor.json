@@ -76,6 +76,20 @@
       "reason": "Санација кварова на водоводној мрежи",
       "note": "Борско језеро Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-ponedeljak-07-12-2026-god/"
+    },
+    {
+      "id": "210ea4d7667c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-08",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Борско језеро"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Борско језеро Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-utorak-08-12-2026-god/"
     }
   ],
   "history": [
@@ -227,7 +241,7 @@
     {
       "date": "2026-12-08",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

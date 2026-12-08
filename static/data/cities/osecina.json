@@ -5,50 +5,7 @@
     "nameLatin": "Osečina",
     "branchCyrillic": "Ваљево"
   },
-  "outages": [
-    {
-      "id": "a4978dd4a961",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Осечина",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Купци села Лопатањ",
-        "Драгијевица",
-        "Сирдија",
-        "Туђин",
-        "и део села Осечина"
-      ],
-      "reason": null,
-      "note": "Купци села Лопатањ,Драгијевица,Сирдија,Туђин, и део села Осечина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "be7667998b13",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-07",
-      "areaLabel": "Осечина",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Купци дела села Плужац",
-        "део села Осечина",
-        "Бодуша",
-        "Коњуша",
-        "Г.Црњиљево"
-      ],
-      "reason": null,
-      "note": "Купци дела села Плужац,део села Осечина,Бодуша,Коњуша,Г.Црњиљево",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-09",
