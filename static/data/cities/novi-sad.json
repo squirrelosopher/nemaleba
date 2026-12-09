@@ -7,74 +7,6 @@
   },
   "outages": [
     {
-      "id": "f91a81d5e4a3",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-01",
-      "areaLabel": "Лединцима",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Липарије и Торине"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Липарије и Торине у Лединцима.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
-    },
-    {
-      "id": "ea3f524439fc",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-01",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Улица Париске комуне"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Париске комуне.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
-    },
-    {
-      "id": "c9bba40724e6",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-01",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "11:00"
-      },
-      "streets": [
-        "Дубровачка улица"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 11 сати бити Дубровачка улица.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
-    },
-    {
-      "id": "4309308463fd",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-01",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "10:00"
-      },
-      "streets": [
-        "Булевар Михајла Пупина (бр"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 10 сати бити Булевар Михајла Пупина (бр.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-1-12-2026/"
-    },
-    {
       "id": "d6995c5fffd1",
       "utility": "water",
       "kind": "emergency",
@@ -452,11 +384,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-09",
-      "electricityOutages": 6,
-      "waterOutages": 3
-    },
-    {
       "date": "2026-11-10",
       "electricityOutages": 3,
       "waterOutages": 2
@@ -600,6 +527,11 @@
       "date": "2026-12-08",
       "electricityOutages": 6,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-09",
+      "electricityOutages": 2,
+      "waterOutages": 0
     }
   ]
 }
