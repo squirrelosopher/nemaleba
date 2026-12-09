@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:10:50.360Z",
+  "generatedAt": "2026-12-09T05:10:50.880Z",
   "summary": {
     "date": "2026-12-09",
     "electricityOutages": 139,
@@ -1637,13 +1637,13 @@
   ],
   "unavailable": [
     {
-      "providerId": "jkp-gornji-milanovac",
+      "providerId": "jkp-vodovod-ruma",
       "utility": "water",
       "cityIds": [
-        "gornji-milanovac"
+        "ruma"
       ],
-      "lastReadAt": "2026-12-08T21:53:35.472Z",
-      "unavailableSince": "2026-12-09T03:10:49.296Z"
+      "lastReadAt": "2026-12-09T04:10:50.360Z",
+      "unavailableSince": "2026-12-09T05:10:50.880Z"
     }
   ]
 }
