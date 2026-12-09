@@ -3,70 +3,70 @@
     "entries": 155,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.883Z",
+    "lastReadAt": "2026-12-09T08:10:51.586Z",
     "readableEntries": 155
   },
   "jkp-vik-kragujevac": {
     "entries": 201,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.884Z",
+    "lastReadAt": "2026-12-09T08:10:51.587Z",
     "readableEntries": 201
   },
   "bvk-beograd": {
     "entries": 2,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.884Z",
+    "lastReadAt": "2026-12-09T08:10:51.587Z",
     "readableEntries": 2
   },
   "jkp-vik-novi-sad": {
-    "entries": 39,
+    "entries": 38,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.884Z",
-    "readableEntries": 39
+    "lastReadAt": "2026-12-09T08:10:51.587Z",
+    "readableEntries": 38
   },
   "jkp-naissus-nis": {
-    "entries": 67,
+    "entries": 73,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.884Z",
-    "readableEntries": 67
+    "lastReadAt": "2026-12-09T08:10:51.587Z",
+    "readableEntries": 73
   },
   "jkp-vodovod-pancevo": {
     "entries": 12,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.885Z",
+    "lastReadAt": "2026-12-09T08:10:51.587Z",
     "readableEntries": 12
   },
   "jkp-vodovod-sremska-mitrovica": {
     "entries": 12,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.885Z",
+    "lastReadAt": "2026-12-09T08:10:51.588Z",
     "readableEntries": 12
   },
   "jkp-vodovod-ruma": {
     "entries": 10,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.885Z",
+    "lastReadAt": "2026-12-09T08:10:51.588Z",
     "readableEntries": 10
   },
   "jkp-vodovod-indjija": {
     "entries": 18,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.885Z",
+    "lastReadAt": "2026-12-09T08:10:51.588Z",
     "readableEntries": 18
   },
   "jkp-vodovod-bor": {
     "entries": 6,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.885Z",
+    "lastReadAt": "2026-12-09T08:10:51.588Z",
     "readableEntries": 6
   },
   "jkp-gornji-milanovac": {
@@ -83,47 +83,50 @@
     "entries": 10,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.589Z",
     "readableEntries": 10
   },
   "jkp-vodovod-valjevo": {
     "entries": 14,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.589Z",
     "readableEntries": 14
   },
   "jp-vodovod-vranje": {
     "entries": 19,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.589Z",
     "readableEntries": 19
   },
   "jkp-vodovod-leskovac": {
     "entries": 0,
     "lastNonEmpty": "2026-11-25",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.589Z",
     "readableEntries": 0
   },
   "jkp-vodovod-pozarevac": {
     "entries": 1,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.589Z",
     "readableEntries": 1
   },
   "jp-jedinstvo-kladovo": {
     "entries": 2,
     "lastNonEmpty": "2026-12-09",
     "lastComplete": "2026-12-09",
-    "lastReadAt": "2026-12-09T07:10:46.886Z",
+    "lastReadAt": "2026-12-09T08:10:51.590Z",
     "readableEntries": 2
   },
   "jkp-vodovod-cacak": {
-    "entries": 1,
+    "entries": 0,
     "lastNonEmpty": "2026-12-09",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://vodovodca.rs/wp-json/wp/v2/posts?categories=3&per_page=12&_fields=link,date,title,content"
+    ],
     "lastComplete": "2026-12-09",
     "lastReadAt": "2026-12-09T07:10:46.886Z",
     "readableEntries": 1

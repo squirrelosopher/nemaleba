@@ -76,6 +76,21 @@
       "reason": "Санација кварова на водоводној мрежи",
       "note": "Борско језеро Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-utorak-08-12-2026-god/"
+    },
+    {
+      "id": "e60c26e1d688",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Суви Поток",
+        "Шистекова улица број 28"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Суви Поток Шистекова улица број 28 Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-sreda-09-12-2026-god/"
     }
   ],
   "history": [
@@ -227,7 +242,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

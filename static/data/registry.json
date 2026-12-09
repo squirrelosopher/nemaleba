@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T07:10:46.931Z",
+  "generatedAt": "2026-12-09T08:10:51.906Z",
   "summary": {
     "date": "2026-12-09",
     "electricityOutages": 155,
-    "waterOutages": 16,
+    "waterOutages": 23,
     "affected": [
       {
         "id": "beograd",
@@ -21,13 +21,13 @@
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 13,
-        "waterOutages": 0
+        "waterOutages": 5
       },
       {
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 6,
-        "waterOutages": 1
+        "waterOutages": 2
       },
       {
         "id": "vrsac",
@@ -220,6 +220,12 @@
         "nameCyrillic": "Богатић",
         "electricityOutages": 1,
         "waterOutages": 0
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1
       },
       {
         "id": "vladicin-han",
@@ -450,7 +456,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 58,
-      "waterOutages": 15
+      "waterOutages": 22
     }
   ],
   "providers": [
@@ -1644,6 +1650,15 @@
       ],
       "lastReadAt": "2026-12-09T05:10:50.880Z",
       "unavailableSince": "2026-12-09T06:10:49.964Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-09T07:10:46.931Z",
+      "unavailableSince": "2026-12-09T08:10:51.906Z"
     }
   ]
 }

@@ -197,6 +197,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "d744d9b89d79",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "areaLabel": "Сремска Каменица",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Сремачка"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Сремачка у Сремској Каменици.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/"
+    },
+    {
       "id": "5ecf1f29aa3c",
       "utility": "water",
       "kind": "emergency",
@@ -431,7 +448,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
