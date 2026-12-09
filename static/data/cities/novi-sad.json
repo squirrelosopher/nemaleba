@@ -214,6 +214,23 @@
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/"
     },
     {
+      "id": "d343ab971b78",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "areaLabel": "Футог",
+      "time": {
+        "start": null,
+        "end": "13:00"
+      },
+      "streets": [
+        "улице Славка Родића, Симе Шолаје и околне улице"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити улице Славка Родића, Симе Шолаје и околне улице у Футогу.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/"
+    },
+    {
       "id": "5ecf1f29aa3c",
       "utility": "water",
       "kind": "emergency",
@@ -448,7 +465,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 2,
-      "waterOutages": 1
+      "waterOutages": 2
     }
   ]
 }
