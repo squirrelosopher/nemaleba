@@ -197,6 +197,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "d2e36bfdebe1",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "13:00"
+      },
+      "streets": [
+        "улице Кароља Селеша и Др Јована Рашковића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити улице Кароља Селеша и Др Јована Рашковића.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/"
+    },
+    {
       "id": "d744d9b89d79",
       "utility": "water",
       "kind": "emergency",
@@ -465,7 +482,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 2,
-      "waterOutages": 2
+      "waterOutages": 3
     }
   ]
 }
