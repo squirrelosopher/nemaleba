@@ -587,28 +587,6 @@
       "note": "Јабучар, ул. Београдска ( од 08:00 до 14:00 часова ), рад по допису."
     },
     {
-      "id": "d392f10b2a91",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Крагујевац",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Станово - Циглана",
-        "Велико Поље - Кула",
-        "Доње Поље",
-        "Грошница",
-        "Вињишта",
-        "Трешњевак"
-      ],
-      "reason": null,
-      "note": "Станово - Циглана, Велико Поље - Кула, Доње Поље, Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "3a1020271685",
       "utility": "water",
       "kind": "emergency",
@@ -656,24 +634,6 @@
       ],
       "reason": "поправка уличне линије",
       "note": "Сушица, ул. Балканска ( од 08:00 до 14:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "f7a5345c4fb1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Крагујевац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Корман",
-        "Горње Комарице"
-      ],
-      "reason": null,
-      "note": "Корман, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "593126e9c763",
@@ -744,6 +704,23 @@
       "note": "Станово, ул. Марка Симовића ( од 14:00 до 19:00 часова ), поправка уличне линије."
     },
     {
+      "id": "5fc76305da27",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Краљице Наталије"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Аеродром, ул. Краљице Наталије ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
+    },
+    {
       "id": "af0fd8a0d04e",
       "utility": "electricity",
       "kind": "planned",
@@ -758,7 +735,73 @@
       ],
       "reason": null,
       "note": "Вињишта",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "1d5430aee36e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Милева",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [],
+      "reason": "поправка уличне линије",
+      "note": "Осојак, ул. Др.Милева ( од 08:00 до 12:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "f7197f759e6a",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Пивара",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Вишњићева"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Хаваријска искључења на дан 09.12.2026. \n \n Пивара, ул. Вишњићева ( од 08:00 до 12:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "ecdd94eb4a84",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Пивара",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Застава Оружје"
+      ],
+      "reason": "рад по допису",
+      "note": "Пивара, ул. Застава Оружје ( од 08:00 до 12:00 часова ), рад по допису."
+    },
+    {
+      "id": "2e42b197ba63",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Станово",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Марка Симовића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Станово, ул. Марка Симовића ( од 08:00 до 12:00 часова ), поправка уличне линије."
     },
     {
       "id": "71319fcfe76e",
@@ -776,7 +819,175 @@
       ],
       "reason": null,
       "note": "Корман - Ерови и Речани, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "0933c552126c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Атинска"
+      ],
+      "reason": "квар у шахти",
+      "note": "Аеродром, ул. Атинска ( од 12:00 до 16:00 часова ), квар у шахти."
+    },
+    {
+      "id": "03b0885d9cf5",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Денино брдо",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Шестог пука"
+      ],
+      "reason": "поправка хидранта",
+      "note": "Денино брдо, ул. Шестог пука ( од 12:00 до 16:00 часова ), поправка хидранта."
+    },
+    {
+      "id": "52d48ff669f2",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Лепеница",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Драгослава Срејовића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Лепеница, ул. Драгослава Срејовића ( од 12:00 до 16:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "44a6755a6e77",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Осојак",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Осојак код Њујорк – а"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Осојак, ул. Осојак код Њујорк – а ( од 12:00 до 16:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "5b8aa19d32b0",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Стојановића",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [],
+      "reason": "поправка хидранта",
+      "note": "Колонија, угао Димитрија Туцовића – П.Стојановића ( од 12:00 до 16:00 часова ), поправка хидранта."
+    },
+    {
+      "id": "062d1f5a2f6e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Љубе Вучковића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Аеродром, ул. Љубе Вучковића ( од 16:00 до 19:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "deadb2c8fcf7",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Ердоглија",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Сутјеска"
+      ],
+      "reason": "поправка затварача",
+      "note": "Ердоглија, ул. Сутјеска ( од 16:00 до 19:00 часова ), поправка затварача."
+    },
+    {
+      "id": "f2b1b6e787f5",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Лепеница",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Париске Комуне"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Лепеница, ул. Париске Комуне ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
+    },
+    {
+      "id": "3b72a3598b26",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Осојак",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "9 Југовића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Осојак, ул. 9 Југовића ( од 16:00 до 19:00 часова ), поправка уличне линије."
+    },
+    {
+      "id": "d1d55f0ae6e2",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Пивара",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Стојана Протића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Пивара, ул. Стојана Протића ( од 16:00 до 19:00 часова ), поправка уличне линије."
     },
     {
       "id": "3b79c3049487",
@@ -795,7 +1006,7 @@
       ],
       "reason": null,
       "note": "Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "1116f6d15d95",
@@ -812,7 +1023,7 @@
       ],
       "reason": null,
       "note": "Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "b29d3d4689fc",
@@ -834,7 +1045,7 @@
       ],
       "reason": null,
       "note": "Станово - Циглана, Велико Поље - Кула, Доње Поље, Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "91b30c951a15",
@@ -851,6 +1062,25 @@
       ],
       "reason": null,
       "note": "Горње Комарице",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "fd0e0c65d9b3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-12",
+      "areaLabel": "Крагујевац",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Грошница",
+        "Вињишта",
+        "Трешњевак"
+      ],
+      "reason": null,
+      "note": "Грошница, Вињишта, Трешњевак",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     }
   ],
@@ -1003,7 +1233,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 15
     }
   ]
 }

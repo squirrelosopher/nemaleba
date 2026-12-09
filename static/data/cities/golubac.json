@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "c0cbe550e741",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Голубац",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Барич и Бикиње"
-      ],
-      "reason": null,
-      "note": "Барич и Бикиње",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "31594cf13464",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Барич и Бикиње",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "eed8e329891c",
@@ -58,7 +41,7 @@
       ],
       "reason": null,
       "note": "Војилово, Малешево, Кудреш, Житковица и Снеготин",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

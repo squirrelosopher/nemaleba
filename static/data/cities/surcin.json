@@ -5,7 +5,25 @@
     "nameLatin": "Surčin",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "645e40095e1a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Сурчин",
+      "time": {
+        "start": "08:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "Насеље СУРЧИН: ЛЕОНАРДА ДА ВИНЧИЈА: 1, МЕШЕ СЕЛИМОВИЋА: 4-6,5,9, МИЈЕ АЛЕКСИЋА: 10-22,26-28, ВОЈВОЂАНСКА: 425Х-427,431Б-431Е,435-435Д"
+      ],
+      "reason": null,
+      "note": "Насеље СУРЧИН: ЛЕОНАРДА ДА ВИНЧИЈА: 1, МЕШЕ СЕЛИМОВИЋА: 4-6,5,9, МИЈЕ АЛЕКСИЋА: 10-22,26-28, ВОЈВОЂАНСКА: 425Х-427,431Б-431Е,435-435Д,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-10",

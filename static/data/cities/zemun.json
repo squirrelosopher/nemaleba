@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "8e303b561772",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Земун",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "БРАНКА ПЕШИЋА : 2-4,1-3, ЦАРА ДУШАНА: 46,76-94,120-134,121, ДЕСПОТА ЂУРЂА: 2-20,1-31, ДУНАВСКА: 2-16,1А-23А, КЛАОНИЧКА: 2-16В/1, НАДЕ ДИМИЋ: бб,4-6,1Ц-1Д,5-7, ПРЕГРЕВИЦА : 2-56,60-78,82-94а,98-106,1-53В/2,57-87, СИБИЊАНИН ЈАНКА: 26-40,44А-44А, СЛАВОНСКА: 2-14,1-7Б"
-      ],
-      "reason": null,
-      "note": "БРАНКА ПЕШИЋА : 2-4,1-3, ЦАРА ДУШАНА: 46,76-94,120-134,121, ДЕСПОТА ЂУРЂА: 2-20,1-31, ДУНАВСКА: 2-16,1А-23А, КЛАОНИЧКА: 2-16В/1, НАДЕ ДИМИЋ: бб,4-6,1Ц-1Д,5-7, ПРЕГРЕВИЦА : 2-56,60-78,82-94а,98-106,1-53В/2,57-87, СИБИЊАНИН ЈАНКА: 26-40,44А-44А, СЛАВОНСКА: 2-14,1-7Б,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "758552d459b4",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "АУТОПУТ ЗА НОВИ САД: 72,61,67-75, Насеље АЛТИНА: ЉИЉАНЕ КРСТИЋ : 2А-4,8-16,24-26,1А,5-17Б,27, СИМЕОНА КОНЧАРЕВИЋА : 30,34-40,17-23,27-29,33,39-41,45, УГРИНОВАЧКИ ПУТ: 60-78В,49-51,57А,61-81Њ, ЗИРЕ АДАМОВИЋА : 27, Насеље ЗЕМУН: УГРИНОВАЧКИ ПУТ 10 ДЕО: 31-33, УГРИНОВАЧКИ ПУТ 14 ДЕО: 20,24-26,7-11,31,37,75-79В, УГРИНОВАЧКИ ПУТ 7 ДЕО: 6-10, УГРИНОВАЧКИ ПУТ 8 ДЕО: 6,17,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "2e225823e456",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "МОЗЕРОВА : 72,76Б-76г, ПРВОМАЈСКА: 36А-36Ж,35-37а, ЖИВКА ПЕТРОВИЋА : 20-58,72-84а,88-98Ц,13-13А,19-35,39-53,59А-61З,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
       "id": "3123ece7d07d",
@@ -72,6 +55,23 @@
       ],
       "reason": null,
       "note": "ДРЕНОВА: 2б,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "0b5e3b650e8d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "08:30",
+        "end": "12:30"
+      },
+      "streets": [
+        "АУТОПУТ ЗА НОВИ САД: 180, БАТАЈНИЧКИ ДРУМ: 8Ф,18Б-18Ц,23-23В/5"
+      ],
+      "reason": null,
+      "note": "АУТОПУТ ЗА НОВИ САД: 180, БАТАЈНИЧКИ ДРУМ: 8Ф,18Б-18Ц,23-23В/5,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     }
   ],

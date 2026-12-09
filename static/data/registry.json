@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-12-09T06:10:49.964Z",
+  "generatedAt": "2026-12-09T07:10:46.931Z",
   "summary": {
     "date": "2026-12-09",
-    "electricityOutages": 139,
-    "waterOutages": 0,
+    "electricityOutages": 155,
+    "waterOutages": 16,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
-        "electricityOutages": 19,
+        "electricityOutages": 32,
         "waterOutages": 0
+      },
+      {
+        "id": "kragujevac",
+        "nameCyrillic": "Крагујевац",
+        "electricityOutages": 7,
+        "waterOutages": 15
       },
       {
         "id": "nis",
@@ -18,20 +24,14 @@
         "waterOutages": 0
       },
       {
-        "id": "vrsac",
-        "nameCyrillic": "Вршац",
-        "electricityOutages": 6,
-        "waterOutages": 0
-      },
-      {
-        "id": "kragujevac",
-        "nameCyrillic": "Крагујевац",
-        "electricityOutages": 6,
-        "waterOutages": 0
-      },
-      {
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
+        "electricityOutages": 6,
+        "waterOutages": 1
+      },
+      {
+        "id": "vrsac",
+        "nameCyrillic": "Вршац",
         "electricityOutages": 6,
         "waterOutages": 0
       },
@@ -72,6 +72,12 @@
         "waterOutages": 0
       },
       {
+        "id": "jagodina",
+        "nameCyrillic": "Јагодина",
+        "electricityOutages": 3,
+        "waterOutages": 0
+      },
+      {
         "id": "loznica",
         "nameCyrillic": "Лозница",
         "electricityOutages": 3,
@@ -108,14 +114,14 @@
         "waterOutages": 0
       },
       {
-        "id": "ivanjica",
-        "nameCyrillic": "Ивањица",
+        "id": "gornji-milanovac",
+        "nameCyrillic": "Горњи Милановац",
         "electricityOutages": 2,
         "waterOutages": 0
       },
       {
-        "id": "jagodina",
-        "nameCyrillic": "Јагодина",
+        "id": "ivanjica",
+        "nameCyrillic": "Ивањица",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -224,12 +230,6 @@
       {
         "id": "vlasotince",
         "nameCyrillic": "Власотинце",
-        "electricityOutages": 1,
-        "waterOutages": 0
-      },
-      {
-        "id": "gornji-milanovac",
-        "nameCyrillic": "Горњи Милановац",
         "electricityOutages": 1,
         "waterOutages": 0
       },
@@ -450,7 +450,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 58,
-      "waterOutages": 0
+      "waterOutages": 15
     }
   ],
   "providers": [

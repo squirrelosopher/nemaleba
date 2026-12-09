@@ -5,26 +5,7 @@
     "nameLatin": "Leskovac",
     "branchCyrillic": "Лесковац"
   },
-  "outages": [
-    {
-      "id": "b36dcef16cfc",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Лесковац",
-      "time": {
-        "start": "09:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "Робин Дел",
-        "Мигаловац и Бистрица"
-      ],
-      "reason": null,
-      "note": "Робин Дел, Мигаловац и Бистрица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-10",

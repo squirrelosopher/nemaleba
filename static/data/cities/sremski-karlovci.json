@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "bdaf665db9a0",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-08",
-      "areaLabel": "Сремски Карловци",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Чортановци ; Део насеља Банстол",
-        "Кружна улица."
-      ],
-      "reason": null,
-      "note": "Чортановци ; Део насеља Банстол, Кружна улица.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "2b8402f54aae",
       "utility": "electricity",
       "kind": "planned",
@@ -39,7 +21,7 @@
       ],
       "reason": null,
       "note": "Сремски Карловци ; Део викенд насеља Загуљанац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "52bbfb0d38f7",
@@ -56,7 +38,7 @@
       ],
       "reason": null,
       "note": "Чортановци: Део насеља Банстол, Кружна улица.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
