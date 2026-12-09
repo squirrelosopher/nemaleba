@@ -91,6 +91,45 @@
       "reason": "Санација кварова на водоводној мрежи",
       "note": "Суви Поток Шистекова улица број 28 Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-sreda-09-12-2026-god/"
+    },
+    {
+      "id": "b5e09998acc8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Бор",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Село Брестовац",
+        "Језеро",
+        "Бањско поље 3 и део села Злот (Смолница",
+        "Стари злотски пут",
+        "Злаће",
+        "ВКФ)"
+      ],
+      "reason": null,
+      "note": "Село Брестовац, Језеро, Бањско поље 3 и део села Злот (Смолница, Стари злотски пут, Злаће, ВКФ)",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "7db43c4567f5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Бор",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Села Брестовац и Шарбановац"
+      ],
+      "reason": null,
+      "note": "Села Брестовац и Шарбановац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

@@ -815,6 +815,23 @@
       "sourceUrl": "https://jkpnaissus.co.rs/%d1%80%d0%b0%d0%b4%d0%be%d0%b2%d0%b8-%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-229/"
     },
     {
+      "id": "982deadd5741",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "areaLabel": "Мокра",
+      "time": {
+        "start": null,
+        "end": "18:00"
+      },
+      "streets": [
+        "Српских владара бб"
+      ],
+      "reason": null,
+      "note": "ПРОДУЖЕТАК РАДОВА У СЕЛУ МОКРА родужавају се радови услед сложеног квара у улици Српских владара бб. Због поправке водоводне мреже биће у прекиду водоснабдевање до 18 часова у наведеној улици.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%bd%d0%be%d0%b2%d0%be-%d1%81%d0%b0%d0%be%d0%bf%d1%88%d1%82%d0%b5%d1%9a%d0%b5-%d0%be-%d0%b2%d0%be%d0%b4%d0%be%d1%81%d0%bd%d0%b0%d0%b1%d0%b4%d0%b5%d0%b2%d0%b0%d1%9a%d1%83-31/"
+    },
+    {
       "id": "0f0fa3ce9e6f",
       "utility": "water",
       "kind": "emergency",
@@ -886,6 +903,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
+      "id": "3676b39e93f6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-10",
+      "areaLabel": "Пантелеј",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део Доњег Матејевца;"
+      ],
+      "reason": null,
+      "note": "део Доњег Матејевца;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "512fb42f08d5",
       "utility": "electricity",
       "kind": "planned",
@@ -918,6 +952,96 @@
       "reason": null,
       "note": "делови улица Ђердапске и Јелке Радуловић;",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "fb2ff6a31a2a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пантелеј",
+      "time": {
+        "start": "08:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "део Доњег Матејевца;"
+      ],
+      "reason": null,
+      "note": "део Доњег Матејевца;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "7c8b341b7666",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део Игманске улице;"
+      ],
+      "reason": null,
+      "note": "део Игманске улице;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "c723475e4b7c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "10:30",
+        "end": "12:30"
+      },
+      "streets": [
+        "делови улица Војводе Танкосића (45а)",
+        "Војводе Танкосића први прилаз (1-17);"
+      ],
+      "reason": null,
+      "note": "делови улица Војводе Танкосића (45а), Војводе Танкосића први прилаз (1-17);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "50cf280a847c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пантелеј",
+      "time": {
+        "start": "11:30",
+        "end": "13:30"
+      },
+      "streets": [
+        "делови улица Деспота Ђурђа и Озренске;"
+      ],
+      "reason": null,
+      "note": "делови улица Деспота Ђурђа и Озренске;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "75a570180dd3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "12:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "делови улица Цара Уроша (1-10",
+        "16а",
+        "16б",
+        "26)",
+        "Краљевића Марка (54) и Стевана Немање (24-61);"
+      ],
+      "reason": null,
+      "note": "делови улица Цара Уроша (1-10,16а,16б,26), Краљевића Марка (54) и Стевана Немање (24-61);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -1069,7 +1193,7 @@
     {
       "date": "2026-12-09",
       "electricityOutages": 8,
-      "waterOutages": 5
+      "waterOutages": 6
     }
   ]
 }
