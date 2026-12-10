@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T08:11:26.693Z",
+  "generatedAt": "2026-12-10T09:11:17.784Z",
   "summary": {
     "date": "2026-12-10",
     "electricityOutages": 145,
-    "waterOutages": 20,
+    "waterOutages": 21,
     "affected": [
       {
         "id": "beograd",
@@ -27,7 +27,7 @@
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 8,
-        "waterOutages": 3
+        "waterOutages": 4
       },
       {
         "id": "paracin",
@@ -408,7 +408,7 @@
     {
       "date": "2026-12-10",
       "electricityOutages": 59,
-      "waterOutages": 19
+      "waterOutages": 20
     }
   ],
   "providers": [
@@ -1593,15 +1593,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-10T07:11:19.771Z",
-      "unavailableSince": "2026-12-10T08:11:26.693Z"
-    }
-  ]
+  "unavailable": []
 }
