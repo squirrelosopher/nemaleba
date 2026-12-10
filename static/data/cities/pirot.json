@@ -5,7 +5,42 @@
     "nameLatin": "Pirot",
     "branchCyrillic": "Пирот"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "cc454e923574",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пирот",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део села Барје Чифлик"
+      ],
+      "reason": null,
+      "note": "Део села Барје Чифлик",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "04b1f1cde90b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Пирот",
+      "time": {
+        "start": "11:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Део села Велики Суводол"
+      ],
+      "reason": null,
+      "note": "Део села Велики Суводол",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-11",

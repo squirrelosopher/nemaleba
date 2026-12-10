@@ -5,7 +5,25 @@
     "nameLatin": "Leskovac",
     "branchCyrillic": "Лесковац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "a33b5ade0be3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-11",
+      "areaLabel": "Лесковац",
+      "time": {
+        "start": "10:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "део ул. Спасовданске у Ораовици (од ТС Горње Поље 1 према Сарајевском мосту)"
+      ],
+      "reason": null,
+      "note": "део ул. Спасовданске у Ораовици (од ТС Горње Поље 1 према Сарајевском мосту)",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-11",
