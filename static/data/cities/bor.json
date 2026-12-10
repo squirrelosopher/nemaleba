@@ -101,6 +101,20 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "899462b0f7af",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-10",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Шарбановац – Тимок"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Шарбановац – Тимок Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-cetvrtak-10-12-2026-god/"
+    },
+    {
       "id": "7db43c4567f5",
       "utility": "electricity",
       "kind": "planned",
@@ -267,7 +281,7 @@
     {
       "date": "2026-12-10",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
