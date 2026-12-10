@@ -5,7 +5,25 @@
     "nameLatin": "Savski venac",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "b09a82a85b02",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-12",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": "11:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "ПАСТЕРОВА: 14"
+      ],
+      "reason": null,
+      "note": "ПАСТЕРОВА: 14,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-11",

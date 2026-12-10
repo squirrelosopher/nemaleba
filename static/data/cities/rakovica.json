@@ -5,25 +5,7 @@
     "nameLatin": "Rakovica",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "110b072b31f7",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Раковица",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље РЕСНИК: АЛЕКСАНДРА ВОЈИНОВИЋА: 86А-100"
-      ],
-      "reason": null,
-      "note": "Насеље РЕСНИК: АЛЕКСАНДРА ВОЈИНОВИЋА: 86А-100,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-11",
@@ -172,7 +154,7 @@
     },
     {
       "date": "2026-12-10",
-      "electricityOutages": 1,
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
