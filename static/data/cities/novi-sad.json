@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "d6995c5fffd1",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-02",
-      "areaLabel": "Сремским Карловцима",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Виноградарска улица"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Виноградарска улица у Сремским Карловцима.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-2-12-2026/"
-    },
-    {
-      "id": "d16c7e007fd0",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-02",
-      "areaLabel": "Сремским Карловцима",
-      "time": {
-        "start": null,
-        "end": "17:00"
-      },
-      "streets": [
-        "Прерадовићева и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Прерадовићева и околне улице у Сремским Карловцима.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-2-12-2026/"
-    },
-    {
       "id": "7af87651d629",
       "utility": "water",
       "kind": "emergency",
@@ -403,11 +369,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-10",
-      "electricityOutages": 3,
-      "waterOutages": 2
-    },
-    {
       "date": "2026-11-11",
       "electricityOutages": 0,
       "waterOutages": 0
@@ -551,6 +512,11 @@
       "date": "2026-12-09",
       "electricityOutages": 2,
       "waterOutages": 3
+    },
+    {
+      "date": "2026-12-10",
+      "electricityOutages": 3,
+      "waterOutages": 1
     }
   ]
 }
