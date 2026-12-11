@@ -7,142 +7,6 @@
   },
   "outages": [
     {
-      "id": "ff45dd9279ed",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Вишњак",
-      "time": {
-        "start": "05:45",
-        "end": "12:00"
-      },
-      "streets": [
-        "Милоја Радосављевића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Хаваријска искључења на дан 03.12.2026. \n \n Вишњак, ул. Милоја Радосављевића ( од 05:45 до 12:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "523340bb3343",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Босанска"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Аеродром, ул. Босанска ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "74db8b4443a1",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Ердоглија",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Копаоничка"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Ердоглија, ул. Копаоничка ( од 08:00 до 12:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "04cf6ee88183",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Краљевачког Батаљона"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Станово, ул. Краљевачког Батаљона ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "5a4dac3f290b",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Белошевац",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Достојевскиг"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Белошевац, ул. Достојевскиг ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "64fc6e593634",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Ђурисело",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Липе"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Ђурисело, ул. Липе ( од 12:00 до 16:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "074aa5b466d6",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Ердоглија",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Милана Вукоса"
-      ],
-      "reason": "поправка хидранта",
-      "note": "Ердоглија, ул. Милана Вукоса ( од 12:00 до 16:00 часова ), поправка хидранта."
-    },
-    {
-      "id": "7053febea086",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-03",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-03-12-2026/",
-      "areaLabel": "Ердоглија",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Сувоборска"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Ердоглија, ул. Сувоборска ( од 12:00 до 16:00 часова ), поправка уличне линије."
-    },
-    {
       "id": "bcefb1bf0f88",
       "utility": "water",
       "kind": "emergency",
@@ -1051,11 +915,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-11",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-12",
       "electricityOutages": 2,
       "waterOutages": 9
@@ -1199,6 +1058,11 @@
       "date": "2026-12-10",
       "electricityOutages": 2,
       "waterOutages": 9
+    },
+    {
+      "date": "2026-12-11",
+      "electricityOutages": 2,
+      "waterOutages": 0
     }
   ]
 }
