@@ -5,42 +5,7 @@
     "nameLatin": "Valjevo",
     "branchCyrillic": "Ваљево"
   },
-  "outages": [
-    {
-      "id": "4e1e7a3dd9b5",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Ваљево",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "КУпци дела ул. Душанове( од Ул.Карађорђеве до ул. Пантићеве)"
-      ],
-      "reason": null,
-      "note": "КУпци дела ул. Душанове( од Ул.Карађорђеве до ул. Пантићеве)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "527c11786151",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Ваљево",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Купци дела ул. Душанове ( од ул. Селимира Ђорђевића до ул. Цара Лазара)"
-      ],
-      "reason": null,
-      "note": "Купци дела ул. Душанове ( од ул. Селимира Ђорђевића до ул. Цара Лазара)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-12",

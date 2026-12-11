@@ -7,21 +7,123 @@
   },
   "outages": [
     {
-      "id": "f43da0fe3f37",
+      "id": "3e49d68f6ecc",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-10",
+      "date": "2026-12-14",
       "areaLabel": "Суботица",
       "time": {
         "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Суботица: Јурај Арнолда, Моравичка, Гружанска."
+      ],
+      "reason": null,
+      "note": "Суботица: Јурај Арнолда, Моравичка, Гружанска.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "840d060b744f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "09:10",
+        "end": "10:10"
+      },
+      "streets": [
+        "Суботица: Стевана Филиповића са околином."
+      ],
+      "reason": null,
+      "note": "Суботица: Стевана Филиповића са околином.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "16686561f1bf",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "10:00",
+        "end": "11:30"
+      },
+      "streets": [
+        "Бајмок: Цара Лазара, Мије Мандића, ЈНА, Владе Ћетковића, Иве Лоле Рибара, Шандора Петефија, Млинска, Карађорђева, Мије Мандића, Косовски трг, Партизанска, И.Л.Рибара, Зрињска, ЈНА, Трг М. Тита, Моше Пијаде, Трумбићева, Штросмајерова."
+      ],
+      "reason": null,
+      "note": "Бајмок: Цара Лазара, Мије Мандића, ЈНА, Владе Ћетковића, Иве Лоле Рибара, Шандора Петефија, Млинска, Карађорђева, Мије Мандића, Косовски трг, Партизанска, И.Л.Рибара, Зрињска, ЈНА, Трг М. Тита, Моше Пијаде, Трумбићева, Штросмајерова.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "0cf1001e2947",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "11:00",
         "end": "12:00"
       },
       "streets": [
-        "Бајмок: у насељу Мишићево у улици: Карловачка."
+        "Суботица: Шидска 11, Грабовачка бр. (9, 13, 14, 15, 19, 21, отворени Базен)."
       ],
       "reason": null,
-      "note": "Бајмок: у насељу Мишићево у улици: Карловачка.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+      "note": "Суботица: Шидска 11, Грабовачка бр. (9, 13, 14, 15, 19, 21, отворени Базен).",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "f5770e368981",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "11:10",
+        "end": "12:10"
+      },
+      "streets": [
+        "Суботица: Фрање Клуза са околином"
+      ],
+      "reason": null,
+      "note": "Суботица: Фрање Клуза са околином",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "49650898f6b6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Суботица: Сивачки пут између бр.( 2 и 20 ), Рашка бр.34, Крушедолска бр.2 у околини."
+      ],
+      "reason": null,
+      "note": "Суботица: Сивачки пут између бр.( 2 и 20 ), Рашка бр.34, Крушедолска бр.2 у околини.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "52aa76a474fe",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Суботица",
+      "time": {
+        "start": "13:10",
+        "end": "14:10"
+      },
+      "streets": [
+        "Суботица: Мажуранићева бр.( 18, 25, 27 ), Лазе Мамужића бр.( 20/А, 21, 22 ), Свете Катарине између ( Лазе Мамужића и Мажуранићеве ) и између ( Жарка Васиљевића и Гајеве ) у околини."
+      ],
+      "reason": null,
+      "note": "Суботица: Мажуранићева бр.( 18, 25, 27 ), Лазе Мамужића бр.( 20/А, 21, 22 ), Свете Катарине између ( Лазе Мамужића и Мажуранићеве ) и између ( Жарка Васиљевића и Гајеве ) у околини.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

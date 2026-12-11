@@ -7,42 +7,6 @@
   },
   "outages": [
     {
-      "id": "d8ccb54dbb62",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "08:07",
-        "end": "15:07"
-      },
-      "streets": [
-        "У Матарушкој Бањи Пећинац",
-        "У Жичи код Енергетре"
-      ],
-      "reason": null,
-      "note": "У Матарушкој Бањи Пећинац,У Жичи код Енергетре",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "8f890b880402",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "08:11",
-        "end": "13:11"
-      },
-      "streets": [
-        "У Буковици према фарми",
-        "Самаила Лукавац"
-      ],
-      "reason": null,
-      "note": "У Буковици према фарми,Самаила Лукавац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "75bde81fbdc2",
       "utility": "electricity",
       "kind": "planned",
@@ -58,7 +22,7 @@
       ],
       "reason": null,
       "note": "У Самаилима, Буковици заселак Бажалци.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [

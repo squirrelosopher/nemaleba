@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "b25692f537be",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Топола",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "ул.Јарменовачка река(од водозахвата према планини) Јарменовци"
-      ],
-      "reason": null,
-      "note": "ул.Јарменовачка река(од водозахвата према планини) Јарменовци",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b4a1fcfd8fab",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,25 @@
       ],
       "reason": null,
       "note": "Без напајања ће бити део села Јеленац.Потрошачи који се напајају из трафостанице Кула Јеленац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "0b14d879c973",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Топола",
+      "time": {
+        "start": "08:30",
+        "end": "13:00"
+      },
+      "streets": [
+        "Без напајања ће бити део села Сараново.Потрошачи који се напајају из трафостаница:Кула Дугићи",
+        "Ивошевићи и Дубочар 1 и 2"
+      ],
+      "reason": null,
+      "note": "Без напајања ће бити део села Сараново.Потрошачи који се напајају из трафостаница:Кула Дугићи,Ивошевићи и Дубочар 1 и 2",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

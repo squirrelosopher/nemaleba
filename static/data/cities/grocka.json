@@ -5,7 +5,25 @@
     "nameLatin": "Grocka",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "5ca6852a1e5a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Гроцка",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље КАЛУЂЕРИЦА: КРАЉА ПЕТРА ПРВОГ: 18-20, МОШЕ ПИЈАДЕ: 2-18,1-11"
+      ],
+      "reason": null,
+      "note": "Насеље КАЛУЂЕРИЦА: КРАЉА ПЕТРА ПРВОГ: 18-20, МОШЕ ПИЈАДЕ: 2-18,1-11,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-12",

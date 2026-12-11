@@ -5,7 +5,25 @@
     "nameLatin": "Inđija",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "ba46be8ddcbc",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Инђија",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "планирани радови Инђија: ул. Југ Богдана од ул.М.Стојановића до краја улице"
+      ],
+      "reason": null,
+      "note": "планирани радови Инђија: ул. Југ Богдана од ул.М.Стојановића до краја улице",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-12",

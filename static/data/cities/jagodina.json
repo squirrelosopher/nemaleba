@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "d9ebe0a6c311",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Јагодина",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Стамбена згр.у ул Македонској ул. бр-2;4;6 и 8; Део ул. Радмиле Ђорђевић и Део ул Алексе Шантић"
-      ],
-      "reason": null,
-      "note": "Стамбена згр.у ул Македонској ул. бр-2;4;6 и 8; Део ул. Радмиле Ђорђевић и Део ул Алексе Шантић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "9d1c259a7c5f",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Део села Врановац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "73cc0070065e",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "Део села Врановац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [

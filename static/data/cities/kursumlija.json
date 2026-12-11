@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "a3ab0629a621",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-10",
-      "areaLabel": "Куршумлија",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Дединац",
-        "Белољин"
-      ],
-      "reason": null,
-      "note": "Дединац, Белољин",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "5c04bd31408c",
       "utility": "electricity",
       "kind": "planned",
@@ -40,7 +22,7 @@
       ],
       "reason": null,
       "note": "Дединац, Белољин",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "680398aa6b2d",
@@ -57,7 +39,7 @@
       ],
       "reason": null,
       "note": "Вука Карађжића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
