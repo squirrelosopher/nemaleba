@@ -54,6 +54,21 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "089e800a6270",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-11",
+      "areaLabel": "Меленци",
+      "time": {
+        "start": null,
+        "end": "15:30"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "МЕЛЕНЦИ – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 15:30 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-11-12-2026-godine/"
+    },
+    {
       "id": "ba7029dec29a",
       "utility": "electricity",
       "kind": "planned",
@@ -220,7 +235,7 @@
     {
       "date": "2026-12-11",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

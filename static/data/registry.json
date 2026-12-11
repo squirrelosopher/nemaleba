@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T10:11:19.131Z",
+  "generatedAt": "2026-12-11T12:11:16.984Z",
   "summary": {
     "date": "2026-12-11",
     "electricityOutages": 126,
-    "waterOutages": 16,
+    "waterOutages": 18,
     "affected": [
       {
         "id": "beograd",
@@ -15,7 +15,7 @@
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 5,
-        "waterOutages": 8
+        "waterOutages": 9
       },
       {
         "id": "nis",
@@ -48,6 +48,12 @@
         "waterOutages": 0
       },
       {
+        "id": "zrenjanin",
+        "nameCyrillic": "Зрењанин",
+        "electricityOutages": 2,
+        "waterOutages": 1
+      },
+      {
         "id": "ivanjica",
         "nameCyrillic": "Ивањица",
         "electricityOutages": 3,
@@ -74,12 +80,6 @@
       {
         "id": "vrsac",
         "nameCyrillic": "Вршац",
-        "electricityOutages": 2,
-        "waterOutages": 0
-      },
-      {
-        "id": "zrenjanin",
-        "nameCyrillic": "Зрењанин",
         "electricityOutages": 2,
         "waterOutages": 0
       },
@@ -402,7 +402,7 @@
     {
       "date": "2026-12-11",
       "electricityOutages": 75,
-      "waterOutages": 16
+      "waterOutages": 17
     }
   ],
   "providers": [
