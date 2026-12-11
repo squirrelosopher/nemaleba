@@ -93,6 +93,21 @@
       "reason": null,
       "note": "Села Брестовац и Шарбановац",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "e59aaca028f9",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-11",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Суваја",
+        "Борско језеро"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Суваја Борско језеро Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-petak-11-12-2026-god/"
     }
   ],
   "history": [
@@ -244,7 +259,7 @@
     {
       "date": "2026-12-11",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
