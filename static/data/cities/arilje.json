@@ -5,7 +5,25 @@
     "nameLatin": "Arilje",
     "branchCyrillic": "Ужице"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "4ebf4b3de66b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-13",
+      "areaLabel": "Ариље",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Село: Богојевићи, дое Латвице од Црепане до Ступачког потока."
+      ],
+      "reason": null,
+      "note": "Село: Богојевићи, дое Латвице од Црепане до Ступачког потока.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-12",

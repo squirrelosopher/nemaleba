@@ -5,25 +5,7 @@
     "nameLatin": "Novi Beograd",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "29a6b236df5f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": "08:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "СУРЧИНСКА: 27-35"
-      ],
-      "reason": null,
-      "note": "СУРЧИНСКА: 27-35,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-12",
@@ -172,7 +154,7 @@
     },
     {
       "date": "2026-12-11",
-      "electricityOutages": 1,
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

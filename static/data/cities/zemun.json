@@ -5,7 +5,25 @@
     "nameLatin": "Zemun",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "099a275b35a9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "РУСКА: 22,15"
+      ],
+      "reason": null,
+      "note": "РУСКА: 22,15,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-12",

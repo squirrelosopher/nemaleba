@@ -196,23 +196,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "dd5faefe8915",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-14",
-      "areaLabel": "Параћин",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Део села Поповац"
-      ],
-      "reason": null,
-      "note": "Део села Поповац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
-    },
-    {
       "id": "2a29d17d10a6",
       "utility": "electricity",
       "kind": "planned",
@@ -229,6 +212,23 @@
       ],
       "reason": null,
       "note": "део Франше Де Переа,део Моравске, део Тониног Сокачета",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "dd5faefe8915",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-14",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део села Поповац"
+      ],
+      "reason": null,
+      "note": "Део села Поповац",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     },
     {
