@@ -43,6 +43,12 @@ async function expectNoHorizontalScroll(page: Page): Promise<void> {
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
 }
 
+// Typing into a prerendered page before it has hydrated sets the value with nobody
+// listening, so the list never opens. Slower CI WebKit hit that window now and then.
+async function hydrated(page: Page): Promise<void> {
+  await expect(page.locator('html')).not.toHaveAttribute('data-hydrating');
+}
+
 test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(now);
 });
@@ -51,6 +57,7 @@ for (const query of ['Niš', 'Ниш']) {
   test(`finds Niš from ${query} and switches utility schedules by touch`, async ({ page }) => {
     await page.route('**/data/cities/nis.json', (route) => route.fulfill({ json: schedule }));
     await page.goto('/');
+    await hydrated(page);
     await page.getByRole('combobox').fill(query);
     await page.getByRole('option', { name: 'Niš', exact: true }).tap();
 
@@ -73,6 +80,7 @@ for (const query of ['Niš', 'Ниш']) {
 for (const query of ['Đenerala Kovačevića', 'Ђенерала Ковачевића']) {
   test(`finds the Kragujevac street from ${query}`, async ({ page }) => {
     await page.goto('/');
+    await hydrated(page);
     await page.getByRole('combobox').fill(query);
     await page.getByRole('option', { name: /Đenerala Kovačevića\s+Kragujevac/ }).tap();
 
@@ -232,7 +240,7 @@ test('reads the registry again when a tab left open navigates', async ({ page })
   });
   await page.route('**/data/cities/nis.json', (route) => route.fulfill({ json: { ...schedule, outages: [] } }));
   await page.goto('/');
-  await expect(page.locator('html')).not.toHaveAttribute('data-hydrating');
+  await hydrated(page);
 
   await page.clock.setFixedTime(opened + 11 * 60 * 1000);
   await page.getByRole('combobox').fill('Niš');
@@ -303,6 +311,7 @@ test('offers the street of the city being read before the same name elsewhere', 
     json: { city: { id: 'zemun', nameCyrillic: 'Земун', nameLatin: 'Zemun', branchCyrillic: 'Београд' }, outages: [], history: [] }
   }));
   await page.goto('/zemun/');
+  await hydrated(page);
   await page.getByRole('combobox').fill('Njegoševa');
 
   await page.getByRole('option', { name: /Njegoševa\s+Zemun/ }).tap();
