@@ -1,6 +1,6 @@
 import type { RawOutage, TimeWindow } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
-import { clock, dateFromPhrase, onEachDay, postingDay } from './dates';
+import { announcedDayAndMonth, clock, onEachDay, postingDay } from './dates';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
 import { municipalitiesOf } from '../registry/cityRollup';
 
@@ -22,6 +22,7 @@ const HEADING = /(?:^|\.\s+)(\p{Lu}{3,}(?:\s+[\p{Lu}\d]+)+)/gu;
 // Deliberately narrow: "НА ВОДОВОДНОЈ МРЕЖИ" is not a place.
 const PLACE_IN_HEADING = /(?:НАСЕЉУ|СЕЛУ|ОПШТИНИ)\s+(.+)$/u;
 const PLANNED = /ПЛАНИРАН|НАЈАВ/u;
+const DANGLING_CAPITAL = /\s+(\p{Lu})$/u;
 
 const FROM_UNTIL = /од\s+(\d{1,2})(?:[:.](\d{2}))?\s+до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати|ч)/i;
 const UNTIL = /до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати|ч)/i;
@@ -67,6 +68,8 @@ function streetsOf(text: string): string[] {
 
 interface Section {
   heading: string;
+  // The drop cap the heading match took from the first word of the body.
+  lead: string;
   body: string;
 }
 
@@ -75,15 +78,21 @@ function sections(text: string): Section[] {
   const headings = [...text.matchAll(HEADING)];
 
   if (headings.length === 0) {
-    return [{ heading: '', body: text }];
+    return [{ heading: '', lead: '', body: text }];
   }
 
   return headings.map((match, index) => {
     const start = (match.index ?? 0) + match[0].length;
     const end = headings[index + 1]?.index ?? text.length;
-    // Drop a dangling single capital, which is the "У" that opens the next sentence.
-    const label = match[1].trim().replace(/\s+\p{Lu}$/u, '');
-    return { heading: label, body: text.slice(start, end).trim() };
+    // A dangling single capital is the drop cap that opens the next sentence: "Н ужни",
+    // "У след", but also the word "У" of "У суботу 5. септембра". Which one it is cannot be
+    // told, so the body keeps its text as published and the capital is kept apart.
+    const heading = match[1].trim();
+    return {
+      heading: heading.replace(DANGLING_CAPITAL, ''),
+      lead: heading.match(DANGLING_CAPITAL)?.[1] ?? '',
+      body: text.slice(start, end).trim()
+    };
   });
 }
 
@@ -101,7 +110,10 @@ export function parseNisAnnouncement(
     const label = section.heading || heading;
     const place = label.match(PLACE_IN_HEADING)?.[1]?.trim();
     const text = `${section.heading} ${section.body}`.trim();
-    const stated = dateFromPhrase(section.body, published);
+    // Only a phrase that reads as a date: the first "N. месеца" in a section is as often a
+    // street ("25. Маја број 72", "8.марта 16") as the day of the works.
+    // The drop cap is read as the word "У" here, the one reading in which it can matter.
+    const stated = announcedDayAndMonth(`${section.lead} ${section.body}`, published);
     const days = stated ? { dates: [stated] } : postingDay(published, section.body);
 
     return onEachDay(days, {

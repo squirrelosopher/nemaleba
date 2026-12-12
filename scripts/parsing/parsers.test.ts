@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, UTILITIES } from '../../src/lib/domain/utility';
 import type { WordPressPost } from '../sources/wordPressPosts';
@@ -318,5 +318,203 @@ describe('a day and month with no year', () => {
     expect(dateFromPhrase('у суботу, 2. јануара', '2026-12-30T09:00:00')).toBe('2027-01-02');
     expect(dateFromPhrase('у четвртак, 31. децембра', '2027-01-02T09:00:00')).toBe('2026-12-31');
     expect(dateFromPhrase('у петак, 29. августа', '2026-08-27T09:00:00')).toBe('2026-08-29');
+  });
+});
+
+describe('Niš dates', () => {
+  const SOURCE = 'https://naissus.info/x';
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  function nisPost(published: string): WordPressPost {
+    const post = posts('naissus-nis.json').find((candidate) => candidate.date.startsWith(published));
+
+    if (!post) {
+      throw new Error(`No Naissus fixture post from ${published}`);
+    }
+
+    return post;
+  }
+
+  function nisRows(post: WordPressPost): RawOutage[] {
+    return parseNisAnnouncement(post.title.rendered, post.content.rendered, post.date, post.link);
+  }
+
+  it('does not read the street "25. Маја" as the day of the works', () => {
+    const rows = nisRows(nisPost('2026-09-01'));
+    const street = rows.find((row) => row.note?.includes('25. Маја број 72'));
+
+    expect(rows.map((row) => row.date)).not.toContain('2026-05-25');
+    expect(street).toMatchObject({ date: '2026-09-01', dateNotStated: true });
+  });
+
+  it('does not read the house "8.марта 16" as the day of the works', () => {
+    const rows = nisRows(nisPost('2026-09-04T08'));
+    const street = rows.find((row) => row.note?.includes('8.марта 16'));
+
+    expect(rows.map((row) => row.date)).not.toContain('2026-03-08');
+    expect(street).toMatchObject({ date: '2026-09-04', dateNotStated: true });
+  });
+
+  it('still reads the day a weekend notice announces', () => {
+    const rows = nisRows(nisPost('2026-09-04T14'));
+    const saturday = rows.find((row) => row.note?.includes('У суботу 5. септембра'));
+
+    expect(saturday?.date).toBe('2026-09-05');
+    expect(saturday?.dateNotStated).toBeUndefined();
+  });
+
+  it('does not read "Булевар 12. фебруара" as a date', () => {
+    const [row] = parseNisAnnouncement(
+      'КВАРОВИ НА ВОДОВОДНОЈ МРЕЖИ',
+      '<p>ПОПРАВКА КВАРА У НАСЕЉУ ЦЕНТАР Због квара до 14 часова без воде ће бити потрошачи ' +
+        'у улици Булевар 12. фебруара.</p>',
+      '2026-09-01T08:00:00',
+      SOURCE
+    );
+
+    expect(row).toMatchObject({ date: '2026-09-01', dateNotStated: true });
+  });
+
+  it('falls back to the posting day, with a warning, for a date weeks away', () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const [row] = parseNisAnnouncement(
+      'ПЛАНИРАНИ РАДОВИ',
+      '<p>ПЛАНИРАНИ РАДОВИ У НАСЕЉУ ЦЕНТАР У суботу 5. децембра планирани су радови у улици ' +
+        'Обреновићевој од 8 до 14 часова.</p>',
+      '2026-09-01T08:00:00',
+      SOURCE
+    );
+
+    expect(row).toMatchObject({ date: '2026-09-01', dateNotStated: true });
+    expect(warn).toHaveBeenCalledWith(expect.stringContaining('5. децембра'));
+  });
+});
+
+describe('a day stated in the body wins over the posting day', () => {
+  const SOURCE = 'https://example.rs/x';
+
+  it('Sremska Mitrovica reads "21. августа 2026" from the fixture', () => {
+    const post = posts('sremska-mitrovica.json').find((candidate) =>
+      candidate.date.startsWith('2026-08-20')
+    );
+    const rows = parseWaterProse(post?.content.rendered ?? '', post?.date ?? '', SOURCE, {
+      city: 'Сремска Митровица',
+      nominative: NOMINATIVE
+    });
+
+    expect(rows.length).toBeGreaterThan(0);
+    expect(rows.every((row) => row.date === '2026-08-21')).toBe(true);
+  });
+
+  it('Sremska Mitrovica reads "12. јуна" with no year', () => {
+    const [row] = parseWaterProse(
+      '<p>Због планираних радова у петак, 12. јуна, у времену од 10 до 14 часова без воде ' +
+        'ће бити потрошачи у улици Фрушкогорској.</p>',
+      '2026-06-11T09:00:00',
+      SOURCE,
+      { city: 'Сремска Митровица', nominative: NOMINATIVE }
+    );
+
+    expect(row).toMatchObject({ date: '2026-06-12' });
+    expect(row.dateNotStated).toBeUndefined();
+  });
+
+  it('Pančevo reads "1. септембра 2026" from the fixture', () => {
+    const post = posts('pancevo.json').find((candidate) => candidate.date.startsWith('2026-08-31'));
+    const rows = parseWaterProse(post?.content.rendered ?? '', post?.date ?? '', SOURCE, {
+      city: 'Панчево',
+      nominative: NOMINATIVE
+    });
+
+    expect(rows.map((row) => row.date)).toContain('2026-09-01');
+  });
+
+  it('Novi Sad reads the body when the title carries no date', () => {
+    const [row] = parseNoviSadAnnouncement(
+      'Сервисне информације',
+      '<p>Због радова у суботу, 12. септембра, од 8 до 13 сати без воде ће бити Футошка улица.</p>',
+      '2026-09-11T09:00:00',
+      SOURCE
+    );
+
+    expect(row).toMatchObject({ date: '2026-09-12' });
+  });
+
+  it('Ruma reads "дана 12. јуна" with no year', () => {
+    const [row] = parseRumaAnnouncement(
+      'Обавештење – Рума',
+      '<p>Дана 12. јуна у периоду од 8 до 12 часова без водоснабдевања ће остати потрошачи: ' +
+        'Главна улица.</p>',
+      '2026-06-10T09:00:00',
+      SOURCE
+    );
+
+    expect(row).toMatchObject({ date: '2026-06-12', kind: OutageKind.Planned });
+  });
+
+  it('Inđija reads "у четвртак, 16. априла" with no year', () => {
+    const [row] = parseIndjijaAnnouncement(
+      '<p>Обавештавају се потрошачи у насељу Марадик, да ће у четвртак, 16. априла, у периоду ' +
+        '8-12 часова бити прекинуто водоснабдевање.</p>',
+      '2026-04-15T09:00:00',
+      SOURCE,
+      OutageKind.Planned
+    );
+
+    expect(row).toMatchObject({ date: '2026-04-16' });
+  });
+
+  it('Bor reads the body when the title carries no date', () => {
+    const [row] = parseBorWorkPlan(
+      'Dnevni plan rada',
+      '<h3>Dnevni plan rada (Utorak) 08.09.2026. god.</h3>' +
+        '<p><b>1. Sanacija kvarova na vodovodnoj mreži:</b></p><ul><li>Gornja zona</li></ul>',
+      '2026-09-07T09:00:00',
+      SOURCE
+    );
+
+    expect(row).toMatchObject({ date: '2026-09-08' });
+  });
+});
+
+describe('works over several days', () => {
+  const SOURCE = 'https://example.rs/x';
+
+  it('gives "од 01.12. до 03.12.2026." a row for each day', () => {
+    const rows = parseIndjijaAnnouncement(
+      '<p>Обавештавају се потрошачи у насељу Бешка да ће од 01.12. до 03.12.2026. године, ' +
+        'у периоду од 8 до 14 часова, бити прекинуто водоснабдевање.</p>',
+      '2026-11-30T09:00:00',
+      SOURCE,
+      OutageKind.Planned
+    );
+
+    expect(rows.map((row) => row.date)).toEqual(['2026-12-01', '2026-12-02', '2026-12-03']);
+  });
+
+  it('gives Čačak\'s "15.-17.08.2026." a row for each day', () => {
+    const rows = parseCacakNotice(
+      'Извођење радова на раскрсници улица Немањине и Кнеза Милоша у периоду 15.-17.08.2026. године',
+      '2026-08-14T09:00:00',
+      SOURCE
+    );
+
+    expect(rows.map((row) => row.date)).toEqual(['2026-08-15', '2026-08-16', '2026-08-17']);
+  });
+
+  it('stops at fourteen days', () => {
+    const rows = parseIndjijaAnnouncement(
+      '<p>Обавештавају се потрошачи у насељу Бешка да ће од 01.12. до 31.12.2026. године ' +
+        'бити прекинуто водоснабдевање.</p>',
+      '2026-11-30T09:00:00',
+      SOURCE,
+      OutageKind.Planned
+    );
+
+    expect(rows).toHaveLength(14);
+    expect(rows.at(-1)?.date).toBe('2026-12-14');
   });
 });

@@ -1,7 +1,7 @@
 import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, stripTags } from './html';
-import { onEachDay, postingDay, statedDaysIn } from './dates';
+import { announcedDayAndMonth, onEachDay, postingDay, statedDaysIn } from './dates';
 import { splitStreetList, timeWindowIn } from './waterInterruption';
 
 const CITY = 'Рума';
@@ -30,7 +30,8 @@ export function parseRumaAnnouncement(
 
   const area = heading.match(TITLE_AREA)?.[1]?.trim() ?? CITY;
   const municipality = NEIGHBOURING_MUNICIPALITIES.has(area) ? area : CITY;
-  const announced = statedDaysIn(body);
+  const yearless = announcedDayAndMonth(body, postedAt);
+  const announced = statedDaysIn(body) ?? (yearless ? [yearless] : null);
   const days = announced ? { dates: announced } : postingDay(postedAt, body);
 
   const listed =

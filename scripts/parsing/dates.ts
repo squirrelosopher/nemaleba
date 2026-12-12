@@ -4,10 +4,15 @@ import { MONTH_NAME, monthFromGenitive } from './serbianMonths';
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 // A notice for works that run longer than two weeks is a restriction regime rather than a
-// list of days, and a row for each of them would bury every other outage in the city. Such
-// a notice keeps its first day only; the full range stays in front of the reader in the
-// note, which carries the announcement text.
+// list of days, and a row for every one of them would bury every other outage in the city.
+// Such a notice gets its first fortnight; the full range stays in front of the reader in
+// the note, which carries the announcement text.
 const MAX_ANNOUNCED_DAYS = 14;
+
+// Notices speak of the coming days. A yearless "N. месеца" further than this from the day
+// of posting is a street or an anniversary that slipped past the phrase check below, and
+// trusting it would show the outage on a day nobody announced.
+const MAX_DAYS_FROM_POSTING = 10;
 
 const POSTED_DAY = /^\d{4}-\d{2}-\d{2}/;
 const ISO_DATE = /(\d{4})-(\d{2})-(\d{2})/;
@@ -29,6 +34,18 @@ const WORDED_SPAN = new RegExp(
 );
 // Naissus writes "29. августа" with no year at all.
 const DAY_AND_MONTH = new RegExp(`(\\d{1,2})\\.?\\s*(${MONTH_NAME})`, 'i');
+// Many street names are a day and a month: "25. Маја", "8. марта", "Булевар 12. фебруара".
+// A yearless date is read as the day of the works only where it reads as one: right after
+// "у", "дана" or "за", with or without a weekday between ("У суботу 5. септембра", "дана
+// 12. јуна"). Requiring the preposition directly before the day is what keeps out "улици
+// 22. ...", "Булевар 12. фебруара" and "– 25. Маја": a street word or a dash stands there
+// instead. A number after the month is a house number ("25. Маја број 72", "8.марта 16")
+// unless it is a four-digit year.
+const ANNOUNCED_DAY_AND_MONTH = new RegExp(
+  `(?<!\\p{L})(?:у|дана|за)\\s+(?:(?:${WEEKDAY})\\s*,?\\s*)?(\\d{1,2})\\.?\\s*(${MONTH_NAME})(?!\\p{L})` +
+    `(?!\\s*(?:број|бр\\.)?\\s*\\d{1,3}(?!\\d))`,
+  'iu'
+);
 const TODAY = /(?<!\p{L})данас(?!\p{L})/iu;
 const TOMORROW = /(?<!\p{L})сутра(?!\p{L})/iu;
 
@@ -74,11 +91,9 @@ function daysFrom(first: string | null, last: string | null): string[] | null {
 
   const count = Math.round((Date.parse(last) - Date.parse(first)) / DAY_MS) + 1;
 
-  if (count > MAX_ANNOUNCED_DAYS) {
-    return [first];
-  }
-
-  return Array.from({ length: count }, (_, offset) => addDays(first, offset));
+  return Array.from({ length: Math.min(count, MAX_ANNOUNCED_DAYS) }, (_, offset) =>
+    addDays(first, offset)
+  );
 }
 
 /** The first dd.mm.yyyy or yyyy-mm-dd date in the text. */
@@ -119,6 +134,33 @@ export function dateFromPhrase(phrase: string, postedAt: string): string | null 
   return candidates.reduce((nearest, date) =>
     Math.abs(Date.parse(date) - posted) < Math.abs(Date.parse(nearest) - posted) ? date : nearest
   );
+}
+
+/**
+ * The day of the works when the text names it with no year: "у суботу 5. септембра". Only a
+ * phrase that reads as a date counts (see ANNOUNCED_DAY_AND_MONTH), in the year nearest the
+ * posting day, and only within MAX_DAYS_FROM_POSTING of it. A phrase further off is logged
+ * and ignored, so the caller falls back to the posting day and flags it as not stated.
+ */
+export function announcedDayAndMonth(text: string, postedAt: string): string | null {
+  const phrase = text.match(ANNOUNCED_DAY_AND_MONTH)?.[0];
+  const date = phrase ? dateFromPhrase(phrase, postedAt) : null;
+
+  if (!phrase || !date) {
+    return null;
+  }
+
+  const distance = Math.abs(Date.parse(date) - Date.parse(postedDay(postedAt))) / DAY_MS;
+
+  if (distance > MAX_DAYS_FROM_POSTING) {
+    console.warn(
+      `Ignoring "${phrase}": ${date} is ${Math.round(distance)} days from posting on ` +
+        `${postedDay(postedAt)}; using the posting day`
+    );
+    return null;
+  }
+
+  return date;
 }
 
 interface DateReading {
@@ -260,6 +302,13 @@ export function announcedDays(passages: string[], postedAt: string): AnnouncedDa
 
     if (stated) {
       return { dates: stated };
+    }
+
+    // A passage with no dated day may still name one without a year ("у петак, 12. јуна").
+    const yearless = announcedDayAndMonth(passage, postedAt);
+
+    if (yearless) {
+      return { dates: [yearless] };
     }
   }
 

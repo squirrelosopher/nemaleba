@@ -177,8 +177,12 @@ describe('reading the days a notice names', () => {
     ]);
   });
 
-  it('keeps only the first day of a range longer than two weeks', () => {
-    expect(statedDaysIn('од 01.09.2026. до 31.12.2026.')).toEqual(['2026-09-01']);
+  it('keeps the first fortnight of a range longer than two weeks', () => {
+    const days = statedDaysIn('од 01.09.2026. до 31.12.2026.');
+
+    expect(days).toHaveLength(14);
+    expect(days?.[0]).toBe('2026-09-01');
+    expect(days?.at(-1)).toBe('2026-09-14');
   });
 
   it('does not read a street named after a date as one', () => {

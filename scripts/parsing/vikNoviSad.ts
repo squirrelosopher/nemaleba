@@ -61,7 +61,9 @@ export function parseNoviSadAnnouncement(
   const heading = collapseWhitespace(decodeEntities(stripTags(title)));
   const body = collapseWhitespace(decodeEntities(stripTags(content)));
 
-  const days = announcedDays([heading], published);
+  // The title carries the day ("Сервисне информације за 8. 9. 2026."); a post titled
+  // otherwise usually names it in the body.
+  const days = announcedDays([heading, body], published);
 
   return body
     .split(SENTENCE_BREAK)

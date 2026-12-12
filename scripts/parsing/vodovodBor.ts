@@ -47,7 +47,8 @@ export function parseBorWorkPlan(
     return [];
   }
 
-  return onEachDay(announcedDays([heading], postedAt), {
+  // The plan is dated in its title; the body repeats the date when the title does not.
+  return onEachDay(announcedDays([heading, toCyrillic(body)], postedAt), {
     utility: Utility.Water,
     kind: OutageKind.Emergency,
     cityNameCyrillic: CITY,
