@@ -38,7 +38,7 @@ async function run(): Promise<void> {
     title: 'Планирано искључење струје',
     body: 'Сутра 09:00 – 14:00, Браће Рибникар и околне улице.',
     tag: `nemaleba-${cityId}`,
-    url: `/${cityId}`
+    url: `${cityId}/`
   });
 
   for (const entry of subscriptions) {

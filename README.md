@@ -144,8 +144,11 @@ GitHub Pages, driven by `.github/workflows/refresh.yml`. Five jobs:
 ### Sending exactly once
 
 Whether a reader has already been told about an outage is answered by
-`static/data/notified.json`, a list of outage ids that lives in the repository. Four
-things stand between that list and a reader hearing the same thing twice, and each of
+`static/data/notified.json`, a ledger that lives in the repository. For each outage it
+holds the date and the readers whose push service accepted a card carrying it; a reader
+is named by the first 16 hex characters of the SHA-256 of their push endpoint, since the
+file is published with the site and an endpoint is all anyone needs to push to it. Four
+things stand between that ledger and a reader hearing the same thing twice, and each of
 them earned its place by failing.
 
 **A push never sends.** A code push has nothing to announce, and a push-triggered run
@@ -166,13 +169,35 @@ own workflow built, which can be older than what is on the branch by the time it
 finishes. `adopt-ledger.sh` unions it with the committed one before sending, and
 `persist-dataset.sh` does the same again before committing — and, if the branch moved
 under it, re-points at the new tip and retries. The freshly collected dataset wins; the
-ledger is the union of both.
+ledger is the union of both, outage by outage and reader by reader.
 
-Delivery itself is recorded from the outcome, not from the intention. An outage is
-written to the ledger when a card carrying it reached at least one subscriber, or when
-no subscriber wanted it in the first place. A push that failed leaves it out, so the
-next run tries again — which is why a dead push service costs a delay rather than a
-silent miss.
+Delivery itself is recorded from the outcome, per reader, not from the intention. Each
+run sends a reader the outages of today and tomorrow they follow and have not been
+recorded against them, and records each card as its push service answers:
+
+| answer | meaning | ledger |
+| --- | --- | --- |
+| 2xx | sent | recorded for that reader |
+| 404, 410 | the subscription is gone | dropped from the Worker, nothing recorded |
+| 429, 408, 5xx, no answer | worth another go | left out, so the next run sends it again |
+| any other 4xx | the card itself is refused | recorded, since it would be refused every run |
+
+So one reader's failed push no longer hides the outage from them because someone else's
+went through: a dead or rate-limited push service costs that reader a delay rather than
+a silent miss. An outage leaves the ledger a day after its date, by which time no run
+announces it again. The ledger before this one was a bare list of outage ids; it is read
+as delivered to everyone, so the change repeats nothing, and those entries drop out once
+`notify` finds their outages gone from every dataset.
+
+### A replaced subscription follows the reader
+
+A push service may swap a subscription
+for a new endpoint and tell only the service worker. `static/sw.js` handles
+`pushsubscriptionchange`: it subscribes again with the same VAPID key and posts the new
+subscription with the reader's cities and preferences to the Worker, reading them from
+an IndexedDB record the page keeps (`src/lib/notifications/pushRecord.ts`). If that
+fails, the page sends them again on its next visit. The new endpoint is a new reader to
+the ledger, so it may hear once more about an outage already announced that day.
 
 ### Linking into a deployment that exists
 
@@ -184,6 +209,12 @@ told them the outage had been archived.
 
 `notify` also takes the dataset as a workflow artifact from `build` rather than
 collecting it again, so what is announced is exactly what was deployed.
+
+Links in a payload are relative to the app's root (`beograd/?outage=…`, `obavestenja/`),
+and the service worker resolves them against its own scope. One run reaches readers of
+the custom domain and of the github.io project site, which serves the app under
+`/nemaleba/`; an absolute link was right for one of them and opened the wrong page on the
+other.
 
 ### Configuration
 

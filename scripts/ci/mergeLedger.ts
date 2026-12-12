@@ -1,13 +1,16 @@
-import { readFileSync, writeFileSync } from 'node:fs';
-import { LOG_PATH, RETAINED_ENTRIES } from '../notify/notificationLog';
+import { readFileSync } from 'node:fs';
+import {
+  DeliveryLedger,
+  LEDGER_PATH,
+  RETAINED_DAYS_AFTER_OUTAGE
+} from '../notify/deliveryLedger';
+import { isoDate } from '../time/serbianDate';
 
-function read(path: string): string[] {
+function read(path: string): DeliveryLedger {
   try {
-    const parsed = JSON.parse(readFileSync(path, 'utf-8')) as unknown;
-
-    return Array.isArray(parsed) ? (parsed as string[]) : [];
+    return DeliveryLedger.parse(JSON.parse(readFileSync(path, 'utf-8')));
   } catch {
-    return [];
+    return DeliveryLedger.empty();
   }
 }
 
@@ -17,8 +20,13 @@ if (!committed) {
   throw new Error('usage: mergeLedger <committed-ledger.json>');
 }
 
-const merged = [...new Set([...read(committed), ...read(LOG_PATH)])].slice(-RETAINED_ENTRIES);
+// A union per outage and reader, so neither side forgets someone the other told. Entries
+// carried over from the old ledger keep no date and survive here; only `notify`, which
+// reads every dataset, knows when they are past.
+const merged = read(committed)
+  .merge(read(LEDGER_PATH))
+  .prune(isoDate(-RETAINED_DAYS_AFTER_OUTAGE));
 
-writeFileSync(LOG_PATH, `${JSON.stringify(merged)}\n`, 'utf-8');
+await merged.write();
 
-console.log(`ledger holds ${merged.length} delivered outages`);
+console.log(`ledger holds ${merged.size} announced outages`);

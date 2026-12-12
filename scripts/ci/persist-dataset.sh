@@ -21,7 +21,7 @@ for attempt in $(seq 1 "${ATTEMPTS}"); do
   git fetch --quiet origin "${DEFAULT_BRANCH}"
 
   if ! git show "${remote}:${LEDGER}" > "${held}/ledger.json" 2>/dev/null; then
-    echo '[]' > "${held}/ledger.json"
+    echo '{}' > "${held}/ledger.json"
   fi
 
   git checkout --quiet --force -B persist "${remote}"

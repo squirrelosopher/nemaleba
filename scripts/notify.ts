@@ -7,7 +7,14 @@ import { MESSAGES, type MessageKey } from '../src/lib/i18n/messages';
 import { toLatin } from '../src/lib/text/serbianScript';
 import { formatTimeWindow, type Say } from '../src/lib/time/timeWindow';
 import { municipalitiesOf } from './registry/cityRollup';
-import { NotificationLog } from './notify/notificationLog';
+import {
+  Delivery,
+  DeliveryLedger,
+  endpointKey,
+  failureOf,
+  RETAINED_DAYS_AFTER_OUTAGE,
+  settles
+} from './notify/deliveryLedger';
 import {
   createDirectory,
   type Subscriber,
@@ -15,7 +22,11 @@ import {
 } from './notify/SubscriberDirectory';
 import { isoDate } from './time/serbianDate';
 
-const SITE_ORIGIN = process.env.SITE_ORIGIN ?? 'https://nemaleba.rs';
+// Links are relative to the service worker's scope, with no origin and no leading slash.
+// The same run reaches readers of nemaleba.rs and of the github.io project site, which
+// serves everything under /nemaleba/; an absolute link was right for one and opened the
+// wrong page on the other. The service worker resolves it against its own scope.
+const NOTIFICATIONS_PATH = 'obavestenja/';
 // Names the outage the notification is about, so the city page can point at its row.
 // Every entry in the notifications list carries it, and so does a card about a single
 // outage. Only a card covering several drops it, having no one row to choose.
@@ -24,7 +35,6 @@ const HIGHLIGHT_PARAM = 'outage';
 const UTILITY_PARAM = 'utility';
 const NOTIFIED_HORIZON_DAYS = 1;
 const DIGEST_LOCATIONS = 3;
-const GONE_STATUSES = new Set([404, 410]);
 const DELIVERY_BATCH = 20;
 // A city id names a file under static/data/cities, and the Worker stores whatever a
 // browser sends it. Anything but a slug -- "../registry" -- read another file, threw, and
@@ -117,7 +127,7 @@ function entriesOf(items: Pending[], locale: string) {
     date: item.outage.date,
     title: say(TITLE_KEYS[item.outage.utility], locale),
     body: inScript(describe(item.outage, wordsIn(locale)), locale),
-    url: `${SITE_ORIGIN}/${item.cityId}/?${HIGHLIGHT_PARAM}=${item.outage.id}`
+    url: `${item.cityId}/?${HIGHLIGHT_PARAM}=${item.outage.id}`
   }));
 }
 
@@ -135,7 +145,7 @@ function digestFor(items: Pending[], locale: string, today: string): Card {
           title: say('pushDigestTitle', locale),
           body: say('pushDigestBody', locale, { locations }),
           tag: `nemaleba-digest-${today}`,
-          url: `${SITE_ORIGIN}/obavestenja/`,
+          url: NOTIFICATIONS_PATH,
           entries
         }),
       items,
@@ -252,8 +262,8 @@ function cityUrl(cityId: string, outages: Outage[]): string {
   const [only] = utilities.size === 1 ? [...utilities] : [null];
 
   return only
-    ? `${SITE_ORIGIN}/${cityId}/?${UTILITY_PARAM}=${only}`
-    : `${SITE_ORIGIN}/${cityId}/`;
+    ? `${cityId}/?${UTILITY_PARAM}=${only}`
+    : `${cityId}/`;
 }
 
 /**
@@ -276,7 +286,7 @@ function payloadFor(cityId: string, outage: Outage, locale: string, today: strin
       title: say(TITLE_KEYS[outage.utility], locale),
       body: inScript(describe(outage, wordsIn(locale)), locale),
       tag: `nemaleba-${cityId}-${today}`,
-      url: `${SITE_ORIGIN}/${cityId}/?${HIGHLIGHT_PARAM}=${outage.id}`,
+      url: `${cityId}/?${HIGHLIGHT_PARAM}=${outage.id}`,
       cityId,
       outageId: outage.id,
       date: outage.date
@@ -307,14 +317,6 @@ function cityDigestFor(items: Pending[], locale: string, today: string): Card {
   };
 }
 
-const Delivery = {
-  Sent: 'sent',
-  Failed: 'failed',
-  Gone: 'gone'
-} as const;
-
-type Delivery = (typeof Delivery)[keyof typeof Delivery];
-
 async function forget(directory: SubscriberDirectory, endpoint: string): Promise<void> {
   try {
     await directory.forget(endpoint);
@@ -332,13 +334,13 @@ async function deliver(subscriber: Subscriber, payload: string): Promise<Deliver
     return Delivery.Sent;
   } catch (error) {
     const status = (error as { statusCode?: number }).statusCode;
+    const outcome = failureOf(status);
 
-    if (status && GONE_STATUSES.has(status)) {
-      return Delivery.Gone;
+    if (outcome !== Delivery.Gone) {
+      console.warn(`  delivery ${outcome} (${status ?? 'no response'})`);
     }
 
-    console.warn(`  delivery failed (${status ?? 'unknown'})`);
-    return Delivery.Failed;
+    return outcome;
   }
 }
 
@@ -366,16 +368,14 @@ async function run(): Promise<void> {
   );
 
   const directory = createDirectory();
-  const log = await NotificationLog.open();
+  const ledger = await DeliveryLedger.read();
   const horizon = isoDate(NOTIFIED_HORIZON_DAYS);
   const today = isoDate(0);
   const forgotten = new Set<string>();
-  const seen = new Set<string>();
-  const attempted = new Set<string>();
-  const landed = new Set<string>();
   let sent = 0;
+  let retrying = 0;
 
-  const queued = new Map<string, { subscriber: Subscriber; items: Pending[] }>();
+  const queued = new Map<string, { subscriber: Subscriber; reader: string; items: Pending[] }>();
 
   for (const cityId of await directory.subscribedCities()) {
     const dataset = await readDataset(cityId);
@@ -384,22 +384,29 @@ async function run(): Promise<void> {
       continue;
     }
 
-    const pending = dataset.outages.filter(
-      (outage) => outage.date >= today && outage.date <= horizon && !log.wasDelivered(outage.id)
+    const upcoming = dataset.outages.filter(
+      (outage) => outage.date >= today && outage.date <= horizon
     );
 
-    if (pending.length === 0) {
+    upcoming.forEach((outage) => ledger.date(outage.id, outage.date));
+
+    if (upcoming.length === 0) {
       continue;
     }
 
     for (const subscriber of await directory.subscribersOf(cityId)) {
-      const wanted = pending.filter((outage) => wants(subscriber, outage.utility));
+      const reader = endpointKey(subscriber.endpoint);
+      // Asked per reader: one whose card failed last run is still owed it, however many
+      // others got theirs.
+      const wanted = upcoming.filter(
+        (outage) => wants(subscriber, outage.utility) && !ledger.wasDelivered(outage.id, reader)
+      );
 
       if (wanted.length === 0) {
         continue;
       }
 
-      const bucket = queued.get(subscriber.endpoint) ?? { subscriber, items: [] };
+      const bucket = queued.get(subscriber.endpoint) ?? { subscriber, reader, items: [] };
 
       bucket.items.push(
         ...wanted.map((outage) => ({
@@ -409,12 +416,7 @@ async function run(): Promise<void> {
         }))
       );
 
-      wanted.forEach((outage) => attempted.add(outage.id));
       queued.set(subscriber.endpoint, bucket);
-    }
-
-    for (const outage of pending) {
-      seen.add(outage.id);
     }
   }
 
@@ -428,9 +430,11 @@ async function run(): Promise<void> {
       const batch = recipients.slice(index, index + DELIVERY_BATCH);
 
       const results = await Promise.all(
-        batch.map(async ({ subscriber, items }) => {
+        batch.map(async ({ subscriber, reader, items }) => {
           const { locale, grouped } = subscriber.preferences;
-          const cards = cardsFor(onePerOutage(items), locale, today, grouped);
+          const chosen = onePerOutage(items);
+          const dates = new Map(chosen.map((item) => [item.outage.id, item.outage.date]));
+          const cards = cardsFor(chosen, locale, today, grouped);
 
           // A subscriber's own cards go one after another: they are the same push service
           // and, ungrouped, one per city they follow.
@@ -440,8 +444,15 @@ async function run(): Promise<void> {
             const outcome = await deliver(subscriber, card.payload);
             outcomes.push(outcome);
 
-            if (outcome === Delivery.Sent) {
-              card.outageIds.forEach((id) => landed.add(id));
+            // Recorded as each card settles rather than once the reader is done, so an
+            // error later in the run still leaves what did go out in the ledger.
+            if (settles(outcome)) {
+              card.outageIds.forEach((id) => ledger.record(id, dates.get(id) ?? today, reader));
+            }
+
+            // One gone answer covers the rest: the subscription no longer exists.
+            if (outcome === Delivery.Gone) {
+              break;
             }
           }
 
@@ -451,6 +462,7 @@ async function run(): Promise<void> {
 
       for (const { subscriber, outcomes } of results) {
         sent += outcomes.filter((outcome) => outcome === Delivery.Sent).length;
+        retrying += outcomes.filter((outcome) => outcome === Delivery.Retry).length;
 
         if (outcomes.includes(Delivery.Gone)) {
           forgotten.add(subscriber.endpoint);
@@ -459,16 +471,14 @@ async function run(): Promise<void> {
       }
     }
   } finally {
-    for (const id of seen) {
-      if (!attempted.has(id) || landed.has(id)) {
-        log.record(id);
-      }
-    }
-
-    await log.save();
+    // Every dataset has been read by now, so a carried-over entry still without a date
+    // belongs to an outage that has passed.
+    await ledger.prune(isoDate(-RETAINED_DAYS_AFTER_OUTAGE), { undated: true }).write();
   }
 
-  console.log(`sent ${sent} notifications, dropped ${forgotten.size} dead subscriptions`);
+  console.log(
+    `sent ${sent} notifications, ${retrying} left for the next run, dropped ${forgotten.size} dead subscriptions`
+  );
 }
 
 run().catch((error) => {

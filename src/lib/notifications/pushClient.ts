@@ -5,6 +5,7 @@ import {
   normalisePreferences,
   type NotificationPreferences
 } from './preferences';
+import { readPushRecord, writePushRecord, type PushRecord } from './pushRecord';
 
 export const PushState = {
   Unsupported: 'unsupported',
@@ -21,6 +22,14 @@ export type PushState = (typeof PushState)[keyof typeof PushState];
 
 const SUBSCRIBED_CITIES_KEY = 'nemaleba:cities';
 
+export const SaveOutcome = {
+  Saved: 'saved',
+  /** Preferences are kept with a subscription, and this browser has none to keep them. */
+  NotSubscribed: 'not-subscribed',
+  Failed: 'failed'
+} as const;
+
+export type SaveOutcome = (typeof SaveOutcome)[keyof typeof SaveOutcome];
 
 function endpoint(): string {
   return env.PUBLIC_API_ENDPOINT ?? '';
@@ -32,6 +41,10 @@ function applicationServerKey(): string {
 
 export function isConfigured(): boolean {
   return endpoint().length > 0 && applicationServerKey().length > 0;
+}
+
+function remember(changes: Partial<PushRecord>): Promise<void> {
+  return writePushRecord({ api: endpoint(), applicationServerKey: applicationServerKey() }, changes);
 }
 
 export function isSupported(): boolean {
@@ -102,10 +115,43 @@ export async function subscribedCities(): Promise<string[]> {
     return readSubscribedCities();
   }
 
-  const cities = (await response.json()) as string[];
+  const cities = await recovered(subscription, (await response.json()) as string[]);
+
   writeSubscribedCities(cities);
+  await remember({ endpoint: subscription.endpoint, cities });
 
   return cities;
+}
+
+/**
+ * The push service replaced this browser's subscription and the service worker could not
+ * tell the Worker (it was offline, or the worker was an older one). The Worker then knows
+ * the new endpoint by nothing, while the record still lists what the old one followed.
+ * Those cities are sent again under the new endpoint, so the reader is not silently cut
+ * off. An endpoint that has not changed is left alone: an empty list there is the
+ * reader's own doing.
+ */
+async function recovered(subscription: PushSubscription, cities: string[]): Promise<string[]> {
+  const record = await readPushRecord();
+  const replaced = record?.endpoint && record.endpoint !== subscription.endpoint;
+
+  if (cities.length > 0 || !replaced || record.cities.length === 0) {
+    return cities;
+  }
+
+  try {
+    if (!(await send('/push/subscribe', { subscription, cities: record.cities }))) {
+      return cities;
+    }
+
+    if (record.preferences) {
+      await send('/push/preferences', { endpoint: subscription.endpoint, ...record.preferences });
+    }
+
+    return record.cities;
+  } catch {
+    return cities;
+  }
 }
 
 export async function registerServiceWorker(): Promise<void> {
@@ -158,41 +204,71 @@ export async function loadPreferences(): Promise<NotificationPreferences> {
     const query = encodeURIComponent(subscription.endpoint);
     const response = await fetch(`${endpoint()}/push/preferences?endpoint=${query}`);
 
-    return response.ok ? normalisePreferences(await response.json()) : DEFAULT_PREFERENCES;
+    if (!response.ok) {
+      return DEFAULT_PREFERENCES;
+    }
+
+    const preferences = normalisePreferences(await response.json());
+
+    await remember({ preferences });
+    return preferences;
   } catch {
     return DEFAULT_PREFERENCES;
   }
 }
 
-export async function savePreferences(preferences: NotificationPreferences): Promise<boolean> {
+export async function savePreferences(preferences: NotificationPreferences): Promise<SaveOutcome> {
   if (!isSupported() || !isConfigured()) {
-    return false;
+    return SaveOutcome.NotSubscribed;
   }
 
   try {
     const subscription = await existingSubscription();
 
     if (!subscription) {
-      return false;
+      return SaveOutcome.NotSubscribed;
     }
 
-    return await send('/push/preferences', { endpoint: subscription.endpoint, ...preferences });
+    // Copied field by field: what a page passes in may be reactive state, which IndexedDB
+    // cannot store.
+    const plain: NotificationPreferences = {
+      locale: preferences.locale,
+      electricity: preferences.electricity,
+      water: preferences.water,
+      grouped: preferences.grouped
+    };
+
+    if (!(await send('/push/preferences', { endpoint: subscription.endpoint, ...plain }))) {
+      return SaveOutcome.Failed;
+    }
+
+    await remember({ preferences: plain });
+    return SaveOutcome.Saved;
   } catch {
-    return false;
+    return SaveOutcome.Failed;
   }
 }
 
-export async function updateLocale(locale: string): Promise<void> {
+export async function updateLocale(locale: string): Promise<SaveOutcome> {
   const current = await loadPreferences();
 
   if (current.locale === locale) {
-    return;
+    return SaveOutcome.Saved;
   }
 
-  await savePreferences({ ...current, locale });
+  return savePreferences({ ...current, locale });
 }
 
-export async function subscribeToCity(cityId: string): Promise<PushState> {
+/**
+ * Follows `cityId` and has notifications written in `locale`.
+ *
+ * The Worker keeps the language with the reader's preferences, which start out in Latin
+ * Serbian; a reader who subscribed from the English or Cyrillic site went on getting Latin
+ * cards. The language is saved straight after the subscription. If that fails the whole
+ * attempt reports failure: subscribing is safe to repeat, and a reader who is told it
+ * worked has no reason to try again.
+ */
+export async function subscribeToCity(cityId: string, locale: string): Promise<PushState> {
   if (!isSupported()) {
     return PushState.Unsupported;
   }
@@ -218,18 +294,45 @@ export async function subscribeToCity(cityId: string): Promise<PushState> {
     }
 
     writeSubscribedCities(cities);
+    await remember({ endpoint: subscription.endpoint, cities });
+
+    if ((await updateLocale(locale)) !== SaveOutcome.Saved) {
+      return PushState.Failed;
+    }
+
     return PushState.Subscribed;
   } catch {
     return PushState.Failed;
   }
 }
 
+/**
+ * Stops following `cityId`. Answers Failed when the Worker did not take the change, so the
+ * page can say so rather than showing a city as dropped that will go on notifying.
+ */
 export async function unsubscribeFromCity(cityId: string): Promise<PushState> {
+  if (!isSupported() || !isConfigured()) {
+    return PushState.Failed;
+  }
+
   try {
+    const subscription = await existingSubscription();
+
+    // No subscription means nothing is followed, which is what was asked for. Creating one
+    // here only to send it an empty list would prompt for nothing.
+    if (!subscription) {
+      writeSubscribedCities([]);
+      return PushState.Idle;
+    }
+
     const cities = (await subscribedCities()).filter((entry) => entry !== cityId);
-    const subscription = await pushSubscription();
-    await send('/push/subscribe', { subscription, cities });
+
+    if (!(await send('/push/subscribe', { subscription, cities }))) {
+      return PushState.Failed;
+    }
+
     writeSubscribedCities(cities);
+    await remember({ endpoint: subscription.endpoint, cities });
   } catch {
     return PushState.Failed;
   }

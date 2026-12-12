@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { base } from '$app/paths';
   import { href } from '$lib/i18n/routing';
   import { backLink } from '$lib/navigation/backLink';
   import { ArrowLeft, BellOff, Download, Settings2, Trash2 } from '@lucide/svelte';
@@ -8,7 +9,7 @@
   import { tooltip } from '$lib/actions/tooltip';
   import { translator } from '$lib/i18n/translator.svelte';
   import { notificationLog, type NotificationEntry } from '$lib/notifications/notificationLog.svelte';
-  import { unsubscribeFromCity } from '$lib/notifications/pushClient';
+  import { PushState, unsubscribeFromCity } from '$lib/notifications/pushClient';
   import {
     canInstallFromBrowserMenu,
     DeliverySetup,
@@ -46,6 +47,15 @@
     return city ? translator.place(city.nameCyrillic) : '';
   }
 
+  // A link with a scheme or a leading slash stands as it is. One without is relative to the
+  // app's root, as the sender now writes them; the service worker resolves those before
+  // storing, but one that was still the previous version stored them as they came.
+  const ABSOLUTE_LINK = /^(?:[a-z][a-z\d+.-]*:|\/)/i;
+
+  function linkOf(url: string): string {
+    return ABSOLUTE_LINK.test(url) ? url : `${base}/${url}`;
+  }
+
   function received(entry: NotificationEntry): string {
     return new Date(entry.receivedAt).toLocaleString(translator.htmlLang, {
       day: 'numeric',
@@ -61,8 +71,18 @@
     }
 
     muting = entry.cityId;
-    await unsubscribeFromCity(entry.cityId);
+    const outcome = await unsubscribeFromCity(entry.cityId);
     muting = null;
+
+    if (outcome === PushState.Failed) {
+      toasts.show({
+        tone: ToastTone.Error,
+        title: translator.t('toastFailedTitle'),
+        message: translator.t('unsubscribeFailed', { city: cityName(entry) }),
+        autoClose: null
+      });
+      return;
+    }
 
     toasts.show({
       tone: ToastTone.Success,
@@ -142,7 +162,7 @@
             <p class="detail">{translator.place(entry.body)}</p>
             <p class="stamp numeric">{received(entry)}</p>
             {#if entry.url}
-              <a class="open" href={entry.url}>{cityName(entry) || translator.t('openSource')}</a>
+              <a class="open" href={linkOf(entry.url)}>{cityName(entry) || translator.t('openSource')}</a>
             {/if}
           </div>
 

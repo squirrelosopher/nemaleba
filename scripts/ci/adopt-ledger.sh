@@ -7,7 +7,7 @@ committed=$(mktemp)
 git fetch --quiet origin "${DEFAULT_BRANCH}"
 
 if ! git show "origin/${DEFAULT_BRANCH}:${LEDGER}" > "${committed}" 2>/dev/null; then
-  echo '[]' > "${committed}"
+  echo '{}' > "${committed}"
 fi
 
 npx tsx scripts/ci/mergeLedger.ts "${committed}"

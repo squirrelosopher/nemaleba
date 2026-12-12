@@ -10,10 +10,13 @@
   import { translator } from '$lib/i18n/translator.svelte';
   import {
     loadPreferences,
+    PushState,
+    SaveOutcome,
     savePreferences,
     subscribedCities,
     unsubscribeFromCity
   } from '$lib/notifications/pushClient';
+  import { ToastTone, toasts } from '$lib/toasts/toastStore.svelte';
   import {
     allowsSubscribing,
     DeliverySetup,
@@ -49,11 +52,36 @@
     loaded = true;
   });
 
+  // The switch moves at once, and moves back if the Worker did not keep it: a switch that
+  // stays where the reader put it while notifications go on as before is the worse lie.
   async function toggle(key: 'electricity' | 'water' | 'grouped'): Promise<void> {
+    const previous = preferences;
     const next = { ...preferences, [key]: !preferences[key], locale: translator.current };
 
     preferences = next;
-    await savePreferences(next);
+    const outcome = await savePreferences(next);
+
+    if (outcome === SaveOutcome.Saved) {
+      return;
+    }
+
+    preferences = previous;
+
+    if (outcome === SaveOutcome.NotSubscribed) {
+      toasts.show({
+        tone: ToastTone.Notice,
+        title: translator.t('preferencesNeedSubscriptionTitle'),
+        message: translator.t('preferencesNeedSubscription')
+      });
+      return;
+    }
+
+    toasts.show({
+      tone: ToastTone.Error,
+      title: translator.t('toastFailedTitle'),
+      message: translator.t('preferencesSaveFailed'),
+      autoClose: null
+    });
   }
 
   function nameOf(cityId: string): string {
@@ -67,9 +95,20 @@
     }
 
     removing = cityId;
-    await unsubscribeFromCity(cityId);
-    cities = cities.filter((entry) => entry !== cityId);
+    const outcome = await unsubscribeFromCity(cityId);
     removing = null;
+
+    if (outcome === PushState.Failed) {
+      toasts.show({
+        tone: ToastTone.Error,
+        title: translator.t('toastFailedTitle'),
+        message: translator.t('unsubscribeFailed', { city: nameOf(cityId) }),
+        autoClose: null
+      });
+      return;
+    }
+
+    cities = cities.filter((entry) => entry !== cityId);
   }
 </script>
 

@@ -77,7 +77,7 @@
     const wasSubscribed = pushState === PushState.Subscribed;
     pushState = PushState.Working;
 
-    const next = wasSubscribed ? await unsubscribeFromCity(cityId) : await subscribeToCity(cityId);
+    const next = wasSubscribed ? await unsubscribeFromCity(cityId) : await subscribeToCity(cityId, translator.current);
     pushState = next;
     announce(next, wasSubscribed);
   }

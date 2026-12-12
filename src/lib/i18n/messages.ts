@@ -320,6 +320,19 @@ export const MESSAGES = {
     en: 'No longer following {city}.'
   },
   toastFailedTitle: { sr: 'Није успело', en: 'Something went wrong' },
+  unsubscribeFailed: {
+    sr: 'Обавештења за {city} нису искључена, покушајте поново.',
+    en: 'Notifications for {city} are still on, please try again.'
+  },
+  preferencesSaveFailed: {
+    sr: 'Подешавање није сачувано, покушајте поново.',
+    en: 'The setting was not saved, please try again.'
+  },
+  preferencesNeedSubscriptionTitle: { sr: 'Прво изаберите локацију', en: 'Follow a place first' },
+  preferencesNeedSubscription: {
+    sr: 'Подешавања се чувају уз пријаву за обавештења. Укључите обавештења за неку локацију.',
+    en: 'Settings are kept with a notification subscription. Turn notifications on for a place.'
+  },
 
   languageLabel: { sr: 'Језик', en: 'Language' },
   themeLabel: { sr: 'Тема', en: 'Theme' },
