@@ -1,10 +1,34 @@
 <script lang="ts">
   import { href } from '$lib/i18n/routing';
   import { ArrowDown, ArrowUp, Droplets, Zap } from '@lucide/svelte';
-  import type { AffectedCity, DailySummary } from '$lib/domain/city';
+  import type { City, DailySummary, SourceGap } from '$lib/domain/city';
+  import type { Provider } from '$lib/domain/provider';
+  import { Utility } from '$lib/domain/utility';
+  import { overviewRows, type OverviewRow } from '$lib/data/overview';
   import { translator } from '$lib/i18n/translator.svelte';
+  import SourceFreshnessNotice from './SourceFreshnessNotice.svelte';
 
-  let { summary }: { summary: DailySummary } = $props();
+  let {
+    summary,
+    cities,
+    gaps,
+    staleSources,
+    datasetStale,
+    generatedAt,
+    providers
+  }: {
+    summary: DailySummary;
+    cities: City[];
+    // Every source that could not be read on the last run, however briefly.
+    gaps: SourceGap[];
+    // Those of them that have been unreadable long enough to say so out loud.
+    staleSources: SourceGap[];
+    datasetStale: boolean;
+    generatedAt: string;
+    providers: Provider[];
+  } = $props();
+
+  const rows = $derived(overviewRows(summary.affected, gaps, cities));
 
   const SortColumn = { Name: 'name', Count: 'count' } as const;
   type SortColumn = (typeof SortColumn)[keyof typeof SortColumn];
@@ -20,12 +44,12 @@
   let column = $state<SortColumn>(SortColumn.Name);
   let direction = $state<SortDirection>(SortDirection.Ascending);
 
-  const totalOf = (city: AffectedCity) => city.electricityOutages + city.waterOutages;
+  const totalOf = (city: OverviewRow) => city.electricityOutages + city.waterOutages;
 
   const sorted = $derived.by(() => {
     const sign = direction === SortDirection.Ascending ? 1 : -1;
 
-    return [...summary.affected].sort((left, right) => {
+    return [...rows].sort((left, right) => {
       const comparison =
         column === SortColumn.Name
           ? translator.place(left.nameCyrillic).localeCompare(translator.place(right.nameCyrillic), 'sr')
@@ -76,6 +100,14 @@
     </div>
   </div>
 
+  <SourceFreshnessNotice
+    {datasetStale}
+    {generatedAt}
+    gaps={staleSources}
+    {providers}
+    preview={false}
+  />
+
   <div class="frame">
     {#if sorted.length > 0}
       <table>
@@ -115,16 +147,16 @@
             </td>
             <td class="numeric-column">
               <span class="marks numeric">
-                {#if city.electricityOutages > 0}
+                {#if city.electricityOutages > 0 || city.unverified.includes(Utility.Electricity)}
                   <span class="mark power">
                     <Zap size={11} strokeWidth={2.6} />
-                    <span class="value">{city.electricityOutages}</span>
+                    {@render value(city, Utility.Electricity, city.electricityOutages)}
                   </span>
                 {/if}
-                {#if city.waterOutages > 0}
+                {#if city.waterOutages > 0 || city.unverified.includes(Utility.Water)}
                   <span class="mark water">
                     <Droplets size={11} strokeWidth={2.6} />
-                    <span class="value">{city.waterOutages}</span>
+                    {@render value(city, Utility.Water, city.waterOutages)}
                   </span>
                 {/if}
               </span>
@@ -133,11 +165,27 @@
         {/each}
       </tbody>
       </table>
+    {:else if datasetStale}
+      <!-- Nothing listed from data this old is no evidence of nothing happening. -->
+      <p class="clear">{translator.t('dataUnverified')}</p>
     {:else}
       <p class="clear">{translator.t('noneToday')}</p>
     {/if}
   </div>
 </section>
+
+<!-- A count read from the sources that answered, followed by a question mark when one
+     that did not would have added to it. A blank cell would read as "none". -->
+{#snippet value(city: OverviewRow, utility: Utility, count: number)}
+  {#if city.unverified.includes(utility)}
+    <span class="value unverified" title={translator.t('dataUnverified')}>
+      {count > 0 ? `${count}?` : '?'}
+      <span class="hidden">{translator.t('dataUnverified')}</span>
+    </span>
+  {:else}
+    <span class="value">{count}</span>
+  {/if}
+{/snippet}
 
 <style>
   .today {
@@ -326,6 +374,16 @@
   .count .numeric,
   .value {
     color: var(--ink);
+  }
+
+  /* Read out by a screen reader, which the question mark alone would leave puzzled. */
+  .hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 
   .clear {

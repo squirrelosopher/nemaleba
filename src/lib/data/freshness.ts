@@ -16,3 +16,32 @@ export function staleGapsFor(registry: Registry, cityId: string, now: number): S
     (gap) => gap.cityIds.includes(cityId) && isStaleAt(gap.unavailableSince, now)
   );
 }
+
+// The gaps that have lasted past the threshold anywhere, one per source. A source split
+// by region is recorded as several gaps, one per age; a page about the whole country
+// names the source once and gives the oldest successful read, the one that matters.
+export function staleSourcesAcross(gaps: SourceGap[], now: number): SourceGap[] {
+  const bySource = new Map<string, SourceGap>();
+
+  for (const gap of gaps) {
+    if (!isStaleAt(gap.unavailableSince, now)) {
+      continue;
+    }
+
+    const known = bySource.get(gap.providerId);
+    bySource.set(gap.providerId, known ? oldestOf(known, gap) : gap);
+  }
+
+  return [...bySource.values()];
+}
+
+function oldestOf(left: SourceGap, right: SourceGap): SourceGap {
+  const merged = { ...left, cityIds: [...left.cityIds, ...right.cityIds] };
+
+  // An unknown last read is the oldest of all.
+  if (left.lastReadAt === null || right.lastReadAt === null) {
+    return { ...merged, lastReadAt: null };
+  }
+
+  return { ...merged, lastReadAt: left.lastReadAt < right.lastReadAt ? left.lastReadAt : right.lastReadAt };
+}

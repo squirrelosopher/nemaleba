@@ -1,6 +1,7 @@
 <script lang="ts">
   import { base } from '$app/paths';
   import { goto } from '$app/navigation';
+  import { page } from '$app/state';
   import { href } from '$lib/i18n/routing';
   import { Search, CornerDownLeft, Signpost } from '@lucide/svelte';
   import type { City } from '$lib/domain/city';
@@ -51,7 +52,8 @@
 
     let current = true;
 
-    searchStreets(fetch, base, asked).then((found) => {
+    // On a city or street page, that city's streets lead among equally good matches.
+    searchStreets(fetch, base, asked, { nearCityId: page.params.city ?? null }).then((found) => {
       if (current) {
         streets = found;
       }

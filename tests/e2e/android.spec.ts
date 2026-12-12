@@ -43,6 +43,12 @@ async function expectNoHorizontalScroll(page: Page): Promise<void> {
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
 }
 
+// Typing into a prerendered page before it has hydrated sets the value with nobody
+// listening, so the list never opens. Slower CI WebKit hit that window now and then.
+async function hydrated(page: Page): Promise<void> {
+  await expect(page.locator('html')).not.toHaveAttribute('data-hydrating');
+}
+
 test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(now);
 });
@@ -51,6 +57,7 @@ for (const query of ['Niš', 'Ниш']) {
   test(`finds Niš from ${query} and switches utility schedules by touch`, async ({ page }) => {
     await page.route('**/data/cities/nis.json', (route) => route.fulfill({ json: schedule }));
     await page.goto('/');
+    await hydrated(page);
     await page.getByRole('combobox').fill(query);
     await page.getByRole('option', { name: 'Niš', exact: true }).tap();
 
@@ -73,6 +80,7 @@ for (const query of ['Niš', 'Ниш']) {
 for (const query of ['Đenerala Kovačevića', 'Ђенерала Ковачевића']) {
   test(`finds the Kragujevac street from ${query}`, async ({ page }) => {
     await page.goto('/');
+    await hydrated(page);
     await page.getByRole('combobox').fill(query);
     await page.getByRole('option', { name: /Đenerala Kovačevića\s+Kragujevac/ }).tap();
 
@@ -146,4 +154,166 @@ test('says there is no water source rather than no water outages', async ({ page
   await water.tap();
   await expect(page.getByText('Nema izvora za vodu')).toBeVisible();
   await expectNoHorizontalScroll(page);
+});
+
+// Everything below opens a page through the static fallback so the routed registry, not
+// the one prerendered into the page, is what the app reads.
+const fallback = fileURLToPath(new URL('../../build/404.html', import.meta.url));
+
+async function openWith(page: Page, path: string, registry: Registry): Promise<void> {
+  await page.route((url) => url.pathname === path, (route) => route.fulfill({ path: fallback }));
+  await page.route('**/data/registry.json', (route) => route.fulfill({ json: registry }));
+  await page.goto(path);
+}
+
+const quietRegistry: Registry = { ...staleRegistry, unavailable: [] };
+
+test('lists a city whose source could not be read instead of dropping it', async ({ page }) => {
+  // Nothing counted anywhere and one feed unreadable for two days: the table used to say
+  // there was nothing to report, with Niš simply missing from it.
+  await openWith(page, '/', staleRegistry);
+
+  await expect(page.getByRole('status').filter({ hasText: 'Podaci iz izvora Naissus Niš nisu osveženi.' })).toBeVisible();
+  const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: 'Niš', exact: true }) });
+  await expect(row).toContainText('?');
+  await expect(row).toContainText('Podaci nisu potvrđeni');
+  await expect(page.getByText('Nema prijavljenih isključenja danas.')).toBeHidden();
+  await expectNoHorizontalScroll(page);
+});
+
+test('says the homepage data is stale rather than that nothing is happening', async ({ page }) => {
+  await openWith(page, '/en/', { ...quietRegistry, generatedAt: '2026-06-10T09:00:00Z' });
+
+  await expect(page.getByRole('status').filter({ hasText: 'Data has not been refreshed.' })).toBeVisible();
+  await expect(page.getByText('No outages reported today.')).toBeHidden();
+  await expect(page.getByText('Data not verified')).toBeVisible();
+});
+
+test('stops counting yesterday once the day has turned in Belgrade', async ({ page }) => {
+  // 01:30 in Belgrade, before the first collection of the day: the summary was written
+  // the evening before and still began then.
+  await page.clock.setFixedTime(new Date('2026-06-12T23:30:00Z'));
+  const pirot = { id: 'pirot', nameCyrillic: 'Пирот', nameLatin: 'Pirot', branchCyrillic: 'Пирот' };
+  await openWith(page, '/', {
+    ...quietRegistry,
+    generatedAt: '2026-06-12T18:00:00Z',
+    cities: [nis, pirot],
+    summary: {
+      date: '2026-06-12', electricityOutages: 4, waterOutages: 0,
+      affected: [
+        {
+          id: 'nis', nameCyrillic: 'Ниш', electricityOutages: 3, waterOutages: 0,
+          days: { '2026-06-12': [2, 0], '2026-06-13': [1, 0] }
+        },
+        {
+          id: 'pirot', nameCyrillic: 'Пирот', electricityOutages: 1, waterOutages: 0,
+          days: { '2026-06-12': [1, 0] }
+        }
+      ]
+    }
+  });
+
+  const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: 'Niš', exact: true }) });
+  await expect(row).toContainText('1');
+  await expect(page.getByRole('row').filter({ hasText: 'Pirot' })).toHaveCount(0);
+  await expect(row).not.toContainText('3');
+});
+
+test('reads the registry again when a tab left open navigates', async ({ page }) => {
+  // A home-screen app can stay open for days. The registry it opened with said every
+  // source was fine; by the time the reader moves to a city, one has stopped answering.
+  // The prerendered page carries its registry inline, so the clock starts after the build.
+  const opened = Date.now();
+  const later: Registry = {
+    ...quietRegistry,
+    generatedAt: new Date(opened).toISOString(),
+    unavailable: [{
+      providerId: 'jkp-naissus-nis', utility: 'water', cityIds: ['nis'],
+      lastReadAt: new Date(opened).toISOString(), unavailableSince: new Date(opened).toISOString()
+    }]
+  };
+  let reads = 0;
+  await page.clock.setFixedTime(opened);
+  await page.route('**/data/registry.json', (route) => {
+    reads += 1;
+    return route.fulfill({ json: later });
+  });
+  await page.route('**/data/cities/nis.json', (route) => route.fulfill({ json: { ...schedule, outages: [] } }));
+  await page.goto('/');
+  await hydrated(page);
+
+  await page.clock.setFixedTime(opened + 11 * 60 * 1000);
+  await page.getByRole('combobox').fill('Niš');
+  await page.getByRole('option', { name: 'Niš', exact: true }).tap();
+
+  await expect(page).toHaveURL(/\/nis\/$/);
+  await expect(page.getByRole('button', { name: /^Voda/i })).toContainText('Podaci nisu potvrđeni');
+  expect(reads).toBe(1);
+});
+
+const kragujevac: CityDataset['city'] = {
+  id: 'kragujevac', nameCyrillic: 'Крагујевац', nameLatin: 'Kragujevac', branchCyrillic: 'Крагујевац'
+};
+const streetPath = '/kragujevac/ulica/djenerala-kovacevica/';
+const onStreet = {
+  ...outage, utility: 'electricity' as const, areaLabel: 'Крагујевац',
+  streets: ['Ђенерала Ковачевића 12'], sourceUrl: 'https://example.test/power'
+};
+const streetSchedule: CityDataset = {
+  city: kragujevac,
+  history: [],
+  outages: [
+    { ...onStreet, id: 'past', date: '2026-06-10', time: { start: '07:00', end: '09:00' } },
+    { ...onStreet, id: 'today', date: '2026-06-12', time: { start: '11:00', end: '12:30' } }
+  ]
+};
+const streetRegistry: Registry = { ...quietRegistry, cities: [nis, kragujevac] };
+
+test('dates the outages on a street and keeps the past ones behind a toggle', async ({ page }) => {
+  await page.route('**/data/cities/kragujevac.json', (route) => route.fulfill({ json: streetSchedule }));
+  await openWith(page, streetPath, streetRegistry);
+
+  await expect(page.getByRole('heading', { name: 'Đenerala Kovačevića', exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /danas/i })).toBeVisible();
+  await expect(page.getByText(/11:00\s*–\s*12:30/)).toBeVisible();
+  await expect(page.getByText(/07:00\s*–\s*09:00/)).toBeHidden();
+
+  const toggle = page.getByRole('button', { name: /nedavna isključenja/i });
+  await expect(toggle).toContainText('1');
+  await toggle.tap();
+  await expect(page.getByText(/07:00\s*–\s*09:00/)).toBeVisible();
+  await expectNoHorizontalScroll(page);
+});
+
+test('does not call a street quiet when its city has a source that could not be read', async ({ page }) => {
+  await page.route('**/data/cities/kragujevac.json', (route) =>
+    route.fulfill({ json: { ...streetSchedule, outages: [streetSchedule.outages[0]] } }));
+  await openWith(page, streetPath, {
+    ...streetRegistry,
+    providers: [{
+      id: 'eps-distribucija', utility: 'electricity', nameCyrillic: 'ЕПС Дистрибуција',
+      phone: '0800 360 300', url: 'https://elektrodistribucija.rs/', coverage: 'national'
+    }],
+    unavailable: [{
+      providerId: 'eps-distribucija', utility: 'electricity', cityIds: ['kragujevac'],
+      lastReadAt: '2026-06-09T07:15:00Z', unavailableSince: '2026-06-09T08:00:00Z'
+    }]
+  });
+
+  await expect(page.getByRole('status').filter({ hasText: 'Podaci iz izvora EPS Distribucija nisu osveženi.' })).toBeVisible();
+  await expect(page.getByText(/Podaci nisu potvrđeni\./)).toBeVisible();
+  await expect(page.getByText('Nijedna najava za danas i naredne dane ne pominje ovu ulicu.')).toBeVisible();
+  await expectNoHorizontalScroll(page);
+});
+
+test('offers the street of the city being read before the same name elsewhere', async ({ page }) => {
+  await page.route('**/data/cities/zemun.json', (route) => route.fulfill({
+    json: { city: { id: 'zemun', nameCyrillic: 'Земун', nameLatin: 'Zemun', branchCyrillic: 'Београд' }, outages: [], history: [] }
+  }));
+  await page.goto('/zemun/');
+  await hydrated(page);
+  await page.getByRole('combobox').fill('Njegoševa');
+
+  await page.getByRole('option', { name: /Njegoševa\s+Zemun/ }).tap();
+  await expect(page).toHaveURL(/\/zemun\/ulica\/njegoseva\/$/);
 });

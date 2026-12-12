@@ -35,6 +35,35 @@ describe('searching for a street', () => {
     expect(once.map((hit) => hit.cityId)).toEqual([...once.map((hit) => hit.cityId)].sort());
   });
 
+  // With dozens of Njegoševas and room for six, the alphabet decided which cities were
+  // offered, and Zemun's was never one of them.
+  it('puts the street of the city the reader is on first', async () => {
+    const elsewhere = await searchStreets(served, '', 'njegoseva');
+    const near = await searchStreets(served, '', 'njegoseva', { nearCityId: 'zemun' });
+
+    expect(elsewhere.map((hit) => hit.cityId)).not.toContain('zemun');
+    expect(near[0]).toEqual({ name: 'Његошева', cityId: 'zemun' });
+  });
+
+  it('narrows to a city named after a comma', async () => {
+    const hits = await searchStreets(served, '', 'Njegoševa, Zem');
+
+    expect(hits).toEqual([{ name: 'Његошева', cityId: 'zemun' }]);
+  });
+
+  it('reaches a street by a later word of its name', async () => {
+    const hits = await searchStreets(served, '', 'misica', { limit: 50 });
+
+    expect(hits.map((hit) => hit.name)).toContain('Војводе Мишића');
+  });
+
+  it('ranks a name that begins with the query above one that only contains it', async () => {
+    const names = (await searchStreets(served, '', 'misic', { limit: 500 })).map((hit) => hit.name);
+
+    expect(names.indexOf('Мишићева')).toBeGreaterThanOrEqual(0);
+    expect(names.indexOf('Мишићева')).toBeLessThan(names.indexOf('Војводе Мишића'));
+  });
+
   it('says nothing until enough has been typed to mean something', async () => {
     expect(await searchStreets(served, '', 'be')).toEqual([]);
   });
