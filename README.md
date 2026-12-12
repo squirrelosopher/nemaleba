@@ -131,14 +131,15 @@ Adding a utility means adding one `OutageSource` implementation. Nothing else ch
 
 ## Deployment
 
-GitHub Pages, driven by `.github/workflows/refresh.yml`. Four jobs:
+GitHub Pages, driven by `.github/workflows/refresh.yml`. Five jobs:
 
 | job | runs on | does |
 | --- | --- | --- |
-| `build` | the schedule and pushes to `main` | tests the parsers, collects outages, builds the site |
+| `build` | the schedule, the Worker's dispatch and pushes to `main` | tests the parsers, collects outages, builds the site |
 | `deploy` | after `build` | publishes it to Pages |
-| `notify` | the schedule only, after `deploy` | waits for the deployment to serve this build, sends pending notifications, commits the refreshed dataset back |
+| `notify` | every run, after `deploy` | waits for the deployment to serve this build, sends pending notifications (never on a push), commits the refreshed dataset back |
 | `ledger` | after `build` | fails the run if a place name arrived that no register knows |
+| `freshness` | after `build` | fails the run if the previous collection is older than it should be |
 
 ### Sending exactly once
 
@@ -147,10 +148,10 @@ Whether a reader has already been told about an outage is answered by
 things stand between that list and a reader hearing the same thing twice, and each of
 them earned its place by failing.
 
-**Only the schedule sends.** A code push has nothing to announce, and a push-triggered
-run would send alongside the scheduled one — both reading the ledger before either
-wrote to it. `build` and `deploy` still run on pushes, so the site stays current; only
-`notify` is held back.
+**A push never sends.** A code push has nothing to announce, and a push-triggered run
+would send alongside the scheduled one — both reading the ledger before either wrote to
+it. Scheduled runs and the Worker's `workflow_dispatch` both send; on a push, `build`
+and `deploy` still run so the site stays current, and only the sending step is skipped.
 
 **One run at a time.** `concurrency: refresh` with `cancel-in-progress: false` keeps two
 runs from overlapping however they were started.

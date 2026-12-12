@@ -158,12 +158,16 @@
     <ul id="city-suggestions" role="listbox">
       {#each results as result, index (result.key)}
         <li>
+          <!-- Safari never focuses a button it is tapping, so the field's focusout sees no
+               relatedTarget and closes the list before the click lands: on an iPhone a
+               result did nothing. Keeping focus in the field holds the list open. -->
           <button
             type="button"
             role="option"
             aria-selected={index === activeIndex}
             class:active={index === activeIndex}
             onmouseenter={() => (activeIndex = index)}
+            onmousedown={(event) => event.preventDefault()}
             onclick={() => choose(result)}
           >
             <span class="label">

@@ -22,7 +22,13 @@ import {
 } from './registry/addressCoverage';
 import { mergeHistory, totalsOn } from './registry/dailyHistory';
 import { gapsFor, type UnreadSource } from './registry/sourceGaps';
-import { readCityHistory, writeCityDataset, writeRegistry } from './emit/datasetWriter';
+import { normaliseWindow } from './parsing/clock';
+import {
+  readCityHistory,
+  uniqueById,
+  writeCityDataset,
+  writeRegistry
+} from './emit/datasetWriter';
 import { writeSiteIndex } from './emit/siteIndex';
 import { writeStreetIndex } from './emit/streetIndex';
 import {
@@ -206,13 +212,16 @@ async function run(): Promise<void> {
   const { outages, unread } = await collectAll();
   const collected = outages.map((outage) => ({
     ...outage,
-    cityNameCyrillic: canonicalMunicipality(outage.branchCyrillic, outage.cityNameCyrillic)
+    cityNameCyrillic: canonicalMunicipality(outage.branchCyrillic, outage.cityNameCyrillic),
+    time: normaliseWindow(outage.time)
   }));
 
-  const relevant = collected.filter((outage) => {
-    const earliest = isoDate(-RETAINED_PAST_DAYS[outage.utility]);
-    return outage.date >= earliest && outage.date <= latest;
-  });
+  const relevant = uniqueById(
+    collected.filter((outage) => {
+      const earliest = isoDate(-RETAINED_PAST_DAYS[outage.utility]);
+      return outage.date >= earliest && outage.date <= latest;
+    })
+  );
 
   console.log(`\n${relevant.length} entries retained through ${latest}`);
 

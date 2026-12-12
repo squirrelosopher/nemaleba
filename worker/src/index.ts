@@ -61,6 +61,60 @@ interface PreferencesRequest {
 }
 
 const DEFAULT_LOCALE = 'sr-latn';
+const LOCALES = new Set(['sr-latn', 'sr-cyrl', 'en']);
+
+// Everything below is written by anonymous browsers and read back by the collector, so it
+// is checked on the way in. A city id names a file the collector opens: "../registry" was
+// stored as readily as "beograd", and it stopped every notification for everyone.
+const CITY_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const MAX_CITY_ID_LENGTH = 40;
+// There are about a hundred and sixty pages. A reader following fifty is following a lot.
+const MAX_CITIES = 50;
+// Push service URLs run to a few hundred characters; the keys are 87 and 22 in base64url.
+const MAX_ENDPOINT_LENGTH = 1024;
+const MAX_KEY_LENGTH = 256;
+const MAX_TOKEN_LENGTH = 128;
+
+function isCityId(value: unknown): value is string {
+  return typeof value === 'string' && value.length <= MAX_CITY_ID_LENGTH && CITY_ID.test(value);
+}
+
+// A push service is a public https host. The collector posts to whatever is stored here,
+// so a private address or a bare IP is refused.
+function isPushEndpoint(value: unknown): value is string {
+  if (typeof value !== 'string' || value.length > MAX_ENDPOINT_LENGTH) {
+    return false;
+  }
+
+  try {
+    const url = new URL(value);
+    const host = url.hostname;
+    const literal = /^[\d.]+$/.test(host) || host.includes(':') || host === 'localhost';
+
+    return url.protocol === 'https:' && !literal && host.includes('.');
+  } catch {
+    return false;
+  }
+}
+
+function isKey(value: unknown): value is string {
+  return typeof value === 'string' && value.length > 0 && value.length <= MAX_KEY_LENGTH;
+}
+
+function isSubscribeRequest(payload: unknown): payload is SubscribeRequest {
+  const candidate = payload as Partial<SubscribeRequest> | null;
+  const subscription = candidate?.subscription;
+
+  return (
+    !!subscription &&
+    isPushEndpoint(subscription.endpoint) &&
+    isKey(subscription.keys?.p256dh) &&
+    isKey(subscription.keys?.auth) &&
+    Array.isArray(candidate.cities) &&
+    candidate.cities.length <= MAX_CITIES &&
+    candidate.cities.every(isCityId)
+  );
+}
 
 /**
  * ALLOWED_ORIGIN is a comma separated list so the GitLab Pages URL and the eventual
@@ -86,17 +140,44 @@ function json(body: unknown, headers: Record<string, string>): Response {
   });
 }
 
-function isAuthorised(request: Request, token: string): boolean {
-  return request.headers.get('Authorization') === `Bearer ${token}`;
+// Closed when the secret is missing: compared as a template, an unset token accepted the
+// literal header "Bearer undefined" and handed out every subscription with its keys. The
+// comparison does not stop at the first differing byte.
+function isAuthorised(request: Request, token: string | undefined): boolean {
+  if (!token) {
+    return false;
+  }
+
+  const encoder = new TextEncoder();
+  const given = encoder.encode(request.headers.get('Authorization') ?? '');
+  const expected = encoder.encode(`Bearer ${token}`);
+
+  if (given.byteLength !== expected.byteLength) {
+    return false;
+  }
+
+  let difference = 0;
+
+  for (let index = 0; index < expected.byteLength; index += 1) {
+    difference |= given[index] ^ expected[index];
+  }
+
+  return difference === 0;
 }
 
+// One batch, which D1 runs as a transaction: the old list is replaced by the new one or
+// left alone. Run as a delete and then a separate insert, a failing insert -- a city sent
+// twice was enough -- left the reader subscribed to nothing.
 async function persist(database: D1Database, payload: SubscribeRequest): Promise<void> {
   const { endpoint, keys } = payload.subscription;
+  const cities = [...new Set(payload.cities)];
+  const clear = database.prepare('DELETE FROM subscriptions WHERE endpoint = ?').bind(endpoint);
 
-  await database.prepare('DELETE FROM subscriptions WHERE endpoint = ?').bind(endpoint).run();
-
-  if (payload.cities.length === 0) {
-    await database.prepare('DELETE FROM user_preferences WHERE endpoint = ?').bind(endpoint).run();
+  if (cities.length === 0) {
+    await database.batch([
+      clear,
+      database.prepare('DELETE FROM user_preferences WHERE endpoint = ?').bind(endpoint)
+    ]);
     return;
   }
 
@@ -104,15 +185,16 @@ async function persist(database: D1Database, payload: SubscribeRequest): Promise
     'INSERT INTO subscriptions (endpoint, p256dh, auth, city_id) VALUES (?, ?, ?, ?)'
   );
 
-  await database.batch(
-    payload.cities.map((cityId) => statement.bind(endpoint, keys.p256dh, keys.auth, cityId))
-  );
+  await database.batch([
+    clear,
+    ...cities.map((cityId) => statement.bind(endpoint, keys.p256dh, keys.auth, cityId))
+  ]);
 }
 
 async function handleSubscribe(request: Request, environment: Environment, headers: Record<string, string>): Promise<Response> {
-  const payload = (await request.json()) as SubscribeRequest;
+  const payload = (await request.json()) as unknown;
 
-  if (!payload.subscription?.endpoint) {
+  if (!isSubscribeRequest(payload)) {
     return new Response('bad request', { status: HTTP_BAD_REQUEST, headers });
   }
 
@@ -305,8 +387,12 @@ async function handleSavePreferences(
 ): Promise<Response> {
   const payload = (await request.json()) as PreferencesRequest;
 
-  if (!payload.endpoint) {
+  if (!isPushEndpoint(payload.endpoint)) {
     return new Response('missing endpoint', { status: HTTP_BAD_REQUEST, headers });
+  }
+
+  if (payload.locale !== undefined && !LOCALES.has(payload.locale)) {
+    return new Response('unknown locale', { status: HTTP_BAD_REQUEST, headers });
   }
 
   await environment.SUBSCRIPTIONS.prepare(
@@ -417,7 +503,13 @@ async function handlePostComment(
   const cityId = (payload.cityId ?? '').trim();
   const token = (payload.token ?? '').trim();
 
-  if (!cityId || !token || body.length === 0 || body.length > COMMENT_MAX_LENGTH) {
+  if (
+    !isCityId(cityId) ||
+    !token ||
+    token.length > MAX_TOKEN_LENGTH ||
+    body.length === 0 ||
+    body.length > COMMENT_MAX_LENGTH
+  ) {
     return new Response('invalid comment', { status: HTTP_BAD_REQUEST, headers });
   }
 

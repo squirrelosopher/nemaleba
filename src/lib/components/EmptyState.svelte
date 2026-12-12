@@ -1,16 +1,27 @@
 <script lang="ts">
-  import { CircleAlert, CircleCheck } from '@lucide/svelte';
+  import { CircleAlert, CircleCheck, CircleDashed } from '@lucide/svelte';
   let {
     title,
     detail,
     wraps = false,
-    unverified = false
-  }: { title: string; detail: string; wraps?: boolean; unverified?: boolean } = $props();
+    unverified = false,
+    unwatched = false
+  }: {
+    title: string;
+    detail: string;
+    wraps?: boolean;
+    unverified?: boolean;
+    unwatched?: boolean;
+  } = $props();
 </script>
 
-<div class="empty" class:unverified>
+<!-- The green check says "nothing is off". Where no source is read, or none exists, the
+     site has not looked, and the mark says that instead. -->
+<div class="empty" class:unverified={unverified || unwatched}>
   {#if unverified}
     <CircleAlert size={22} strokeWidth={1.8} />
+  {:else if unwatched}
+    <CircleDashed size={22} strokeWidth={1.8} />
   {:else}
     <CircleCheck size={22} strokeWidth={1.8} />
   {/if}

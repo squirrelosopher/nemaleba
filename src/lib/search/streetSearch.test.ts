@@ -12,7 +12,7 @@ const served = (async (path: string) => {
       json: async () => JSON.parse(readFileSync(`static${String(path)}`, 'utf-8'))
     };
   } catch {
-    return { ok: false, json: async () => [] };
+    return { ok: false, status: 404, json: async () => [] };
   }
 }) as unknown as typeof fetch;
 
@@ -59,5 +59,29 @@ describe('turning a slug back into a name', () => {
   // put one city's outages under another city's address.
   it('does not answer across cities', async () => {
     expect(await streetNamed(served, '', 'kanjiza', 'koste-abrasevica')).toBeNull();
+  });
+});
+
+describe('a street index that could not be fetched', () => {
+  const offline = (async () => {
+    throw new TypeError('Failed to fetch');
+  }) as unknown as typeof fetch;
+
+  it('is not remembered as a street that does not exist', async () => {
+    await expect(streetNamed(offline, '/offline', 'nis', 'njegoseva')).rejects.toThrow();
+    expect(await searchStreets(offline, '/offline', 'njegoseva')).toEqual([]);
+
+    const back = (async (path: string) =>
+      served(String(path).replace('/offline', ''))) as unknown as typeof fetch;
+
+    expect(await streetNamed(back, '/offline', 'zvezdara', 'koste-abrasevica')).toBe(
+      'Косте Абрашевића'
+    );
+  });
+
+  it('treats a server error as a failure rather than an empty letter', async () => {
+    const failing = (async () => ({ ok: false, status: 503 })) as unknown as typeof fetch;
+
+    await expect(streetNamed(failing, '/failing', 'nis', 'njegoseva')).rejects.toThrow();
   });
 });

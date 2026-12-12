@@ -19,6 +19,7 @@ import { parseValjevoAnnouncement } from './vodovodValjevo';
 import { parseVikAnnouncement } from './vikAnnouncement';
 import { parseVranjeAnnouncement } from './vodovodVranje';
 import { NOMINATIVE } from './serbianPlaces';
+import { dateFromPhrase } from './serbianMonths';
 import { parseWaterProse } from './waterProse';
 import { parseZrenjaninWorks } from './vikZrenjanin';
 
@@ -272,5 +273,50 @@ describe('a feed with nothing in it', () => {
 
     expect(feed.reading).toBe(FeedReading.Empty);
     expect(feed.outages).toHaveLength(0);
+  });
+});
+
+describe('Kragujevac announcements', () => {
+  const SOURCE = 'https://jkpvik-kg.com/x';
+  const PUBLISHED = '2026-12-10T08:00:00';
+
+  it('reads the window a planned announcement states in prose', () => {
+    const [outage] = parseVikAnnouncement(
+      'Најава за искључење воде 12.12.2026.',
+      '<p>Због неопходних радова на магистралном цевоводу дн 400 мм у Лазе Маринковића у суботу ' +
+        '12.12.2026. године у временском периоду од 10:00 до 19:00 сати без воде ће остати ' +
+        'потрошачи у следећим улицама: Таковској, Скопљанској и Војводе Глигора.</p>',
+      PUBLISHED,
+      OutageKind.Planned,
+      SOURCE
+    );
+
+    expect(outage.time).toEqual({ start: '10:00', end: '19:00' });
+    expect(outage.streets).toEqual(['Таковској', 'Скопљанској', 'Војводе Глигора']);
+  });
+
+  it('keeps an initial inside a street name rather than splitting a sentence on it', () => {
+    const outages = parseVikAnnouncement(
+      'Хаваријска искључења 09.12.2026.',
+      '<p>Хаваријска искључења на дан 09.12.2026.</p>' +
+        '<p>Осојак, ул. Др.Милева ( од 08:00 до 12:00 часова ), поправка уличне линије.</p>' +
+        '<p>Колонија, угао Димитрија Туцовића – П.Стојановића ( од 12:00 до 16:00 часова ), ' +
+        'поправка хидранта.</p>',
+      PUBLISHED,
+      OutageKind.Emergency,
+      SOURCE
+    );
+
+    expect(outages.map((outage) => outage.areaLabel)).toEqual(['Осојак', 'Колонија']);
+    expect(outages[0].streets).toEqual(['Др.Милева']);
+    expect(outages[1].streets).toEqual(['угао Димитрија Туцовића – П.Стојановића']);
+  });
+});
+
+describe('a day and month with no year', () => {
+  it('belongs to the year nearest the publication', () => {
+    expect(dateFromPhrase('у суботу, 2. јануара', '2026-12-30T09:00:00')).toBe('2027-01-02');
+    expect(dateFromPhrase('у четвртак, 31. децембра', '2027-01-02T09:00:00')).toBe('2026-12-31');
+    expect(dateFromPhrase('у петак, 29. августа', '2026-08-27T09:00:00')).toBe('2026-08-29');
   });
 });

@@ -35,6 +35,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -103,6 +104,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -126,6 +128,9 @@ jobs:
   notify:
     needs: deploy
     runs-on: ubuntu-latest
+    # The deployment wait alone may take ten minutes. Without a limit a stuck send held the
+    # job, and the one-at-a-time refresh queue behind it, for GitHub's default six hours.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -189,7 +194,11 @@ jobs:
       # starting another run.
       #
       # A push that cannot be made fails the job rather than passing quietly.
+      #
+      # It runs even when sending failed part-way: the ledger already holds what did go out,
+      # and leaving it uncommitted is exactly how the next run sends the same cards again.
       - name: Commit the dataset
+        if: ${{ !cancelled() }}
         run: bash scripts/ci/persist-dataset.sh
 
   # Raised last, so a name nobody has mapped yet costs a red run rather than a missed
@@ -197,6 +206,7 @@ jobs:
   ledger:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -225,6 +235,7 @@ jobs:
   freshness:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 

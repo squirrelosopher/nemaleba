@@ -12,6 +12,7 @@ const EXACT = 0;
 const PREFIX = 1;
 const CONTAINS = 2;
 const NO_MATCH = 99;
+const HTTP_NOT_FOUND = 404;
 
 export interface StreetHit {
   name: string;
@@ -27,18 +28,32 @@ function shardFor(query: string): string {
 }
 
 function fetchShard(fetcher: typeof fetch, base: string, shard: string): Promise<Shard> {
-  const pending = loaded.get(shard);
+  const url = `${base}/${SHARD_DIRECTORY}/${shard}.json`;
+  const pending = loaded.get(url);
 
   if (pending) {
     return pending;
   }
 
-  // A missing shard is a letter no street begins with, not a failure worth showing.
-  const request = fetcher(`${base}/${SHARD_DIRECTORY}/${shard}.json`)
-    .then((response) => (response.ok ? (response.json() as Promise<Shard>) : []))
-    .catch(() => []);
+  // A missing shard is a letter no street begins with, not a failure worth showing. Anything
+  // else -- a dropped connection on a phone, a 5xx -- is not an answer about the street, and
+  // remembering it as an empty shard told the reader for the rest of the session that a
+  // street they could see on the corner did not exist. A failure is forgotten so the next
+  // keystroke asks again.
+  const request = fetcher(url).then((response) => {
+    if (response.ok) {
+      return response.json() as Promise<Shard>;
+    }
 
-  loaded.set(shard, request);
+    if (response.status === HTTP_NOT_FOUND) {
+      return [];
+    }
+
+    throw new Error(`street index unavailable (${response.status}) for ${shard}`);
+  });
+
+  loaded.set(url, request);
+  request.catch(() => loaded.delete(url));
 
   return request;
 }
@@ -69,7 +84,14 @@ export async function searchStreets(
     return [];
   }
 
-  const shard = await fetchShard(fetcher, base, shardFor(slug));
+  let shard: Shard;
+
+  try {
+    shard = await fetchShard(fetcher, base, shardFor(slug));
+  } catch {
+    // The box still offers the cities it matched; the streets arrive on the next keystroke.
+    return [];
+  }
 
   return shard
     .map((entry) => ({ entry, score: rank(toSlug(entry[0]), slug) }))
@@ -89,7 +111,8 @@ export async function searchStreets(
 
 // A street URL carries the slug, which cannot be spelled back into a name: it is folded,
 // undiacriticked and Latin. The shard the search already fetched holds the written form,
-// so the page asks it rather than guessing.
+// so the page asks it rather than guessing. A shard that could not be fetched throws rather
+// than answering null, since null is what turns into "no such street".
 export async function streetNamed(
   fetcher: typeof fetch,
   base: string,

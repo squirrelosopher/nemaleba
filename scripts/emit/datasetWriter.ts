@@ -22,6 +22,19 @@ function identify(outage: RawOutage): string {
   return createHash('sha1').update(fingerprint).digest('hex').slice(0, ID_LENGTH);
 }
 
+// One announcement can arrive twice -- an Inđija post filed under both of its categories,
+// a fault BVK lists on two pages -- and the city page has only ever shown it once. Every
+// count is taken from this list, so the homepage and the page it links to agree.
+export function uniqueById(outages: RawOutage[]): RawOutage[] {
+  const unique = new Map<string, RawOutage>();
+
+  for (const outage of outages) {
+    unique.set(identify(outage), outage);
+  }
+
+  return [...unique.values()];
+}
+
 function toOutage(raw: RawOutage): Outage {
   const { cityNameCyrillic, branchCyrillic, ...rest } = raw;
   return { id: identify(raw), ...rest };

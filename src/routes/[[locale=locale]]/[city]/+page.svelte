@@ -287,7 +287,9 @@
     ].filter((phrase) => phrase !== null);
 
     if (phrases.length === 0) {
-      return translator.t('metaCityQuiet', { city: city.nameLatin });
+      return translator.t(watchedFor(Utility.Water) ? 'metaCityQuiet' : 'metaCityQuietPower', {
+        city: city.nameLatin
+      });
     }
 
     if (phrases.length === 1) {
@@ -361,7 +363,16 @@
     preview={previewGap !== null || stalePreview === 'dataset'}
   />
 
-  <UtilitySelector {selected} {counts} {unavailable} onSelect={choose} />
+  <UtilitySelector
+    {selected}
+    {counts}
+    {unavailable}
+    unwatched={{
+      [Utility.Electricity]: !watchedFor(Utility.Electricity),
+      [Utility.Water]: !watchedFor(Utility.Water)
+    }}
+    onSelect={choose}
+  />
 
   {#each UTILITIES as utility (utility)}
     <div class="panel" data-utility={utility} class:shown={utility === selected}>

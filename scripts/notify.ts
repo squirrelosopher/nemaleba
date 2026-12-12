@@ -26,6 +26,21 @@ const NOTIFIED_HORIZON_DAYS = 1;
 const DIGEST_LOCATIONS = 3;
 const GONE_STATUSES = new Set([404, 410]);
 const DELIVERY_BATCH = 20;
+// A city id names a file under static/data/cities, and the Worker stores whatever a
+// browser sends it. Anything but a slug -- "../registry" -- read another file, threw, and
+// stopped every notification and the dataset commit with it, run after run.
+const CITY_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// Push services refuse a payload over 4 KB of plaintext, and a Belgrade card listing every
+// street came to 17 KB: it was rejected, yet recorded as delivered because some smaller
+// card reached someone else. The budget leaves room for encryption padding.
+const MAX_PAYLOAD_BYTES = 3_500;
+const MAX_DESCRIPTION_LENGTH = 160;
+// Each push is a request to a server someone else chose. Without a limit one that never
+// answers held the run, and the refresh queue behind it, for the job's six hours.
+const DELIVERY_TIMEOUT_MS = 10_000;
+// Outages are about today and tomorrow. A phone that was off for longer should not be
+// told about yesterday's water when it comes back.
+const DELIVERY_TTL_SECONDS = 12 * 60 * 60;
 
 const TITLE_KEYS: Record<Utility, MessageKey> = {
   [Utility.Electricity]: 'pushElectricity',
@@ -114,13 +129,18 @@ function digestFor(items: Pending[], locale: string, today: string): Card {
   const locations = shown.join(', ') + (names.length > shown.length ? '…' : '');
 
   return {
-    payload: JSON.stringify({
-      title: say('pushDigestTitle', locale),
-      body: say('pushDigestBody', locale, { locations }),
-      tag: `nemaleba-digest-${today}`,
-      url: `${SITE_ORIGIN}/obavestenja/`,
-      entries: entriesOf(items, locale)
-    }),
+    payload: withinBudget(
+      (entries) =>
+        JSON.stringify({
+          title: say('pushDigestTitle', locale),
+          body: say('pushDigestBody', locale, { locations }),
+          tag: `nemaleba-digest-${today}`,
+          url: `${SITE_ORIGIN}/obavestenja/`,
+          entries
+        }),
+      items,
+      locale
+    ),
     outageIds: idsOf(items)
   };
 }
@@ -173,18 +193,50 @@ function loadEnvironment(): void {
 }
 
 async function readDataset(cityId: string): Promise<CityDataset | null> {
+  if (!CITY_ID.test(cityId)) {
+    console.warn(`  ignoring subscriptions to a city id that is not a slug: ${JSON.stringify(cityId)}`);
+    return null;
+  }
+
   try {
-    return JSON.parse(await readFile(`static/data/cities/${cityId}.json`, 'utf-8')) as CityDataset;
+    const dataset = JSON.parse(
+      await readFile(`static/data/cities/${cityId}.json`, 'utf-8')
+    ) as CityDataset;
+
+    return Array.isArray(dataset.outages) ? dataset : null;
   } catch {
     return null;
   }
+}
+
+function shorten(text: string, limit: number): string {
+  return text.length <= limit ? text : `${text.slice(0, limit - 1).trimEnd()}…`;
 }
 
 function describe(outage: Outage, words: Say): string {
   const when = outage.time ? `${formatTimeWindow(outage.time, words)} · ` : '';
   const where = outage.streets.length > 0 ? outage.streets.join(', ') : outage.areaLabel;
 
-  return `${when}${where}`;
+  return shorten(`${when}${where}`, MAX_DESCRIPTION_LENGTH);
+}
+
+function byteLength(payload: string): number {
+  return Buffer.byteLength(payload, 'utf-8');
+}
+
+// A card listing several outages keeps as many entries as fit the push budget. The card
+// opens the page that holds all of them, so the ones left off are a click away rather than
+// lost, where a card over the limit is refused outright.
+function withinBudget(build: (entries: ReturnType<typeof entriesOf>) => string, items: Pending[], locale: string): string {
+  let entries = entriesOf(items, locale);
+  let payload = build(entries);
+
+  while (byteLength(payload) > MAX_PAYLOAD_BYTES && entries.length > 0) {
+    entries = entries.slice(0, -1);
+    payload = build(entries);
+  }
+
+  return payload;
 }
 
 /**
@@ -239,13 +291,18 @@ function cityDigestFor(items: Pending[], locale: string, today: string): Card {
   const { cityId, cityNameCyrillic } = items[0];
 
   return {
-    payload: JSON.stringify({
-      title: say('pushDigestTitle', locale),
-      body: inScript(cityNameCyrillic, locale),
-      tag: `nemaleba-${cityId}-${today}`,
-      url: cityUrl(cityId, items.map((item) => item.outage)),
-      entries: entriesOf(items, locale)
-    }),
+    payload: withinBudget(
+      (entries) =>
+        JSON.stringify({
+          title: say('pushDigestTitle', locale),
+          body: inScript(cityNameCyrillic, locale),
+          tag: `nemaleba-${cityId}-${today}`,
+          url: cityUrl(cityId, items.map((item) => item.outage)),
+          entries
+        }),
+      items,
+      locale
+    ),
     outageIds: idsOf(items)
   };
 }
@@ -268,7 +325,10 @@ async function forget(directory: SubscriberDirectory, endpoint: string): Promise
 
 async function deliver(subscriber: Subscriber, payload: string): Promise<Delivery> {
   try {
-    await webpush.sendNotification(subscriber as webpush.PushSubscription, payload);
+    await webpush.sendNotification(subscriber as webpush.PushSubscription, payload, {
+      timeout: DELIVERY_TIMEOUT_MS,
+      TTL: DELIVERY_TTL_SECONDS
+    });
     return Delivery.Sent;
   } catch (error) {
     const status = (error as { statusCode?: number }).statusCode;

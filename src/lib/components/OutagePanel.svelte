@@ -66,6 +66,7 @@
       detail={translator.t(unverified ? 'dataUnverifiedDetail' : unwatched ? 'panelUnwatchedDetail' : 'panelEmptyDetail')}
       wraps={unwatched || unverified}
       {unverified}
+      {unwatched}
     />
   {:else}
     {#each upcoming as group (group.date)}

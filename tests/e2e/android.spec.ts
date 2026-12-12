@@ -121,3 +121,29 @@ for (const { path, lang, city, notice, water, power, unverified } of staleCases)
     await expectNoHorizontalScroll(page);
   });
 }
+
+test('says there is no water source rather than no water outages', async ({ page }) => {
+  // Most municipalities have no water utility that publishes anything. Their water tile
+  // read "no outages", and so did every link preview of their page.
+  const fallback = fileURLToPath(new URL('../../build/404.html', import.meta.url));
+  const unwatchedRegistry: Registry = {
+    ...staleRegistry,
+    generatedAt: now.toISOString(),
+    providers: [{
+      id: 'eps-distribucija', utility: 'electricity', nameCyrillic: 'ЕПС Дистрибуција',
+      phone: '0800 360 300', url: 'https://elektrodistribucija.rs/', coverage: 'national'
+    }],
+    unavailable: []
+  };
+  await page.route((url) => url.pathname === '/nis/', (route) => route.fulfill({ path: fallback }));
+  await page.route('**/data/registry.json', (route) => route.fulfill({ json: unwatchedRegistry }));
+  await page.route('**/data/cities/nis.json', (route) => route.fulfill({ json: { ...schedule, outages: [] } }));
+  await page.goto('/nis/');
+
+  const water = page.getByRole('button', { name: /^Voda/i });
+  await expect(water).toContainText('Nema izvora');
+  await expect(water).not.toContainText('Nema isključenja');
+  await water.tap();
+  await expect(page.getByText('Nema izvora za vodu')).toBeVisible();
+  await expectNoHorizontalScroll(page);
+});

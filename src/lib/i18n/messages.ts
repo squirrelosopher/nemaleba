@@ -29,6 +29,12 @@ export const MESSAGES = {
     sr: '{city}: {outages} у наредним данима. Планирана и хаваријска искључења по данима.',
     en: '{city}: {outages} in the days ahead. Planned and emergency outages day by day.'
   },
+  // A place no water utility reports on is quiet about power alone. Saying "no water
+  // outages" there put a promise into every shared link that nobody was in a position to make.
+  metaCityQuietPower: {
+    sr: '{city}: нема најављених искључења струје. Планирана и хаваријска искључења по данима.',
+    en: '{city}: no announced power outages. Planned and emergency outages day by day.'
+  },
   metaCityQuiet: {
     sr: '{city}: нема најављених искључења струје ни воде. Планирана и хаваријска искључења по данима.',
     en: '{city}: no announced power or water outages. Planned and emergency outages day by day.'
@@ -112,6 +118,7 @@ export const MESSAGES = {
   electricity: { sr: 'Струја', en: 'Power' },
   water: { sr: 'Вода', en: 'Water' },
   noOutages: { sr: 'Нема искључења', en: 'No outages' },
+  noSource: { sr: 'Нема извора', en: 'No source' },
   panelEmptyTitle: { sr: 'Нема искључења', en: 'No outages' },
   panelEmptyDetail: {
     sr: 'Нема најављених искључења за ову општину.',

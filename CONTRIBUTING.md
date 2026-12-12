@@ -19,16 +19,20 @@ The dataset is committed, so the site has real data without touching any source.
 builds the site; Wrangler refuses to run on anything below 22, so keep both available and
 switch only for `worker/` commands.
 
-## Android browser tests
+## Browser tests
 
-Run the Playwright tests against a fresh production build. They use Chromium with
-the Pixel 9 device profile.
+Run the Playwright tests against a fresh production build. They use Chromium with the
+Pixel 9 profile for Android, and WebKit with the iPhone 15 and iPad Mini profiles for iOS.
+WebKit is not optional: Safari handles focus differently, and a search that worked on
+Android once did nothing on an iPhone.
 
 ```sh
-npx playwright install --only-shell chromium
+npx playwright install --only-shell chromium webkit
 npm run build
-npm run test:android
+npm run test:e2e
 ```
+
+`npm run test:android` runs the Android profile alone.
 
 ## Adding a water utility
 

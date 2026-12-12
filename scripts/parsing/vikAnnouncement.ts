@@ -5,11 +5,21 @@ import { collapseWhitespace, stripTags } from './html';
 
 const SHORTCODE = /\[[^\]]*\]/g;
 const TIME_SEGMENT = /\(\s*од\s*(\d{1,2}[:.]\d{2})\s*(?:до|–|-)\s*(\d{1,2}[:.]\d{2})[^)]*\)/g;
+// A planned announcement states its window in prose rather than in brackets: "у временском
+// периоду од 10:00 до 19:00 сати". Read without it, the whole day was shown as affected.
+const PROSE_TIME = /од\s*(\d{1,2}[:.]\d{2})\s*(?:до|–|-)\s*(\d{1,2}[:.]\d{2})/;
 const TITLE_DATE = /(\d{2})\.(\d{2})\.(\d{4})/;
 const AREA_LIST = /(?:насељима|потрошачи у|улицама)\s*:?\s*([^.]+)\./i;
-const ABBREVIATIONS = /(^|[\s(])(ул|бр|бб)\./gi;
+// What introduces the list rather than belonging to it: "потрошачи у следећим улицама:"
+// otherwise left "следећим улицама: Таковској" standing as the first street.
+const AREA_LIST_LEAD = /^(?:следећим\s+)?(?:улицама|улици|насељима|насељу)\s*:?\s*/i;
+const ABBREVIATIONS = /(^|[\s(])(ул|бр|бб|др)\.\s*/gi;
 const STREET_PREFIX = /^(?:ул\.?|улица|улици)\s*/i;
 const SENTENCE_END = '.';
+// A sentence ends at a full stop followed by a space. One followed directly by a letter is an
+// initial or an abbreviation -- "Др.Милева", "П.Стојановића" -- and splitting there made the
+// tail of a street name the area.
+const SENTENCE_BOUNDARY = /\.(?=\s|$)/g;
 const MAX_STREET_LENGTH = 70;
 const CITY = 'Крагујевац';
 
@@ -24,12 +34,13 @@ function toTimeWindow(start: string, end: string): TimeWindow {
 }
 
 function lastSentenceOf(text: string): string {
-  const withoutAbbreviations = text.replace(ABBREVIATIONS, '$1$2');
-  const boundary = withoutAbbreviations.lastIndexOf(SENTENCE_END);
+  const withoutAbbreviations = text.replace(ABBREVIATIONS, '$1$2 ').trimEnd();
+  const boundaries = [...withoutAbbreviations.matchAll(SENTENCE_BOUNDARY)];
+  const last = boundaries.at(-1);
 
-  return boundary === -1
+  return last?.index === undefined
     ? withoutAbbreviations.trim()
-    : withoutAbbreviations.slice(boundary + 1).trim();
+    : withoutAbbreviations.slice(last.index + 1).trim();
 }
 
 function splitLocation(text: string): { area: string; streets: string[] } {
@@ -67,16 +78,23 @@ function dateOf(title: string, published: string): string {
 }
 
 function extractAreaList(body: string): string[] {
-  const match = body.match(AREA_LIST);
+  const match = body.replace(ABBREVIATIONS, '$1$2 ').match(AREA_LIST);
 
   if (!match) {
     return [];
   }
 
   return match[1]
+    .trim()
+    .replace(AREA_LIST_LEAD, '')
     .split(/,|\sи\s/)
     .map((area) => area.trim())
     .filter((area) => area.length > 1 && area.length <= MAX_STREET_LENGTH);
+}
+
+function proseTimeWindow(body: string): TimeWindow | null {
+  const match = body.match(PROSE_TIME);
+  return match ? toTimeWindow(match[1], match[2]) : null;
 }
 
 export function parseVikAnnouncement(
@@ -103,7 +121,7 @@ export function parseVikAnnouncement(
       {
         ...base,
         areaLabel: CITY,
-        time: null,
+        time: proseTimeWindow(body),
         streets: extractAreaList(body),
         reason: null,
         note: body || null

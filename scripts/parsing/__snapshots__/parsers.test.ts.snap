@@ -487,9 +487,12 @@ exports[`parsers against captured fixtures > 'Водовод Крагујева�
     "reason": null,
     "sourceUrl": "https://jkpvik-kg.com/najava-za-iskljucenje-vode-14-08-2026/",
     "streets": [
-      "улици Црвеног крста",
+      "Црвеног крста",
     ],
-    "time": null,
+    "time": {
+      "end": "15:00",
+      "start": "08:00",
+    },
     "utility": "water",
   },
   "last": {
@@ -505,10 +508,18 @@ exports[`parsers against captured fixtures > 'Водовод Крагујева�
     "reason": null,
     "sourceUrl": "https://jkpvik-kg.com/najava-za-iskljucenje-vode-30-01-2026/",
     "streets": [
-      "насељу Бресницa III",
-      "део улице др",
+      "Бресницa III",
+      "део улице др Јована Ристића од Цара Душана до Душана Зелеца",
+      "Бранка Пaраћа",
+      "др Димитрија Аксића",
+      "Радничка",
+      "Радомира Бугарског Бате",
+      "део Милутина Тодоровића од Мокрањчеве до др Јована Ристића",
     ],
-    "time": null,
+    "time": {
+      "end": "12:00",
+      "start": "08:00",
+    },
     "utility": "water",
   },
 }

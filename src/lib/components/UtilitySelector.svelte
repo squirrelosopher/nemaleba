@@ -8,11 +8,15 @@
     selected,
     counts,
     unavailable = { [Utility.Electricity]: false, [Utility.Water]: false },
+    unwatched = { [Utility.Electricity]: false, [Utility.Water]: false },
     onSelect
   }: {
     selected: Utility;
     counts: Record<Utility, number>;
     unavailable?: Record<Utility, boolean>;
+    // Nobody publishes this utility for the place. Its tile used to read "no outages",
+    // the one thing the site cannot know there.
+    unwatched?: Record<Utility, boolean>;
     onSelect: (utility: Utility) => void;
   } = $props();
 
@@ -66,7 +70,7 @@
       class="tile {tile.utility}"
       data-utility={tile.utility}
       class:selected={selected === tile.utility}
-      class:unavailable={unavailable[tile.utility]}
+      class:unavailable={unavailable[tile.utility] || unwatched[tile.utility]}
       aria-pressed={selected === tile.utility}
       onclick={(event) => choose(tile.utility, event)}
     >
@@ -81,7 +85,13 @@
       <span class="status" class:clear={count === 0}>
         {count > 0
           ? translator.outageCount(count)
-          : translator.t(unavailable[tile.utility] ? 'dataUnverified' : 'noOutages')}
+          : translator.t(
+              unwatched[tile.utility]
+                ? 'noSource'
+                : unavailable[tile.utility]
+                  ? 'dataUnverified'
+                  : 'noOutages'
+            )}
       </span>
     </button>
   {/each}
@@ -155,8 +165,10 @@
     --tile-label: var(--ink-faint);
   }
 
+  /* Muted, not faint: this is the warning on the tile, and faint ink fell to 2.3:1 on the
+     sunken surface in the light theme. */
   .tile.unavailable .status {
-    color: var(--ink-faint);
+    color: var(--ink-muted);
   }
 
   .head {
