@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:11:27.028Z",
+  "generatedAt": "2026-12-12T03:13:14.848Z",
   "summary": {
     "date": "2026-12-12",
     "electricityOutages": 78,
@@ -1542,6 +1542,15 @@
       ],
       "lastReadAt": "2026-12-11T20:11:12.888Z",
       "unavailableSince": "2026-12-12T03:11:27.028Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-12T03:11:27.028Z",
+      "unavailableSince": "2026-12-12T03:13:14.848Z"
     }
   ]
 }
