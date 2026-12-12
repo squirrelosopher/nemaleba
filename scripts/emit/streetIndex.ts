@@ -23,8 +23,23 @@ export interface StreetEntry {
   1: string;
 }
 
-function shardOf(slug: string): string {
-  return slug.slice(0, SHARD_LENGTH) || '_';
+const SLUG_WORD_SEPARATOR = '-';
+
+// Filed under its first letter and under the first letter of every later word, so a
+// reader who remembers only "Mišića" still reaches Vojvode Mišića. It costs about a third
+// more in all; the shard a reader fetches grows by about as much.
+//
+// A later word too short to be searched for on its own -- "i", "od", "1" -- adds nothing
+// but weight, since the search waits for three letters before it looks.
+const MIN_WORD_LENGTH = 3;
+
+function shardsOf(slug: string): string[] {
+  const [first, ...rest] = slug.split(SLUG_WORD_SEPARATOR);
+  const later = rest
+    .filter((word) => word.length >= MIN_WORD_LENGTH)
+    .map((word) => word.slice(0, SHARD_LENGTH));
+
+  return [...new Set([first.slice(0, SHARD_LENGTH) || '_', ...later])];
 }
 
 // The site names places its own way and the register names them its own way, so the join
@@ -90,11 +105,13 @@ export async function writeStreetIndex(cities: City[]): Promise<number> {
 
     seen.add(once);
 
-    const shard = shardOf(slug);
-    const entries = shards.get(shard) ?? [];
+    for (const shard of shardsOf(slug)) {
+      const entries = shards.get(shard) ?? [];
 
-    entries.push([street.nameCyrillic, cityId] as unknown as StreetEntry);
-    shards.set(shard, entries);
+      entries.push([street.nameCyrillic, cityId] as unknown as StreetEntry);
+      shards.set(shard, entries);
+    }
+
     written += 1;
   }
 
