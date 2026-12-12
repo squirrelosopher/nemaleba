@@ -7,157 +7,6 @@
   },
   "outages": [
     {
-      "id": "bcefb1bf0f88",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Белошевац",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Достојевског"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Белошевац, ул. Достојевског ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "1e4d59951ab7",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Деме",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [],
-      "reason": "поправка уличне линије",
-      "note": "Хаваријска искључења на дан 04.12.2026. \n \n Грошница, угао Октобарских жртава – Д.М.Деме ( од 08:00 до 12:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "f423118d6af7",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Оље Ивањицки"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Станово, ул. Оље Ивањицки ( од 08:00 до 12:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "227dd57733c3",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Белошевац",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Саве Николића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Белошевац, ул. Саве Николића ( од 12:00 до 16:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "84cec66c8fa2",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Грошница",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Октобарских жртава 3"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Грошница, ул. Октобарских жртава 3 ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "8f20859b245f",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Лепеница",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Драгослава Срејовића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Лепеница, ул. Драгослава Срејовића ( од 12:00 до 16:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "6b65aca9e366",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Грошница",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Ђуре Зелића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Грошница, ул. Ђуре Зелића ( од 16:00 до 19:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "762005c7178d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Петровац",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Душана Ђорђевића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Петровац, ул. Душана Ђорђевића ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
-    },
-    {
-      "id": "cebed597ff5d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-04-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Марка Симовића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Станово, ул. Марка Симовића ( од 16:00 до 19:00 часова ), поправка кућног прикључка."
-    },
-    {
       "id": "7e32719b3d79",
       "utility": "water",
       "kind": "planned",
@@ -1074,11 +923,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-12",
-      "electricityOutages": 2,
-      "waterOutages": 9
-    },
-    {
       "date": "2026-11-13",
       "electricityOutages": 1,
       "waterOutages": 9
@@ -1222,6 +1066,11 @@
       "date": "2026-12-11",
       "electricityOutages": 2,
       "waterOutages": 8
+    },
+    {
+      "date": "2026-12-12",
+      "electricityOutages": 1,
+      "waterOutages": 1
     }
   ]
 }

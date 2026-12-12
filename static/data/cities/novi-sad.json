@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "cec7fa1f59ea",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Булевар кнеза Милоша (непарна страна)"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Булевар кнеза Милоша (непарна страна).",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-4-12-2026/"
-    },
-    {
       "id": "73fd0a83a6b0",
       "utility": "water",
       "kind": "emergency",
@@ -393,11 +376,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-12",
-      "electricityOutages": 5,
-      "waterOutages": 2
-    },
-    {
       "date": "2026-11-13",
       "electricityOutages": 0,
       "waterOutages": 2
@@ -540,6 +518,11 @@
     {
       "date": "2026-12-11",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-12",
+      "electricityOutages": 5,
       "waterOutages": 0
     }
   ]

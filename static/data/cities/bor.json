@@ -7,20 +7,6 @@
   },
   "outages": [
     {
-      "id": "657984c82bbb",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-04",
-      "areaLabel": "Бор",
-      "time": null,
-      "streets": [
-        "Мали Кривељ"
-      ],
-      "reason": "Санација кварова на водоводној мрежи",
-      "note": "Мали Кривељ Кварови на мерним местима – у шахтама",
-      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-petak-04-12-2026-god/"
-    },
-    {
       "id": "311d3bf6b040",
       "utility": "water",
       "kind": "emergency",
@@ -111,11 +97,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-12",
-      "electricityOutages": 0,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-13",
       "electricityOutages": 0,
@@ -260,6 +241,11 @@
       "date": "2026-12-11",
       "electricityOutages": 1,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-12",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }
