@@ -19,6 +19,17 @@ The dataset is committed, so the site has real data without touching any source.
 builds the site; Wrangler refuses to run on anything below 22, so keep both available and
 switch only for `worker/` commands.
 
+## Android browser tests
+
+Run the Playwright tests against a fresh production build. They use Chromium with
+the Pixel 9 device profile.
+
+```sh
+npx playwright install --only-shell chromium
+npm run build
+npm run test:android
+```
+
 ## Adding a water utility
 
 Nearly all of it is one file. `OutageSource` is the whole contract — an id, a utility, a

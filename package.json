@@ -11,6 +11,7 @@
     "check:sources": "tsx scripts/ci/checkSources.ts",
     "data": "tsx scripts/pipeline.ts",
     "test": "svelte-kit sync && vitest run",
+    "test:android": "playwright test",
     "fixtures": "tsx scripts/dev/captureFixtures.ts",
     "rgz": "tsx scripts/dev/importRgz.ts",
     "push:keys": "web-push generate-vapid-keys",
@@ -20,6 +21,7 @@
   },
   "devDependencies": {
     "@lucide/svelte": "^1.37.0",
+    "@playwright/test": "^1.65.2",
     "@sveltejs/adapter-static": "^3.0.10",
     "@sveltejs/kit": "^2.70.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.0",
