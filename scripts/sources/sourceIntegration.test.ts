@@ -147,6 +147,20 @@ describe('live diagnostics with simulated upstream responses', () => {
     expect(result.details).toEqual([expect.stringContaining('503')]);
   });
 
+  it('reports a planned-works toggle that lists outages but yields none', async () => {
+    const changedToggle =
+      `<p data-title="10.09.2026. Планирани радови">10.09.2026.</p><div class='toggle_wrap'>` +
+      `<div class='toggle_content x' ><p>Радови.</p><ul><li>Улица 1</li></ul></div></div></div>`;
+    useFetch((url) =>
+      new Response(url.includes('/planirani-radovi/') ? changedToggle : bodies.get(url))
+    );
+    const result = await checkSource(new BvkBeogradSource(), {});
+
+    expect(result.status).toBe('unreadable feed');
+    expect(result.entries).toBeGreaterThan(0);
+    expect(result.details).toEqual([expect.stringContaining('yielded no rows')]);
+  });
+
   it('reports an upstream HTML response to a JSON request as unreadable', async () => {
     useFetch(() => new Response('<html>Temporarily unavailable</html>'));
 

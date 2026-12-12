@@ -2,6 +2,7 @@ import type { OutageSource } from './OutageSource';
 import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
+import type { BvkFeed } from '../parsing/bvkPages';
 import { parseBvkFaults, parseBvkPlannedWorks } from '../parsing/bvkPages';
 import { fetchText, SourceUnreachable } from './httpClient';
 
@@ -46,10 +47,15 @@ export class BvkBeogradSource implements OutageSource {
 
   private async read(
     url: string,
-    parse: (html: string, sourceUrl: string) => RawOutage[]
+    parse: (html: string, sourceUrl: string) => BvkFeed
   ): Promise<RawOutage[]> {
     try {
-      return parse(await fetchText(url), url);
+      const feed = parse(await fetchText(url), url);
+
+      // A toggle that lists outages and yields none means the markup changed. Its rows are
+      // missing, so the feed is reported unreadable while the rows it did yield are kept.
+      this.unreadable.push(...feed.unreadable.map((problem) => `${url}: ${problem}`));
+      return feed.outages;
     } catch (error) {
       if (!(error instanceof SourceUnreachable)) throw error;
       this.unreadable.push(error.message);

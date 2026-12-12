@@ -87,12 +87,14 @@ const CASES: Case[] = [
   },
   {
     name: 'БВК кварови',
-    parse: () => parseBvkFaults(text('bvk-faults.html'), 'https://www.bvk.rs/kvarovi-na-mrezi/')
+    parse: () =>
+      parseBvkFaults(text('bvk-faults.html'), 'https://www.bvk.rs/kvarovi-na-mrezi/').outages
   },
   {
     name: 'БВК планирани радови',
     parse: () =>
       parseBvkPlannedWorks(text('bvk-planned.html'), 'https://www.bvk.rs/planirani-radovi/')
+        .outages
   },
   {
     name: 'Наиссус Ниш',
@@ -516,5 +518,79 @@ describe('works over several days', () => {
 
     expect(rows).toHaveLength(14);
     expect(rows.at(-1)?.date).toBe('2026-12-14');
+  });
+});
+
+// The markup BVK wraps each dated toggle in, reduced to what the parsers read.
+function bvkToggle(title: string, content: string): string {
+  return (
+    `<p data-title="${title}">${title}</p><div class='toggle_wrap'>` +
+    `<div class='toggle_content invers-color ' itemprop="text" >${content}</div></div></div>`
+  );
+}
+
+describe('BVK planned works', () => {
+  const SOURCE = 'https://www.bvk.rs/planirani-radovi/';
+
+  it('gives each municipality of a shared notice its own row', () => {
+    const rows = parseBvkPlannedWorks(text('bvk-planned.html'), SOURCE).outages.filter(
+      (row) => row.date === '2026-09-04'
+    );
+
+    expect(rows.map((row) => row.cityNameCyrillic)).toEqual(['Звездара', 'Земун']);
+    expect(rows[0].time).toEqual({ start: '08:30', end: '18:00' });
+    expect(rows[1].time).toEqual({ start: '09:00', end: '22:00' });
+    expect(rows[1].streets).toContain('Храста лужњака');
+  });
+
+  it('drops the list lead from the streets', () => {
+    const vracar = parseBvkPlannedWorks(text('bvk-planned.html'), SOURCE).outages.find(
+      (row) => row.cityNameCyrillic === 'Врачар'
+    );
+
+    expect(vracar?.streets[0]).toBe('Хаџи Мелентијевој (од Максима Горког до Петра Кочића)');
+  });
+
+  it('reports a dated toggle whose list yields no row as unreadable', () => {
+    const feed = parseBvkPlannedWorks(
+      bvkToggle(
+        '10.09.2026. Планирани радови на водоводној мрежи',
+        '<p>Радови на мрежи.</p><ul><li>Улица 1</li><li>Улица 2</li></ul>'
+      ),
+      SOURCE
+    );
+
+    expect(feed.outages).toHaveLength(0);
+    expect(feed.unreadable).toEqual([expect.stringContaining('10.09.2026.')]);
+  });
+});
+
+describe('BVK faults', () => {
+  const SOURCE = 'https://www.bvk.rs/kvarovi-na-mrezi/';
+  const CONTENT =
+    '<h1></h1><blockquote><h1 style="text-align: left;"></h1></blockquote>' +
+    '<h1><span>ДО 15.00</span></h1><ul><li><strong>Врачар:</strong> Мачванска 4</li></ul>' +
+    '<h1></h1>' +
+    '<h1>ДО 18 ЧАСОВА</h1><ul><li><strong>Земун:</strong> Задругарска 2</li></ul>' +
+    '<h1>ДО ЗАВРШЕТКА РАДОВА</h1><ul><li><strong>Гроцка:</strong> Моше Пијаде 5</li></ul>';
+
+  it('keeps every section, whatever its heading says', () => {
+    const feed = parseBvkFaults(bvkToggle('08.09.2026.', CONTENT), SOURCE);
+
+    expect(feed.outages.map((row) => [row.cityNameCyrillic, row.time])).toEqual([
+      ['Врачар', { start: null, end: '15:00' }],
+      ['Земун', { start: null, end: '18:00' }],
+      ['Гроцка', null]
+    ]);
+    expect(feed.unreadable).toEqual([]);
+  });
+
+  it('reports a dated toggle whose list yields no row as unreadable', () => {
+    const feed = parseBvkFaults(
+      bvkToggle('08.09.2026.', '<h1>ДО 15:00</h1><ul><li>Мачванска 4</li></ul>'),
+      SOURCE
+    );
+
+    expect(feed.unreadable).toEqual([expect.stringContaining('08.09.2026.')]);
   });
 });
