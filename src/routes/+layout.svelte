@@ -3,12 +3,13 @@
   import { onMount } from 'svelte';
   import { fly } from 'svelte/transition';
   import { cubicOut } from 'svelte/easing';
-  import { afterNavigate, beforeNavigate } from '$app/navigation';
+  import { afterNavigate, beforeNavigate, invalidate } from '$app/navigation';
   import { page } from '$app/state';
   import { PUBLIC_SITE_ORIGIN } from '$env/static/public';
   import { Locale, translator } from '$lib/i18n/translator.svelte';
   import { localePath, pathWithoutLocale } from '$lib/i18n/routing';
   import { registerServiceWorker } from '$lib/notifications/pushClient';
+  import { REGISTRY_DEPENDENCY, REGISTRY_REFRESH_MS } from '$lib/data/outageRepository';
   import { trail } from '$lib/navigation/trail.svelte';
   import { notificationLog } from '$lib/notifications/notificationLog.svelte';
   import { badgeTab } from '$lib/notifications/tabBadge';
@@ -32,7 +33,39 @@
     back = navigation.type === 'popstate' && (navigation.delta ?? 0) < 0;
   });
 
+  // The registry -- which sources could not be read, and when the data was collected --
+  // was read once, when the tab opened. A home-screen app can stay open for days while
+  // every city page it opens is fetched afresh, and then a source that recovered stayed
+  // marked unverified, or one that failed overnight was never mentioned. It is read again
+  // once it is old enough, on the next navigation or when the tab comes back into view.
+  //
+  // A prerendered page carries the registry it was built with, which is as old as the
+  // build but no older than the page the browser just fetched; its age is counted from
+  // when the tab opened, so arriving is not itself a reason to read it twice.
+  let openedAt = 0;
+
+  function refreshRegistryIfOld(): void {
+    const readAt = Math.max(data.loadedAt, openedAt);
+
+    if (openedAt > 0 && Date.now() - readAt > REGISTRY_REFRESH_MS) {
+      invalidate(REGISTRY_DEPENDENCY);
+    }
+  }
+
+  onMount(() => {
+    openedAt = Date.now();
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') {
+        refreshRegistryIfOld();
+      }
+    };
+
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  });
+
   afterNavigate((navigation) => {
+    refreshRegistryIfOld();
     trail.walked(
       navigation.from?.url.pathname ?? null,
       navigation.to?.url.pathname ?? null,

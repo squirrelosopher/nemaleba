@@ -4,9 +4,31 @@
   import MetaTags from '$lib/components/MetaTags.svelte';
   import TodaySummary from '$lib/components/TodaySummary.svelte';
   import HistorySummary from '$lib/components/HistorySummary.svelte';
+  import { onMount } from 'svelte';
   import { translator } from '$lib/i18n/translator.svelte';
+  import { isStaleAt, staleSourcesAcross } from '$lib/data/freshness';
+  import { summaryOn } from '$lib/data/overview';
+  import { todayInBelgrade } from '$lib/time/serbianCalendar';
 
   let { data } = $props();
+
+  const CLOCK_TICK_MS = 60_000;
+
+  // Zero until mounted, so the prerendered page and its hydration agree and make no
+  // claim that depends on when it is read. After that the reader's clock decides which
+  // days are still ahead and whether the data has gone stale.
+  let now = $state(0);
+
+  onMount(() => {
+    const refresh = () => (now = Date.now());
+    refresh();
+    const timer = setInterval(refresh, CLOCK_TICK_MS);
+    return () => clearInterval(timer);
+  });
+
+  const today = $derived(now === 0 ? data.registry.summary.date : todayInBelgrade(new Date(now)));
+  const summary = $derived(summaryOn(data.registry.summary, today));
+  const gaps = $derived(data.registry.unavailable ?? []);
 </script>
 
 <MetaTags
@@ -39,10 +61,18 @@
 </div>
 
 <div class="shell">
-  <TodaySummary summary={data.registry.summary} />
+  <TodaySummary
+    {summary}
+    cities={data.registry.cities}
+    {gaps}
+    staleSources={staleSourcesAcross(gaps, now)}
+    datasetStale={isStaleAt(data.registry.generatedAt, now)}
+    generatedAt={data.registry.generatedAt}
+    providers={data.registry.providers}
+  />
   <HistorySummary
     history={data.registry.history ?? []}
-    today={data.registry.summary.date}
+    {today}
     heading={translator.t('historyHeading')}
   />
 </div>

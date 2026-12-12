@@ -201,13 +201,18 @@ export const MESSAGES = {
     sr: 'Искључења која помињу ову улицу.',
     en: 'Outages that name this street.'
   },
+  // Today and what is ahead: an outage already over is behind the toggle below, dated.
   streetQuiet: {
-    sr: 'Ниједна најава не помиње ову улицу.',
-    en: 'No announcement names this street.'
+    sr: 'Ниједна најава за данас и наредне дане не помиње ову улицу.',
+    en: 'No announcement for today or the days ahead names this street.'
   },
   streetQuietWhy: {
     sr: 'То не значи да све ради: најаве понекад описују подручје без имена улице.',
     en: 'That does not mean everything is on: announcements sometimes describe an area without naming a street.'
+  },
+  streetUnverified: {
+    sr: 'Неки извори за овај град нису прочитани, па ова улица може бити поменута у најави коју не видимо.',
+    en: 'Some sources for this city could not be read, so this street may be named in an announcement we cannot see.'
   },
   streetSeeCity: { sr: 'Сва искључења у {city}', en: 'All outages in {city}' },
   footerUpdated: { sr: 'Ажурирано', en: 'Updated' },

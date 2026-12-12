@@ -1,5 +1,11 @@
 import { readFile } from 'node:fs/promises';
-import type { AffectedCity, DailySummary, Registry } from '../src/lib/domain/city';
+import {
+  DAY_COUNT_INDEX,
+  type AffectedCity,
+  type DailySummary,
+  type DayCounts,
+  type Registry
+} from '../src/lib/domain/city';
 import type { RawOutage } from '../src/lib/domain/outage';
 import { Utility } from '../src/lib/domain/utility';
 import { toSlug } from '../src/lib/text/serbianScript';
@@ -170,14 +176,22 @@ function affectedCities(outages: RawOutage[]): AffectedCity[] {
       id,
       nameCyrillic: name,
       electricityOutages: 0,
-      waterOutages: 0
+      waterOutages: 0,
+      days: {}
     };
+    const days: Record<string, DayCounts> = entry.days ?? {};
+    const day: DayCounts = days[outage.date] ?? [0, 0];
 
     if (outage.utility === Utility.Electricity) {
       entry.electricityOutages += 1;
     } else {
       entry.waterOutages += 1;
     }
+
+    day[DAY_COUNT_INDEX[outage.utility]] += 1;
+
+    days[outage.date] = day;
+    entry.days = days;
 
     byCity.set(id, entry);
   }

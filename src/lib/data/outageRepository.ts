@@ -4,6 +4,15 @@ type Fetcher = typeof fetch;
 
 const HTTP_NOT_FOUND = 404;
 
+// Named by the root layout's load, so a tab that stays open can ask for the registry
+// again without reloading the page.
+export const REGISTRY_DEPENDENCY = 'app:registry';
+
+// How old the registry in an open tab may get before the next navigation reads it again.
+// Pages are published every few hours and served with a ten-minute cache, so checking
+// more often only rereads what the browser already holds.
+export const REGISTRY_REFRESH_MS = 10 * 60 * 1000;
+
 export async function loadRegistry(fetcher: Fetcher, base: string): Promise<Registry> {
   const response = await fetcher(`${base}/data/registry.json`);
 

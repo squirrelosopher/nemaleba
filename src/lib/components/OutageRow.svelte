@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { CalendarClock, ExternalLink, Share2 } from '@lucide/svelte';
+  import { CalendarClock, Droplets, ExternalLink, Share2, Zap } from '@lucide/svelte';
   import type { Outage } from '$lib/domain/outage';
   import { OutageKind, Utility } from '$lib/domain/utility';
   import { tooltip } from '$lib/actions/tooltip';
@@ -8,8 +8,9 @@
   let {
     outage,
     cityName,
-    highlighted = false
-  }: { outage: Outage; cityName: string; highlighted?: boolean } = $props();
+    highlighted = false,
+    showsUtility = false
+  }: { outage: Outage; cityName: string; highlighted?: boolean; showsUtility?: boolean } = $props();
 
   const LONG_STREET_LIST = 170;
   const EXTRA_DETAIL_MARGIN = 24;
@@ -75,6 +76,16 @@
   data-outage-id={outage.id}
 >
   <div class="time numeric">
+    {#if showsUtility}
+      <span class="utility">
+        {#if outage.utility === Utility.Electricity}
+          <Zap size={12} strokeWidth={2.4} aria-hidden="true" />
+        {:else}
+          <Droplets size={12} strokeWidth={2.4} aria-hidden="true" />
+        {/if}
+        {translator.t(outage.utility)}
+      </span>
+    {/if}
     {#if outage.time}
       <span class="range">{translator.timeWindow(outage.time)}</span>
     {:else}
@@ -146,6 +157,25 @@
 </article>
 
 <style>
+  .utility {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .electricity .utility {
+    color: var(--power);
+  }
+
+  .water .utility {
+    color: var(--water);
+  }
+
   .row {
     display: grid;
     grid-template-columns: 116px 1fr auto;
