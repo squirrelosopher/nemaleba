@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "5ff1dce1bf4f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље Стубица засеок \"код чесме\"."
-      ],
-      "reason": null,
-      "note": "Насеље Стубица засеок \"код чесме\".",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "c2ba5e01193b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Насеље Чибутковица засеок \"Дом\"."
-      ],
-      "reason": null,
-      "note": "Насеље Чибутковица засеок \"Дом\".",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "8b76c3df73e0",
       "utility": "electricity",
       "kind": "planned",
@@ -55,6 +21,89 @@
       ],
       "reason": null,
       "note": "Љиг: Насеље Кадина Лука засеок Мишковића брдо - према Ћирјанићима.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "a004ce22b98b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Уб: насељено местоРадљево,Шарбане,Каленић,Бргуле,Лисо поље,Стубленица."
+      ],
+      "reason": null,
+      "note": "Уб: насељено местоРадљево,Шарбане,Каленић,Бргуле,Лисо поље,Стубленица.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "fe4fab5797db",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Станислав Сремчевић Црни бр.76-104а",
+        "49-67",
+        "Марка Миљанова",
+        "Ивана Цанкара",
+        "Романијска",
+        "Иве Андрића",
+        "Гаврила Принципа",
+        "Комска",
+        "7.Јула",
+        "Охридска",
+        "Златиборска",
+        "Хајдук Вељка",
+        "Његошева",
+        "Бошка Бухе",
+        "Миладина Поповића",
+        "Милана Зарића."
+      ],
+      "reason": null,
+      "note": "Станислав Сремчевић Црни бр.76-104а, 49-67, Марка Миљанова, Ивана Цанкара,Романијска, Иве Андрића, Гаврила Принципа, Комска, 7.Јула, Охридска, Златиборска, Хајдук Вељка, Његошева, Бошка Бухе, Миладина Поповића, Милана Зарића.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "9846be7bac07",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Насеље Жупањац засеок Јанковићи-према Магистрали."
+      ],
+      "reason": null,
+      "note": "Насеље Жупањац засеок Јанковићи-према Магистрали.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "a0943231f3fd",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Насеље Чибутковица засеок Дрвопрофил."
+      ],
+      "reason": null,
+      "note": "Насеље Чибутковица засеок Дрвопрофил.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],

@@ -5,7 +5,29 @@
     "nameLatin": "Veliko Gradište",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "4995bc4feba7",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Велико Градиште",
+      "time": {
+        "start": "09:30",
+        "end": "13:00"
+      },
+      "streets": [
+        "Острво",
+        "Сребрно језеро",
+        "Бели Багрем",
+        "Рударево",
+        "Аеродром"
+      ],
+      "reason": null,
+      "note": "Острво, Сребрно језеро, Бели Багрем, Рударево, Аеродром",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-13",

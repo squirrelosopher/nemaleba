@@ -7,21 +7,67 @@
   },
   "outages": [
     {
-      "id": "bd44fab68f7c",
+      "id": "af0c45581e31",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "areaLabel": "Шабац",
       "time": {
-        "start": "08:00",
-        "end": "17:00"
+        "start": "09:00",
+        "end": "13:00"
       },
       "streets": [
-        "БЕЗ НАПОНА ОСТАЈУ ПОТРОШАЧИ ВИКЕНД НАСЕЉА НА САВИ И ЦС ШИРОКА БАРА И ДРЕНОВАЦ"
+        "БЕЗ НАПОНА У ТАБАНОВИЋУ УЛИЦА М.ТИТА ОД П.ДАОЧЕВИЋА ДО КРАЈА ТАБАНОВИЋА",
+        "М.ПРИЧИНОВИЋ И ШЕВАРИЦЕ"
       ],
       "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈУ ПОТРОШАЧИ ВИКЕНД НАСЕЉА НА САВИ И ЦС ШИРОКА БАРА И ДРЕНОВАЦ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "БЕЗ НАПОНА У ТАБАНОВИЋУ УЛИЦА М.ТИТА ОД П.ДАОЧЕВИЋА ДО КРАЈА ТАБАНОВИЋА, М.ПРИЧИНОВИЋ И ШЕВАРИЦЕ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "213155e6b3ff",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "БЕЗ НАПОНА У ТАБАНОВИЋУ УЛИЦА М.ТИТА ОД П.ДАОЧЕВИЋА ДО КРАЈА ТАБАНОВИЋА",
+        "М.ПРИЧИНОВИЋ И ШЕВАРИЦЕ И ИЗВОРИШТЕ"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА У ТАБАНОВИЋУ УЛИЦА М.ТИТА ОД П.ДАОЧЕВИЋА ДО КРАЈА ТАБАНОВИЋА, М.ПРИЧИНОВИЋ И ШЕВАРИЦЕ И ИЗВОРИШТЕ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "fd99ea59c037",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Прњавор",
+        "Рибари",
+        "Петловача",
+        "Чокешина",
+        "Петковица",
+        "Змињак",
+        "Скрађани",
+        "Очаге",
+        "Слепчевић",
+        "Дуваниште",
+        "Липолист"
+      ],
+      "reason": null,
+      "note": "Прњавор, Рибари, Петловача, Чокешина, Петковица, Змињак, Скрађани, Очаге, Слепчевић, Дуваниште, Липолист",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "fb924c5f31be",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Звездара",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "ГОСПИЋКА: 21, ЉУБЕ ДАВИДОВИЋА: 62,53-57, ТОПАЛОВИЋЕВА: 2-4, ВОЈИСЛАВА ИЛИЋА: 85-87,121-129"
-      ],
-      "reason": null,
-      "note": "ГОСПИЋКА: 21, ЉУБЕ ДАВИДОВИЋА: 62,53-57, ТОПАЛОВИЋЕВА: 2-4, ВОЈИСЛАВА ИЛИЋА: 85-87,121-129,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "b8c7992ba23f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Звездара",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "21 ДИВИЗИЈЕ: 45"
-      ],
-      "reason": null,
-      "note": "21 ДИВИЗИЈЕ: 45,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "57d77e3bd624",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "БИЛЦЕ: 2-6, Насеље В.МОКРИ ЛУГ: ЦВЕТАНОВА ЋУПРИЈА: 62-76,157-173А, СТАРИ ВИНОГРАДИ: 24-26,41Г-43А,47-47П,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "6545da74fb9b",
@@ -72,6 +38,23 @@
       ],
       "reason": null,
       "note": "КАЈМАКЧАЛАНСКА: 42,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "9090614db9d2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "КОСТЕ НАЂА: 5-9"
+      ],
+      "reason": null,
+      "note": "КОСТЕ НАЂА: 5-9,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],

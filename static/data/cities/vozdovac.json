@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "920e47584935",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": "13:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "Насеље ЈАЈИНЦИ: УМЕТНИЧКА 1 ПРИЛАЗ: 2-12"
-      ],
-      "reason": null,
-      "note": "Насеље ЈАЈИНЦИ: УМЕТНИЧКА 1 ПРИЛАЗ: 2-12,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "c7e62356c9c7",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "ЈОВЕ ИЛИЋА: 102, КОСТЕ ЈОВАНОВИЋА: 82,87, ПРИЛУЧКА: 4,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "5e566e601d6e",
@@ -55,7 +38,24 @@
       ],
       "reason": null,
       "note": "БУЛЕВАР ОСЛОБОЂЕЊА: 219А, ЈОВЕ ИЛИЋА: 154,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "bf38a7ad87b8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "ТЕТОВСКА: 18-22,26,21-27"
+      ],
+      "reason": null,
+      "note": "ТЕТОВСКА: 18-22,26,21-27,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

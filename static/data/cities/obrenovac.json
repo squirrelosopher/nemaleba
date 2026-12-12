@@ -5,7 +5,25 @@
     "nameLatin": "Obrenovac",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "00d7b64a18de",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Обреновац",
+      "time": {
+        "start": "08:30",
+        "end": "15:00"
+      },
+      "streets": [
+        "Насеље БАЉЕВАЦ: ЖИВКОВИЋА КРАЈ: 53А, Насеље ВРАНИЋ: ЛАЗАРЕВАЧКА: 48-52,56"
+      ],
+      "reason": null,
+      "note": "Насеље БАЉЕВАЦ: ЖИВКОВИЋА КРАЈ: 53А, Насеље ВРАНИЋ: ЛАЗАРЕВАЧКА: 48-52,56,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-13",

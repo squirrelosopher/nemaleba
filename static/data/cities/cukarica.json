@@ -5,59 +5,7 @@
     "nameLatin": "Čukarica",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "e30c6d803700",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "АДА ЦИГАНЛИЈА: бб,бб,ББ,бб,22"
-      ],
-      "reason": null,
-      "note": "АДА ЦИГАНЛИЈА: бб,бб,ББ,бб,22,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "857a9146f1cc",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Насеље ЖАРКОВО: ЈАБЛАНИЧКА: 3А-3Ж, ЖИТОМИСЛИЋКА: 4-48"
-      ],
-      "reason": null,
-      "note": "Насеље ЖАРКОВО: ЈАБЛАНИЧКА: 3А-3Ж, ЖИТОМИСЛИЋКА: 4-48,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "f3f02fca5cc3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": "11:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Насеље ЖАРКОВО: БИТОЉСКА: 70-74, ЈАБЛАНИЧКА: 1-3, ПАРТИЗАНСКЕ ВОДЕ: 23-39"
-      ],
-      "reason": null,
-      "note": "Насеље ЖАРКОВО: БИТОЉСКА: 70-74, ЈАБЛАНИЧКА: 1-3, ПАРТИЗАНСКЕ ВОДЕ: 23-39,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-13",

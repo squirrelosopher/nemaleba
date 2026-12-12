@@ -7,40 +7,50 @@
   },
   "outages": [
     {
-      "id": "a29c2358eba7",
+      "id": "b5082b84d445",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "areaLabel": "Лозница",
       "time": {
-        "start": "08:00",
-        "end": "17:00"
+        "start": "09:00",
+        "end": "14:00"
       },
       "streets": [
-        "Симино брдо",
-        "Филиповићи",
-        "Бања Бадања"
+        "Добриловићи",
+        "стара школа и Драгићевићи у Тршићу"
       ],
       "reason": null,
-      "note": "Симино брдо, Филиповићи, Бања Бадања",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Добриловићи, стара школа и Драгићевићи у Тршићу",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     },
     {
-      "id": "83f043bd7983",
+      "id": "827bf769eaec",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "areaLabel": "Лозница",
       "time": {
-        "start": "08:00",
-        "end": "17:00"
+        "start": "12:15",
+        "end": "13:15"
       },
       "streets": [
-        "Доња мала Милина"
+        "Лешница",
+        "Јелав",
+        "Стража",
+        "Ново Село",
+        "Д.Добрић",
+        "Г.Добрић",
+        "Ј.Лешница",
+        "Јошева",
+        "Каменица",
+        "Милина",
+        "Трбосиље",
+        "Цер"
       ],
       "reason": null,
-      "note": "Доња мала Милина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Лешница, Јелав, Стража, Ново Село, Д.Добрић, Г.Добрић, Ј.Лешница, Јошева, Каменица, Милина, Трбосиље, Цер",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

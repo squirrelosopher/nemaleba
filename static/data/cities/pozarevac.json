@@ -22,10 +22,10 @@
       "sourceUrl": "https://vodovod012.rs/vesti"
     },
     {
-      "id": "255980bde416",
+      "id": "440e1aa563ff",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "areaLabel": "Пожаревац",
       "time": {
         "start": "08:00",
@@ -37,28 +37,45 @@
         "део код ресторана Дорат",
         "улица Моравска од хиподрома до краја",
         "насеља Душановац и Драговац",
-        "СТР ''Маја'' у ул Ђуре Ђаковића"
+        "СТР \"Маја\" у ул. Ђуре Ђаковића."
       ],
       "reason": null,
-      "note": "стамбени блок у улици Илије Гојковића, хиподром, део код ресторана Дорат, улица Моравска од хиподрома до краја, насеља Душановац и Драговац, СТР ''Маја'' у ул Ђуре Ђаковића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+      "note": "стамбени блок у улици Илије Гојковића, хиподром, део код ресторана Дорат, улица Моравска од хиподрома до краја, насеља Душановац и Драговац, СТР \"Маја\" у ул. Ђуре Ђаковића.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     },
     {
-      "id": "046aaef5c5c8",
+      "id": "9759bcc4c207",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "areaLabel": "Пожаревац",
       "time": {
-        "start": "08:00",
+        "start": "08:30",
         "end": "12:00"
       },
       "streets": [
-        "јужни део насеља Забела (према викендицама)"
+        "Сарајевска"
       ],
       "reason": null,
-      "note": "јужни део насеља Забела (према викендицама)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+      "note": "Сарајевска",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "fa869bf3dcea",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Пожаревац",
+      "time": {
+        "start": "10:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Табачка чаршија 14 и 16"
+      ],
+      "reason": null,
+      "note": "Табачка чаршија 14 и 16",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

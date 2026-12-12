@@ -5,45 +5,7 @@
     "nameLatin": "Užice",
     "branchCyrillic": "Ужице"
   },
-  "outages": [
-    {
-      "id": "489524783e2e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Ужице",
-      "time": {
-        "start": "08:00",
-        "end": "09:00"
-      },
-      "streets": [
-        "Потрошачи из Гај и Гај Ршумовићи Севојно"
-      ],
-      "reason": null,
-      "note": "Потрошачи из Гај и Гај Ршумовићи Севојно",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "c9b28a590372",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Ужице",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Потрошачи из Горјана 3",
-        "4",
-        "Милановића",
-        "Марковића и Павића."
-      ],
-      "reason": null,
-      "note": "Потрошачи из Горјана 3,4,Милановића , Марковића и Павића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-13",

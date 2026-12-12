@@ -5,42 +5,7 @@
     "nameLatin": "Vršac",
     "branchCyrillic": "Панчево"
   },
-  "outages": [
-    {
-      "id": "25418adb4eb2",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Вршац",
-      "time": {
-        "start": "08:00",
-        "end": "11:30"
-      },
-      "streets": [
-        "Вршац: Данила Киша од Дејана Бранкова до Карела Направника,Гаврила Пекаровића 11,Јанка Мишића,Ђуре Ђаковића 1,Дејана Бранкова 35."
-      ],
-      "reason": null,
-      "note": "Вршац: Данила Киша од Дејана Бранкова до Карела Направника,Гаврила Пекаровића 11,Јанка Мишића,Ђуре Ђаковића 1,Дејана Бранкова 35.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "bf375aaa1a36",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-11",
-      "areaLabel": "Вршац",
-      "time": {
-        "start": "11:45",
-        "end": "14:00"
-      },
-      "streets": [
-        "Вршац: Данила Киша од Карела Направника до краја улице,Гаврила Пекаровића од Карела Направника до Јосипа Дебељака."
-      ],
-      "reason": null,
-      "note": "Вршац: Данила Киша од Карела Направника до краја улице,Гаврила Пекаровића од Карела Направника до Јосипа Дебељака.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-13",
