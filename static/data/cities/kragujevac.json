@@ -7,15 +7,18 @@
   },
   "outages": [
     {
-      "id": "7e32719b3d79",
+      "id": "6a33ea2e2685",
       "utility": "water",
       "kind": "planned",
       "date": "2026-12-05",
       "sourceUrl": "https://jkpvik-kg.com/najava-za-iskljucenje-vode-05-12-2026/",
       "areaLabel": "Крагујевац",
-      "time": null,
+      "time": {
+        "start": "09:00",
+        "end": "17:00"
+      },
       "streets": [
-        "следећим улицама: Таковској",
+        "Таковској",
         "Скопљанској",
         "Дрварској",
         "Мирослава Антића",
@@ -147,17 +150,19 @@
       "note": "Јабучар, ул. Београдска ( од 08:00 до 14:00 часова ), рад по допису."
     },
     {
-      "id": "3a1020271685",
+      "id": "e14103b4239a",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-08",
       "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-08-12-2026/",
-      "areaLabel": "Милев – а",
+      "areaLabel": "Осојак",
       "time": {
         "start": "08:00",
         "end": "14:00"
       },
-      "streets": [],
+      "streets": [
+        "Др.Милев – а"
+      ],
       "reason": "поправка уличне линије",
       "note": "Осојак, ул. Др.Милев – а ( од 08:00 до 14:00 часова ), поправка уличне линије."
     },
@@ -281,17 +286,19 @@
       "note": "Аеродром, ул. Краљице Наталије ( од 08:00 до 12:00 часова ), поправка кућног прикључка."
     },
     {
-      "id": "1d5430aee36e",
+      "id": "fc810a4736af",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-09",
       "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
-      "areaLabel": "Милева",
+      "areaLabel": "Осојак",
       "time": {
         "start": "08:00",
         "end": "12:00"
       },
-      "streets": [],
+      "streets": [
+        "Др.Милева"
+      ],
       "reason": "поправка уличне линије",
       "note": "Осојак, ул. Др.Милева ( од 08:00 до 12:00 часова ), поправка уличне линије."
     },
@@ -381,6 +388,23 @@
       "note": "Денино брдо, ул. Шестог пука ( од 12:00 до 16:00 часова ), поправка хидранта."
     },
     {
+      "id": "5c616796bdfe",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-09",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
+      "areaLabel": "Колонија",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "угао Димитрија Туцовића – П.Стојановића"
+      ],
+      "reason": "поправка хидранта",
+      "note": "Колонија, угао Димитрија Туцовића – П.Стојановића ( од 12:00 до 16:00 часова ), поправка хидранта."
+    },
+    {
       "id": "52d48ff669f2",
       "utility": "water",
       "kind": "emergency",
@@ -413,21 +437,6 @@
       ],
       "reason": "поправка уличне линије",
       "note": "Осојак, ул. Осојак код Њујорк – а ( од 12:00 до 16:00 часова ), поправка уличне линије."
-    },
-    {
-      "id": "5b8aa19d32b0",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-09",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-09-12-2026/",
-      "areaLabel": "Стојановића",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [],
-      "reason": "поправка хидранта",
-      "note": "Колонија, угао Димитрија Туцовића – П.Стојановића ( од 12:00 до 16:00 часова ), поправка хидранта."
     },
     {
       "id": "062d1f5a2f6e",
@@ -823,15 +832,18 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "4828ea885538",
+      "id": "f31ba3eb346d",
       "utility": "water",
       "kind": "planned",
       "date": "2026-12-12",
       "sourceUrl": "https://jkpvik-kg.com/najava-za-iskljucenje-vode-12-12-2026/",
       "areaLabel": "Крагујевац",
-      "time": null,
+      "time": {
+        "start": "10:00",
+        "end": "19:00"
+      },
       "streets": [
-        "следећим улицама: Таковској",
+        "Таковској",
         "Скопљанској",
         "Дрварској",
         "Мирослава Антића",
