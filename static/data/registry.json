@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:11:10.798Z",
+  "generatedAt": "2026-12-13T17:31:59.375Z",
   "summary": {
     "date": "2026-12-13",
     "electricityOutages": 124,
@@ -1887,22 +1887,13 @@
   ],
   "unavailable": [
     {
-      "providerId": "jkp-gornji-milanovac",
+      "providerId": "jkp-vik-zrenjanin",
       "utility": "water",
       "cityIds": [
-        "gornji-milanovac"
+        "zrenjanin"
       ],
-      "lastReadAt": "2026-12-13T14:11:09.607Z",
-      "unavailableSince": "2026-12-13T16:11:10.798Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-13T14:11:09.607Z",
-      "unavailableSince": "2026-12-13T16:11:10.798Z"
+      "lastReadAt": "2026-12-13T16:11:10.798Z",
+      "unavailableSince": "2026-12-13T17:31:59.375Z"
     }
   ]
 }
