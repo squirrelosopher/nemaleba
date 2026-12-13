@@ -5,25 +5,7 @@
     "nameLatin": "Stari grad",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "58e565be6294",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-12",
-      "areaLabel": "Стари град",
-      "time": {
-        "start": "09:00",
-        "end": "18:00"
-      },
-      "streets": [
-        "ДЕЧАНСКА: 2-6,7-7, КОЛАРЧЕВА: 3-5, МАКЕДОНСКА: 4,12,5"
-      ],
-      "reason": null,
-      "note": "ДЕЧАНСКА: 2-6,7-7, КОЛАРЧЕВА: 3-5, МАКЕДОНСКА: 4,12,5,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-14",
