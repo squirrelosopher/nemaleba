@@ -1,20 +1,16 @@
 {
-  "generatedAt": "2026-12-13T20:11:18.419Z",
+  "generatedAt": "2026-12-14T01:46:37.151Z",
   "summary": {
-    "date": "2026-12-13",
-    "electricityOutages": 124,
-    "waterOutages": 1,
+    "date": "2026-12-14",
+    "electricityOutages": 116,
+    "waterOutages": 0,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
-        "electricityOutages": 37,
+        "electricityOutages": 36,
         "waterOutages": 0,
         "days": {
-          "2026-12-13": [
-            1,
-            0
-          ],
           "2026-12-14": [
             11,
             0
@@ -48,34 +44,14 @@
       {
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
-        "electricityOutages": 9,
+        "electricityOutages": 8,
         "waterOutages": 0,
         "days": {
-          "2026-12-13": [
-            1,
-            0
-          ],
           "2026-12-14": [
             5,
             0
           ],
           "2026-12-15": [
-            3,
-            0
-          ]
-        }
-      },
-      {
-        "id": "nis",
-        "nameCyrillic": "Ниш",
-        "electricityOutages": 4,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-13": [
-            1,
-            1
-          ],
-          "2026-12-14": [
             3,
             0
           ]
@@ -132,6 +108,18 @@
       {
         "id": "babusnica",
         "nameCyrillic": "Бабушница",
+        "electricityOutages": 3,
+        "waterOutages": 0,
+        "days": {
+          "2026-12-14": [
+            3,
+            0
+          ]
+        }
+      },
+      {
+        "id": "nis",
+        "nameCyrillic": "Ниш",
         "electricityOutages": 3,
         "waterOutages": 0,
         "days": {
@@ -222,22 +210,6 @@
         }
       },
       {
-        "id": "prokuplje",
-        "nameCyrillic": "Прокупље",
-        "electricityOutages": 2,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-13": [
-            1,
-            0
-          ],
-          "2026-12-14": [
-            1,
-            0
-          ]
-        }
-      },
-      {
         "id": "ruma",
         "nameCyrillic": "Рума",
         "electricityOutages": 2,
@@ -292,18 +264,6 @@
         "waterOutages": 0,
         "days": {
           "2026-12-14": [
-            1,
-            0
-          ]
-        }
-      },
-      {
-        "id": "arilje",
-        "nameCyrillic": "Ариље",
-        "electricityOutages": 1,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-13": [
             1,
             0
           ]
@@ -418,18 +378,6 @@
         }
       },
       {
-        "id": "kovin",
-        "nameCyrillic": "Ковин",
-        "electricityOutages": 1,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-13": [
-            1,
-            0
-          ]
-        }
-      },
-      {
         "id": "kraljevo",
         "nameCyrillic": "Краљево",
         "electricityOutages": 1,
@@ -478,20 +426,20 @@
         }
       },
       {
-        "id": "pancevo",
-        "nameCyrillic": "Панчево",
+        "id": "pirot",
+        "nameCyrillic": "Пирот",
         "electricityOutages": 1,
         "waterOutages": 0,
         "days": {
-          "2026-12-13": [
+          "2026-12-14": [
             1,
             0
           ]
         }
       },
       {
-        "id": "pirot",
-        "nameCyrillic": "Пирот",
+        "id": "prokuplje",
+        "nameCyrillic": "Прокупље",
         "electricityOutages": 1,
         "waterOutages": 0,
         "days": {
@@ -536,27 +484,10 @@
             0
           ]
         }
-      },
-      {
-        "id": "cacak",
-        "nameCyrillic": "Чачак",
-        "electricityOutages": 1,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-13": [
-            1,
-            0
-          ]
-        }
       }
     ]
   },
   "history": [
-    {
-      "date": "2026-11-14",
-      "electricityOutages": 6,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-15",
       "electricityOutages": 7,
@@ -701,6 +632,11 @@
       "date": "2026-12-13",
       "electricityOutages": 8,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-14",
+      "electricityOutages": 56,
+      "waterOutages": 0
     }
   ],
   "providers": [
@@ -1885,24 +1821,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-13T18:11:03.709Z",
-      "unavailableSince": "2026-12-13T20:11:18.419Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-13T18:11:03.709Z",
-      "unavailableSince": "2026-12-13T20:11:18.419Z"
-    }
-  ]
+  "unavailable": []
 }
