@@ -5,7 +5,23 @@
     "nameLatin": "Pančevo",
     "branchCyrillic": "Панчево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "30134d3dc1ce",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": null,
+      "streets": [
+        "Баваништански пут",
+        "на потезу од пруге до гасне станице"
+      ],
+      "reason": null,
+      "note": "Због хаварије на водоводној мрежи, без воде је остала Улица Баваништански пут, на потезу од пруге до гасне станице.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/14/14-12-2026/",
+      "date": "2026-12-14"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-15",
@@ -155,7 +171,7 @@
     {
       "date": "2026-12-14",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
