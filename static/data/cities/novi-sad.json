@@ -255,6 +255,40 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "020d1e38008d",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Каћ",
+      "time": {
+        "start": null,
+        "end": "12:00"
+      },
+      "streets": [
+        "Улица Светозара Милетића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Светозара Милетића у Каћу.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-14-12-2026/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "725b8874695b",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Новим Лединцима",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Липарије 1 и 2"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Липарије 1 и 2 у Новим Лединцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-14-12-2026/",
+      "date": "2026-12-14"
+    },
+    {
       "id": "4c29605f8055",
       "utility": "electricity",
       "kind": "planned",
@@ -455,7 +489,7 @@
     {
       "date": "2026-12-14",
       "electricityOutages": 5,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }

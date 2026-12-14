@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T07:11:04.773Z",
+  "generatedAt": "2026-12-14T08:11:06.512Z",
   "summary": {
     "date": "2026-12-14",
     "electricityOutages": 116,
-    "waterOutages": 13,
+    "waterOutages": 23,
     "affected": [
       {
         "id": "beograd",
@@ -58,14 +58,26 @@
         }
       },
       {
+        "id": "nis",
+        "nameCyrillic": "Ниш",
+        "electricityOutages": 3,
+        "waterOutages": 7,
+        "days": {
+          "2026-12-14": [
+            3,
+            7
+          ]
+        }
+      },
+      {
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 8,
-        "waterOutages": 0,
+        "waterOutages": 2,
         "days": {
           "2026-12-14": [
             5,
-            0
+            2
           ],
           "2026-12-15": [
             3,
@@ -108,18 +120,6 @@
       {
         "id": "babusnica",
         "nameCyrillic": "Бабушница",
-        "electricityOutages": 3,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-14": [
-            3,
-            0
-          ]
-        }
-      },
-      {
-        "id": "nis",
-        "nameCyrillic": "Ниш",
         "electricityOutages": 3,
         "waterOutages": 0,
         "days": {
@@ -266,6 +266,18 @@
           "2026-12-14": [
             1,
             0
+          ]
+        }
+      },
+      {
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-14": [
+            0,
+            1
           ]
         }
       },
@@ -648,7 +660,7 @@
     {
       "date": "2026-12-14",
       "electricityOutages": 56,
-      "waterOutages": 13
+      "waterOutages": 23
     }
   ],
   "providers": [
