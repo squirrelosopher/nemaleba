@@ -5,7 +5,42 @@
     "nameLatin": "Raška",
     "branchCyrillic": "Краљево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "7a2055bb2437",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Рашка",
+      "time": {
+        "start": "10:00",
+        "end": "10:30"
+      },
+      "streets": [
+        "Колонија Беле стене у Баљевцу."
+      ],
+      "reason": null,
+      "note": "Колонија Беле стене у Баљевцу.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "67f0d368d16a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Рашка",
+      "time": {
+        "start": "11:00",
+        "end": "11:30"
+      },
+      "streets": [
+        "Део Баљевца поред пијаце."
+      ],
+      "reason": null,
+      "note": "Део Баљевца поред пијаце.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-15",

@@ -5,7 +5,25 @@
     "nameLatin": "Zaječar",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "d17c54bbaef6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Зајечар",
+      "time": {
+        "start": "09:30",
+        "end": "12:30"
+      },
+      "streets": [
+        "Село Трнавац"
+      ],
+      "reason": null,
+      "note": "Село Трнавац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-15",

@@ -63,6 +63,26 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "f4dbf865b2bf",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-15",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Станоја Главаша",
+        "Новоселска",
+        "Хајдук Вељка",
+        "Цара Уроша део Књаза Милоша и део Мирослава Јоцића"
+      ],
+      "reason": null,
+      "note": "Станоја Главаша,Новоселска,Хајдук Вељка,Цара Уроша део Књаза Милоша и део Мирослава Јоцића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "8904ece934e6",
       "utility": "electricity",
       "kind": "planned",
@@ -86,24 +106,58 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "f4dbf865b2bf",
+      "id": "16ad9e2bb75c",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "areaLabel": "Параћин",
       "time": {
         "start": "09:00",
         "end": "11:00"
       },
       "streets": [
-        "Станоја Главаша",
-        "Новоселска",
-        "Хајдук Вељка",
-        "Цара Уроша део Књаза Милоша и део Мирослава Јоцића"
+        "Део села Поточац"
       ],
       "reason": null,
-      "note": "Станоја Главаша,Новоселска,Хајдук Вељка,Цара Уроша део Књаза Милоша и део Мирослава Јоцића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "note": "Део села Поточац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "86b5f11d3153",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Ивана Горана Ковачића",
+        "део Боре Станковића",
+        "део Војводе Путника",
+        "део Теслине"
+      ],
+      "reason": null,
+      "note": "Ивана Горана Ковачића,део Боре Станковића,део Војводе Путника,део Теслине",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "7d3f31491701",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део насеља Грза"
+      ],
+      "reason": null,
+      "note": "Део насеља Грза",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

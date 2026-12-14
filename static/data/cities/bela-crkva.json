@@ -5,7 +5,25 @@
     "nameLatin": "Bela Crkva",
     "branchCyrillic": "Панчево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "bf1b31799ec8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-16",
+      "areaLabel": "Бела Црква",
+      "time": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део насељеног места Врачев Гај -ка Банатској Паланци"
+      ],
+      "reason": null,
+      "note": "Део насељеног места Врачев Гај -ка Банатској Паланци",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-15",

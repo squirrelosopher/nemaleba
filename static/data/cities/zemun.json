@@ -24,21 +24,38 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "8470a0e49d3e",
+      "id": "9d409610eaeb",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "areaLabel": "Земун",
       "time": {
-        "start": "09:30",
-        "end": "15:00"
+        "start": "09:00",
+        "end": "11:30"
       },
       "streets": [
-        "АУТОПУТ ЗА ЗАГРЕБ: 32"
+        "БАТАЈНИЧКИ ДРУМ: бб,1-1А, ЦАРА ДУШАНА: ББ,262-266Д,113А,207А, ПРЕГРЕВИЦА : 160-190Ц,181-183В/2 ,187-189,193-195,213-213, Насеље ЗЕМУН: БАТАЈНИЧКИ ДРУМ 1 ДЕО: 4А-4Б,5, ГОВЕЂИ БРОД: 2-2г,8,14,20,3,11,19,23,27-29"
       ],
       "reason": null,
-      "note": "АУТОПУТ ЗА ЗАГРЕБ: 32,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "note": "БАТАЈНИЧКИ ДРУМ: бб,1-1А, ЦАРА ДУШАНА: ББ,262-266Д,113А,207А, ПРЕГРЕВИЦА : 160-190Ц,181-183В/2 ,187-189,193-195,213-213, Насеље ЗЕМУН: БАТАЈНИЧКИ ДРУМ 1 ДЕО: 4А-4Б,5, ГОВЕЂИ БРОД: 2-2г,8,14,20,3,11,19,23,27-29,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "75f5a16f224b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "10:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "СОКО САЛАШ : ББ"
+      ],
+      "reason": null,
+      "note": "СОКО САЛАШ : ББ,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
