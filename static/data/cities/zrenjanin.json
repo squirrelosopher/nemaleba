@@ -101,6 +101,21 @@
       "date": "2026-12-14"
     },
     {
+      "id": "8af6d9196e0c",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Део Милетићеве И Банатске",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ДЕО МИЛЕТИЋЕВЕ И БАНАТСКЕ (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања у делу Милетићеве од Томићеве према Клеку и делу Банатске од Црногорске према Клеку, прекид водоснабдевања до 15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-14-12-2026-godine/",
+      "date": "2026-12-14"
+    },
+    {
       "id": "1ba90f9ee3ae",
       "utility": "water",
       "kind": "emergency",
@@ -265,7 +280,7 @@
     {
       "date": "2026-12-14",
       "electricityOutages": 2,
-      "waterOutages": 2
+      "waterOutages": 3
     }
   ]
 }
