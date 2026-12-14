@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T06:11:12.516Z",
+  "generatedAt": "2026-12-14T07:11:04.773Z",
   "summary": {
     "date": "2026-12-14",
     "electricityOutages": 116,
-    "waterOutages": 0,
+    "waterOutages": 13,
     "affected": [
       {
         "id": "beograd",
@@ -21,6 +21,22 @@
           ],
           "2026-12-16": [
             12,
+            0
+          ]
+        }
+      },
+      {
+        "id": "kragujevac",
+        "nameCyrillic": "Крагујевац",
+        "electricityOutages": 4,
+        "waterOutages": 12,
+        "days": {
+          "2026-12-14": [
+            2,
+            12
+          ],
+          "2026-12-15": [
+            2,
             0
           ]
         }
@@ -65,22 +81,6 @@
         "days": {
           "2026-12-14": [
             3,
-            0
-          ],
-          "2026-12-15": [
-            2,
-            0
-          ]
-        }
-      },
-      {
-        "id": "kragujevac",
-        "nameCyrillic": "Крагујевац",
-        "electricityOutages": 4,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-14": [
-            2,
             0
           ],
           "2026-12-15": [
@@ -314,6 +314,18 @@
           "2026-12-15": [
             1,
             0
+          ]
+        }
+      },
+      {
+        "id": "vranje",
+        "nameCyrillic": "Врање",
+        "electricityOutages": 0,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-14": [
+            0,
+            1
           ]
         }
       },
@@ -636,7 +648,7 @@
     {
       "date": "2026-12-14",
       "electricityOutages": 56,
-      "waterOutages": 0
+      "waterOutages": 13
     }
   ],
   "providers": [
@@ -1821,24 +1833,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-14T05:11:07.466Z",
-      "unavailableSince": "2026-12-14T06:11:12.516Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-14T05:11:07.466Z",
-      "unavailableSince": "2026-12-14T06:11:12.516Z"
-    }
-  ]
+  "unavailable": []
 }

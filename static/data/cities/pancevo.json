@@ -5,25 +5,7 @@
     "nameLatin": "Pančevo",
     "branchCyrillic": "Панчево"
   },
-  "outages": [
-    {
-      "id": "ac80adc4dac2",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-13",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Банатски Брестовац и Долово"
-      ],
-      "reason": null,
-      "note": "Банатски Брестовац и Долово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-15",
