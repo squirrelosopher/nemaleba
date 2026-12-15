@@ -211,6 +211,40 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "1c828a24e0b1",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица Мише Димитријевића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Мише Димитријевића.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "a3b933c4e77f",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Сремским Карловцима",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица браће Анђелић и околне улице"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица браће Анђелић и околне улице у Сремским Карловцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
+      "date": "2026-12-15"
+    },
+    {
       "id": "7f2cea7b1cf7",
       "utility": "electricity",
       "kind": "planned",
@@ -462,7 +496,7 @@
     {
       "date": "2026-12-15",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }
