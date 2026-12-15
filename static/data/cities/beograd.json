@@ -56,23 +56,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "a004ce22b98b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Уб: насељено местоРадљево,Шарбане,Каленић,Бргуле,Лисо поље,Стубленица."
-      ],
-      "reason": null,
-      "note": "Уб: насељено местоРадљево,Шарбане,Каленић,Бргуле,Лисо поље,Стубленица.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "ed799b1695d5",
       "utility": "electricity",
       "kind": "planned",
@@ -175,23 +158,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "9846be7bac07",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Насеље Жупањац засеок Јанковићи-према Магистрали."
-      ],
-      "reason": null,
-      "note": "Насеље Жупањац засеок Јанковићи-према Магистрали.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "7aa9a6fcdd4f",
       "utility": "electricity",
       "kind": "planned",
@@ -206,23 +172,6 @@
       ],
       "reason": null,
       "note": "Насеље ЈАГЊИЛО: ЈАГЊИЛО: ББ,564А,586,567А,577А,2547,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "a0943231f3fd",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Насеље Чибутковица засеок Дрвопрофил."
-      ],
-      "reason": null,
-      "note": "Насеље Чибутковица засеок Дрвопрофил.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
@@ -615,6 +564,57 @@
       "reason": null,
       "note": "Насељено место Жупањац (Ромско насеље).",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "49446a92142b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Сурчин",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9"
+      ],
+      "reason": null,
+      "note": "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "1478f8583234",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Земун",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Насеље БАТАЈНИЦА: КРАЉА РАДОСЛАВА : 165"
+      ],
+      "reason": null,
+      "note": "Насеље БАТАЈНИЦА: КРАЉА РАДОСЛАВА : 165,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "601e3ae1b4d6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5"
+      ],
+      "reason": null,
+      "note": "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -765,7 +765,7 @@
     },
     {
       "date": "2026-12-15",
-      "electricityOutages": 12,
+      "electricityOutages": 9,
       "waterOutages": 0
     }
   ]
