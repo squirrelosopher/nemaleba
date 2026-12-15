@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T07:11:00.483Z",
+  "generatedAt": "2026-12-15T07:32:32.895Z",
   "summary": {
     "date": "2026-12-15",
     "electricityOutages": 199,
-    "waterOutages": 13,
+    "waterOutages": 16,
     "affected": [
       {
         "id": "beograd",
@@ -446,6 +446,18 @@
         }
       },
       {
+        "id": "vranje",
+        "nameCyrillic": "Врање",
+        "electricityOutages": 1,
+        "waterOutages": 2,
+        "days": {
+          "2026-12-15": [
+            1,
+            2
+          ]
+        }
+      },
+      {
         "id": "ivanjica",
         "nameCyrillic": "Ивањица",
         "electricityOutages": 3,
@@ -646,20 +658,20 @@
         }
       },
       {
-        "id": "veliko-gradiste",
-        "nameCyrillic": "Велико Градиште",
-        "electricityOutages": 1,
-        "waterOutages": 0,
+        "id": "bor",
+        "nameCyrillic": "Бор",
+        "electricityOutages": 0,
+        "waterOutages": 1,
         "days": {
           "2026-12-15": [
-            1,
-            0
+            0,
+            1
           ]
         }
       },
       {
-        "id": "vranje",
-        "nameCyrillic": "Врање",
+        "id": "veliko-gradiste",
+        "nameCyrillic": "Велико Градиште",
         "electricityOutages": 1,
         "waterOutages": 0,
         "days": {
@@ -916,7 +928,7 @@
     {
       "date": "2026-12-15",
       "electricityOutages": 93,
-      "waterOutages": 13
+      "waterOutages": 16
     }
   ],
   "providers": [

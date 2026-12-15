@@ -55,6 +55,30 @@
       "reason": null,
       "note": "Радоја Домановића, Охридска, Ужичка, део Народног хероја, део војводе Степе, део Кнеза Милоша, део Георги Димитрова, део Змај Јове, део Осоговска, Хусинских Рудара",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "397d07bdb7a8",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Врање",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Због санације оштећења на водоводној мрежи у Врањској Бањи код стационара , без воде биће део потрошача насеља Изумно, до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/15-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "37dbf1474999",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Саве Ковачевића",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Због оштећења на водоводној мрежи у улици Саве Ковачевића, без воде биће потрошачи те улице и околне , до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/15-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-15"
     }
   ],
   "history": [
@@ -206,7 +230,7 @@
     {
       "date": "2026-12-15",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }

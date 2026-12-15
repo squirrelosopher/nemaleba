@@ -77,6 +77,21 @@
       "note": "Улица 3. Октобар Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-ponedeljak-14-12-2026-god/",
       "date": "2026-12-14"
+    },
+    {
+      "id": "779e2dd6e1b9",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Злот",
+        "Улица Бранислава Миленковића Срђе"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Злот Улица Бранислава Миленковића Срђе Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-utorak-15-12-2026-god/",
+      "date": "2026-12-15"
     }
   ],
   "history": [
@@ -228,7 +243,7 @@
     {
       "date": "2026-12-15",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
