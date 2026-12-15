@@ -7,6 +7,30 @@
   },
   "outages": [
     {
+      "id": "6964a02de50a",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ратка Митровића (Рашка)",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Због оштећења на водоводној мрежи у улици Ратка Митровића (Рашка), без воде биће потрошачи те улице и околне, до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/10-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "3ecdeb5c3b45",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Јована Јанковића Лунге",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Због санације оштећења на водоводној мрежи у улици Јована Јанковића Лунге, без воде биће део потрошача те улице до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/14-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-14"
+    },
+    {
       "id": "8b499265086e",
       "utility": "electricity",
       "kind": "planned",

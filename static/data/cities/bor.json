@@ -5,7 +5,80 @@
     "nameLatin": "Bor",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "210ea4d7667c",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Борско језеро"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Борско језеро Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-utorak-08-12-2026-god/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "e60c26e1d688",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Суви Поток",
+        "Шистекова улица број 28"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Суви Поток Шистекова улица број 28 Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-sreda-09-12-2026-god/",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "899462b0f7af",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Шарбановац – Тимок"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Шарбановац – Тимок Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-cetvrtak-10-12-2026-god/",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "e59aaca028f9",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Суваја",
+        "Борско језеро"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Суваја Борско језеро Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-petak-11-12-2026-god/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "abe48832134c",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Улица 3. Октобар"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Улица 3. Октобар Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-ponedeljak-14-12-2026-god/",
+      "date": "2026-12-14"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-16",
