@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "c8a2e360cd7f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-14",
-      "areaLabel": "Стара Пазова",
-      "time": {
-        "start": "08:00",
-        "end": "08:30"
-      },
-      "streets": [
-        "Стара Пазова: Део ул. Новосадска око бр.32"
-      ],
-      "reason": null,
-      "note": "Стара Пазова: Део ул. Новосадска око бр.32",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "48c1aed43163",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-14",
-      "areaLabel": "Стара Пазова",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "\"Стари Бановци: ул. Стевана Тишме;\r\n ул.Ђоке Јовановића; ул.Нова;\r\n ул.Браће Трнинић од ул.Стевана Тишме до фирме Инванчић И синови;\r\n ул.Грчка; ул.П.Шашић; ул.П.Вечеринца; ул.Школска \""
-      ],
-      "reason": null,
-      "note": "\"Стари Бановци: ул. Стевана Тишме;\r\n ул.Ђоке Јовановића; ул.Нова;\r\n ул.Браће Трнинић од ул.Стевана Тишме до фирме Инванчић И синови;\r\n ул.Грчка; ул.П.Шашић; ул.П.Вечеринца; ул.Школска \"",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "48af8c93c02a",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Голубинци: Ул. Ђурђевска од бр.1/2 до бр.106/117; \r\nУл.Фрушкогорска Ул.Пркос; Ул.Инђијска; Ул.Гробљанска;\r\nУл.Сремска; Ул.Војвођанска; Ул.М.Пупина; Ул.Николе Тесле; \r\nУл.Будоварска; Ул.Марадичка; Ул.Железничка од бр.9/22 до краја улице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "bfdfcd7f300e",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Стари Бановци: Део Аласке око бр.20",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "d4137cd2562c",
@@ -89,7 +55,7 @@
       ],
       "reason": null,
       "note": "Нова Пазова: Светосавска; Омладинска од С.Марковића до Хајдук Вељка; Ратка Павловића парна страна.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "f92ccc842e11",
@@ -106,6 +72,23 @@
       ],
       "reason": null,
       "note": "Нови Бановци: Светосавска 1-145, 2-146; Београдска од бр43/58 до краја улице; Пионирска; Пролетерска; Сколска од бр.1/2 до бр.23; Рибарска 1-21, 2-23; Црногорска; Змај Јовина; Личка; Николе Тесле; Вука Караџића; Фрушкогорска 1-67, 2-90; Пољска; Краља Петра; Негошева; Б.Радичевића; Петра Кочића; Сремска; Цара Лазара; Омладинска; Ресавска; Препољска; Д.Максимовић; Крајишка; Партизанска 1-73, 2-90; Спортска.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "b04b181475f9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Стара Пазова",
+      "time": {
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "streets": [
+        "Стара Пазова: Краља Петра Првог 19-77 непарна страна."
+      ],
+      "reason": null,
+      "note": "Стара Пазова: Краља Петра Првог 19-77 непарна страна.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],

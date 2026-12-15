@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "9cffdc85185f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-14",
-      "areaLabel": "Рума",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Рума: Део ул. 15. Мај око бр.39"
-      ],
-      "reason": null,
-      "note": "Рума: Део ул. 15. Мај око бр.39",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "20ec319f4243",
       "utility": "water",
       "kind": "planned",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "Никинци: ул.В.Караџића 66а и 35 до 84 и 85",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "56422e88029c",
@@ -72,7 +55,24 @@
       ],
       "reason": null,
       "note": "Рума: насеље Церје, кланица живине \"Радић\"",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "900f8d901619",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Рума",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Рума: М.Дакића од Павловачке до Карађорђеве; Карађорђева од М.Дакића до Лењинове; Павловачка 35-39, 34-42, 41-49, 44-78, 39А; И.Л.Рибара 105А-117, 88-98А, М.Пијаде од М.Дакића до Лењинове; М.Дакића 95Б, 97; Нушићева 49-75 и 46-64;"
+      ],
+      "reason": null,
+      "note": "Рума: М.Дакића од Павловачке до Карађорђеве; Карађорђева од М.Дакића до Лењинове; Павловачка 35-39, 34-42, 41-49, 44-78, 39А; И.Л.Рибара 105А-117, 88-98А, М.Пијаде од М.Дакића до Лењинове; М.Дакића 95Б, 97; Нушићева 49-75 и 46-64;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
