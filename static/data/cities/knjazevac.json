@@ -5,7 +5,25 @@
     "nameLatin": "Knjaževac",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "0eda1cb80b26",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-16",
+      "areaLabel": "Књажевац",
+      "time": {
+        "start": "09:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Село Јелашница"
+      ],
+      "reason": null,
+      "note": "Село Јелашница",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-16",

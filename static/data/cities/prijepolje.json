@@ -5,7 +5,26 @@
     "nameLatin": "Prijepolje",
     "branchCyrillic": "Ужице"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "68104e8b7bc4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-16",
+      "areaLabel": "Пријепоље",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Део насеља Залуг",
+        "од продавнице Зенит до куће Миша Јоксимовића"
+      ],
+      "reason": null,
+      "note": "Део насеља Залуг, од продавнице Зенит до куће Миша Јоксимовића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-16",

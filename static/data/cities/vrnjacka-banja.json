@@ -5,7 +5,63 @@
     "nameLatin": "Vrnjačka Banja",
     "branchCyrillic": "Краљево"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "0182c5179474",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-16",
+      "areaLabel": "Врњачка Бања",
+      "time": {
+        "start": "11:00",
+        "end": "14:30"
+      },
+      "streets": [
+        "Потрошачи који се напајају из ТС Дечији вртић",
+        "ТЈ.потрошачи у ул. Душана Петровића Шанета",
+        "део Доситејеве улице и насеље око вртића"
+      ],
+      "reason": null,
+      "note": "Потрошачи који се напајају из ТС Дечији вртић,ТЈ.потрошачи у ул. Душана Петровића Шанета,део Доситејеве улице и насеље око вртића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "7c1090e2abcb",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Врњачка Бања",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Делови насеља Врњци испод школе око Дреашковића и Степића",
+        "Лозна и Руђинци испод пруге ."
+      ],
+      "reason": null,
+      "note": "Делови насеља Врњци испод школе око Дреашковића и Степића , Лозна и Руђинци испод пруге .",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "3797c068c6e1",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Врњачка Бања",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Потрошачи који се напајају из ТС Сунчани брег тј. делови Ужичке улице",
+        "Павла Мутавџића и делови улице Маре Јаковљевић око зграда Сунчани брег."
+      ],
+      "reason": null,
+      "note": "Потрошачи који се напајају из ТС Сунчани брег тј. делови Ужичке улице,Павла Мутавџића и делови улице Маре Јаковљевић око зграда Сунчани брег.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-16",
