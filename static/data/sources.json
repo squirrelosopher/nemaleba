@@ -1,23 +1,23 @@
 {
   "eps-distribucija": {
-    "entries": 270,
+    "entries": 271,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.794Z",
-    "readableEntries": 270
+    "lastReadAt": "2026-12-15T22:58:41.446Z",
+    "readableEntries": 271
   },
   "jkp-vik-kragujevac": {
     "entries": 205,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.795Z",
+    "lastReadAt": "2026-12-15T22:58:41.446Z",
     "readableEntries": 205
   },
   "bvk-beograd": {
     "entries": 13,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.795Z",
+    "lastReadAt": "2026-12-15T22:58:41.447Z",
     "readableEntries": 13
   },
   "jkp-vik-novi-sad": {
@@ -64,14 +64,14 @@
     "entries": 10,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.796Z",
+    "lastReadAt": "2026-12-15T22:58:41.447Z",
     "readableEntries": 10
   },
   "jkp-vodovod-indjija": {
     "entries": 0,
     "lastNonEmpty": "2026-12-15",
     "unreadable": [
-      "fetch failed (ECONNRESET) for https://vodovodindjija.co.rs/wp-json/wp/v2/posts?categories=52&per_page=12&_fields=link,date,title,content"
+      "response was not JSON for https://vodovodindjija.co.rs/wp-json/wp/v2/posts?categories=1&per_page=12&_fields=link,date,title,content"
     ],
     "lastComplete": "2026-12-15",
     "lastReadAt": "2026-12-15T18:11:00.994Z",
@@ -111,7 +111,7 @@
     "entries": 14,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.797Z",
+    "lastReadAt": "2026-12-15T22:58:41.448Z",
     "readableEntries": 14
   },
   "jp-vodovod-vranje": {
@@ -138,7 +138,7 @@
     "entries": 2,
     "lastNonEmpty": "2026-12-15",
     "lastComplete": "2026-12-15",
-    "lastReadAt": "2026-12-15T20:11:05.797Z",
+    "lastReadAt": "2026-12-15T22:58:41.448Z",
     "readableEntries": 2
   },
   "jp-jedinstvo-kladovo": {
