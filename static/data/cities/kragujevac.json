@@ -7,108 +7,6 @@
   },
   "outages": [
     {
-      "id": "decb95a1a4bb",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Балканска"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Аеродром, ул. Балканска ( од 08:00 до 12:00 часова ), поправка уличне линије.",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "96d01c02205d",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Виногради",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Николе Савалијева"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Виногради, ул. Николе Савалијева ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "c3376b072caa",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Грошница",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Октобарских Жртава"
-      ],
-      "reason": "линија фи 500",
-      "note": "Хаваријска искључења на дан 07.12.2026. \n \n Грошница, ул. Октобарских Жртава ( од 08:00 до 15:00 часова ), линија фи 500.",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "4db637eb8f7e",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Краљице Наталије"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Аеродром, ул. Краљице Наталије ( од 12:00 до 16:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "e0da980966bc",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Крсте Мандића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Станово, ул. Крсте Мандића ( од 12:00 до 16:00 часова ), поправка уличне линије.",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "b0e14072cb3e",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-07-12-2026/",
-      "areaLabel": "Грошница",
-      "time": {
-        "start": "15:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Октобарских Жртава"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Грошница, ул. Октобарских Жртава ( од 15:00 до 19:00 часова ), поправка уличне линије.",
-      "date": "2026-12-07"
-    },
-    {
       "id": "2cbedd930e87",
       "utility": "water",
       "kind": "emergency",
@@ -1185,11 +1083,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-15",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-16",
       "electricityOutages": 0,
       "waterOutages": 9
@@ -1333,6 +1226,11 @@
       "date": "2026-12-14",
       "electricityOutages": 2,
       "waterOutages": 12
+    },
+    {
+      "date": "2026-12-15",
+      "electricityOutages": 2,
+      "waterOutages": 0
     }
   ]
 }
