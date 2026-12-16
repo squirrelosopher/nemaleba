@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:11:01.074Z",
+  "generatedAt": "2026-12-16T10:10:52.599Z",
   "summary": {
     "date": "2026-12-16",
     "electricityOutages": 180,
@@ -2173,15 +2173,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-16T05:10:48.018Z",
-      "unavailableSince": "2026-12-16T06:10:49.509Z"
-    }
-  ]
+  "unavailable": []
 }
