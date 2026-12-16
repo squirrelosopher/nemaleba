@@ -7,41 +7,6 @@
   },
   "outages": [
     {
-      "id": "61dd4e1c2efc",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Шареник"
-      ],
-      "reason": null,
-      "note": "Шареник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9d92c655acba",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Миланџа",
-        "МЗ Кушићи"
-      ],
-      "reason": null,
-      "note": "Миланџа , МЗ Кушићи",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "3a26c17b73d6",
       "utility": "electricity",
       "kind": "planned",
@@ -56,7 +21,7 @@
       ],
       "reason": null,
       "note": "Шареник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "88827181598b",
@@ -73,7 +38,7 @@
       ],
       "reason": null,
       "note": "Шареник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [

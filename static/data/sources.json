@@ -1,23 +1,23 @@
 {
   "eps-distribucija": {
-    "entries": 271,
+    "entries": 181,
     "lastNonEmpty": "2026-12-16",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.446Z",
-    "readableEntries": 271
+    "lastReadAt": "2026-12-16T07:11:03.454Z",
+    "readableEntries": 181
   },
   "jkp-vik-kragujevac": {
-    "entries": 205,
+    "entries": 202,
     "lastNonEmpty": "2026-12-16",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.447Z",
-    "readableEntries": 205
+    "lastReadAt": "2026-12-16T07:11:03.454Z",
+    "readableEntries": 202
   },
   "bvk-beograd": {
     "entries": 13,
     "lastNonEmpty": "2026-12-16",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.447Z",
+    "lastReadAt": "2026-12-16T07:11:03.455Z",
     "readableEntries": 13
   },
   "jkp-vik-novi-sad": {
@@ -61,8 +61,11 @@
     "readableEntries": 12
   },
   "jkp-vodovod-ruma": {
-    "entries": 10,
+    "entries": 0,
     "lastNonEmpty": "2026-12-16",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://vodovod-ruma.co.rs/wp-json/wp/v2/posts?categories=1&per_page=20&_fields=link,date,title,content"
+    ],
     "lastComplete": "2026-12-16",
     "lastReadAt": "2026-12-16T06:10:49.448Z",
     "readableEntries": 10
@@ -98,8 +101,11 @@
     "readableEntries": 0
   },
   "jkp-vik-zrenjanin": {
-    "entries": 18,
+    "entries": 0,
     "lastNonEmpty": "2026-12-16",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://vikzr.rs/wp-json/wp/v2/posts?categories=113&per_page=12&_fields=link,date,title,content"
+    ],
     "lastComplete": "2026-12-16",
     "lastReadAt": "2026-12-16T06:10:49.449Z",
     "readableEntries": 18
@@ -108,7 +114,7 @@
     "entries": 14,
     "lastNonEmpty": "2026-12-16",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.449Z",
+    "lastReadAt": "2026-12-16T07:11:03.456Z",
     "readableEntries": 14
   },
   "jp-vodovod-vranje": {
@@ -125,14 +131,14 @@
     "entries": 0,
     "lastNonEmpty": "2026-11-25",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.449Z",
+    "lastReadAt": "2026-12-16T07:11:03.457Z",
     "readableEntries": 0
   },
   "jkp-vodovod-pozarevac": {
     "entries": 2,
     "lastNonEmpty": "2026-12-16",
     "lastComplete": "2026-12-16",
-    "lastReadAt": "2026-12-16T06:10:49.449Z",
+    "lastReadAt": "2026-12-16T07:11:03.457Z",
     "readableEntries": 2
   },
   "jp-jedinstvo-kladovo": {

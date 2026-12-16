@@ -5,45 +5,7 @@
     "nameLatin": "Medijana",
     "branchCyrillic": "Ниш"
   },
-  "outages": [
-    {
-      "id": "93636fa7c442",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Медијана",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "део улице Драгише Цветковића (2);"
-      ],
-      "reason": null,
-      "note": "део улице Драгише Цветковића (2);",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "fa02f04922b6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Медијана",
-      "time": {
-        "start": "09:00",
-        "end": "10:30"
-      },
-      "streets": [
-        "делови улица Хиландарске",
-        "Станка Власотинчанина (1",
-        "8) и Срђана Алексића (14",
-        "16)."
-      ],
-      "reason": null,
-      "note": "делови улица Хиландарске, Станка Власотинчанина (1,8) и Срђана Алексића (14,16).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-17",

@@ -830,28 +830,6 @@
       "date": "2026-12-15"
     },
     {
-      "id": "f4e932e7729b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Крагујевац",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Станово - Циглана",
-        "Велико Поље - Кула",
-        "Доње Поље",
-        "Грошница",
-        "Вињишта",
-        "Трешњевак"
-      ],
-      "reason": null,
-      "note": "Станово - Циглана, Велико Поље - Кула, Доње Поље, Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "024cf2af20d8",
       "utility": "water",
       "kind": "emergency",
@@ -867,24 +845,6 @@
       "reason": "поправка кућног прикључка",
       "note": "Хаваријска искључења на дан 15.12.2026. \n \n Станово, ул. Краљевачког Батаљона ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
       "date": "2026-12-15"
-    },
-    {
-      "id": "371b7c71ec23",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Крагујевац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Корман",
-        "Горње Комарице"
-      ],
-      "reason": null,
-      "note": "Корман, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "010b855e63ea",
@@ -1023,6 +983,23 @@
       "date": "2026-12-15"
     },
     {
+      "id": "19ec31582867",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Грошница",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Наталије Нане Недељковић"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Грошница, ул. Наталије Нане Недељковић ( од 08:00 до 12:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
+    },
+    {
       "id": "0cfd571c23ba",
       "utility": "electricity",
       "kind": "planned",
@@ -1037,7 +1014,24 @@
       ],
       "reason": null,
       "note": "Вињишта",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "97126c0a1c3f",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Сушица",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Балканска"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Хаваријска искључења на дан 16.12.2026. \n \n Сушица, ул. Балканска ( од 08:00 до 12:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
     },
     {
       "id": "d9f4fdd28d54",
@@ -1054,7 +1048,7 @@
       ],
       "reason": null,
       "note": "Драча и Прекопеча",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "830c65f35209",
@@ -1072,7 +1066,75 @@
       ],
       "reason": null,
       "note": "Корман - Ерови и Речани, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "d2701c8e619d",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Аеродром",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Атинска"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Аеродром, ул. Атинска ( од 12:00 до 16:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "5a10ff16a1f6",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Ердоглија",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Даничићева"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Ердоглија, ул. Даничићева ( од 12:00 до 16:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "eb7593f035a2",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Баљковац",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Ђурђевданска"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Баљковац, ул. Ђурђевданска ( од 16:00 до 19:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "441428d6ece4",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-16-12-2026/",
+      "areaLabel": "Центар",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Михајла Ивеше"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Центар, ул. Михајла Ивеше ( од 16:00 до 19:00 часова ), поправка уличне линије.",
+      "date": "2026-12-16"
     },
     {
       "id": "a084d5c44450",
@@ -1091,7 +1153,7 @@
       ],
       "reason": null,
       "note": "Грошница, Вињишта, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "7b792362e29b",
@@ -1108,7 +1170,7 @@
       ],
       "reason": null,
       "note": "Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -1260,7 +1322,7 @@
     {
       "date": "2026-12-16",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 6
     }
   ]
 }

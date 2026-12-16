@@ -7,142 +7,6 @@
   },
   "outages": [
     {
-      "id": "61abf7de9b32",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Мартонош: Тенковска (од Шипош Иштвана према Кањижи)."
-      ],
-      "reason": null,
-      "note": "Мартонош: Тенковска (од Шипош Иштвана према Кањижи).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "205c05e2fa52",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Чантавир у улицама и деловима улица: Болманска, Црвена Звезда, Ослободилачка, Србобранска, Трг републике, Трг слободе, Други виногради, Први виногради, Трећи виногради, Четврти виногради, Шести виногради, Мала, Моше пијаде, Николе Тесле."
-      ],
-      "reason": null,
-      "note": "Чантавир у улицама и деловима улица: Болманска, Црвена Звезда, Ослободилачка, Србобранска, Трг републике, Трг слободе, Други виногради, Први виногради, Трећи виногради, Четврти виногради, Шести виногради, Мала, Моше пијаде, Николе Тесле.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "35fc5db17d76",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Капоња: Капоња салаши са околином."
-      ],
-      "reason": null,
-      "note": "Капоња: Капоња салаши са околином.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "5b809f07c512",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "09:30",
-        "end": "10:30"
-      },
-      "streets": [
-        "Суботица: Кисачка, Франа Супила (46-52 и 83-113), Фочанска (бр. 46, 46/А, 48) и делови (Ержебет Силађи и Матије Пољаковића) са околином."
-      ],
-      "reason": null,
-      "note": "Суботица: Кисачка, Франа Супила (46-52 и 83-113), Фочанска (бр. 46, 46/А, 48) и делови (Ержебет Силађи и Матије Пољаковића) са околином.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9589fbf3a27c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "10:00",
-        "end": "10:30"
-      },
-      "streets": [
-        "Суботица: трг Слободе 1 (СТАРА ГРАДСКА КУЋА), део Стросмајерове (кућни бројеви 1, 2, 3, 6, 7, 8, 9, 10), део Петра Драпшина (кућни бројеви 1, 2, 4, 6)."
-      ],
-      "reason": null,
-      "note": "Суботица: трг Слободе 1 (СТАРА ГРАДСКА КУЋА), део Стросмајерове (кућни бројеви 1, 2, 3, 6, 7, 8, 9, 10), део Петра Драпшина (кућни бројеви 1, 2, 4, 6).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "486ef979a022",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "11:00",
-        "end": "11:30"
-      },
-      "streets": [
-        "Суботица: Аге Мамужића 3 ,5, 7, Албе Малагурског 2, Штросмајерова 3 и 5."
-      ],
-      "reason": null,
-      "note": "Суботица: Аге Мамужића 3 ,5, 7, Албе Малагурског 2, Штросмајерова 3 и 5.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "56c9b8f4fdf9",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Стара Моравица у улицама и деловима улица у околини: Тополски Пут, Телефонска, Истична, Бачка, Првог Маја, Мељкутска, Пердо Велђ, Краља Матије, Дудова, Јоргованска, Др. Лајоша Деваија, Иштвана Драгића, Атиле Јожефа, Светог Стевана, Суботички Пут, Даниела Папа, Грофа Иштвана Сечењија, Џак, Поштанска, Пачирски Пут, Даниела Сабоа, Јожеф Атиле, Бајшански Пут, Лајоша Кошута, Парк, Јанка"
-      ],
-      "reason": null,
-      "note": "Стара Моравица у улицама и деловима улица у околини: Тополски Пут, Телефонска, Истична, Бачка, Првог Маја, Мељкутска, Пердо Велђ, Краља Матије, Дудова, Јоргованска, Др. Лајоша Деваија, Иштвана Драгића, Атиле Јожефа, Светог Стевана, Суботички Пут, Даниела Папа, Грофа Иштвана Сечењија, Џак, Поштанска, Пачирски Пут, Даниела Сабоа, Јожеф Атиле, Бајшански Пут, Лајоша Кошута, Парк, Јанка",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "d69be8307b47",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-15",
-      "areaLabel": "Суботица",
-      "time": {
-        "start": "13:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Алекса Шантић у улицама и деловима улица: Личка, Херцеговачка, Николе Тесле, Школска, Осме Војвођанске, део Сомборског пута, део Бранка Ћопића, Мађарско насеље, Север и Солунских добровољаца са околином."
-      ],
-      "reason": null,
-      "note": "Алекса Шантић у улицама и деловима улица: Личка, Херцеговачка, Николе Тесле, Школска, Осме Војвођанске, део Сомборског пута, део Бранка Ћопића, Мађарско насеље, Север и Солунских добровољаца са околином.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "c446dbc27506",
       "utility": "electricity",
       "kind": "planned",
@@ -157,7 +21,7 @@
       ],
       "reason": null,
       "note": "у насељима Мишићево и Капоња.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "f7f7a138c798",
@@ -174,7 +38,7 @@
       ],
       "reason": null,
       "note": "Ђурђин: Бориса Кидрича, Босе Миличевић, Мишићевски пут, Жељезничка, Бајмочки пут, делови ( Јована Микића, Владимира Назора, Јована Микића, Иве Лоле Рибара, Првомајске ) и Салаши у околини.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "197a5f2da3b5",
@@ -191,7 +55,7 @@
       ],
       "reason": null,
       "note": "Суботица: део Максима Горког ( парна страна ) и део Динка Златарића од Загребачке према Бискупа Лајче Будановића, крај Бискупа Лајче Будановића од Динка Златарића, Мије Мандића, Михајла Раднића, почетак Руђера Бошковића до Бартола Кашића, почетак Палмотићеве до Унске, Хварска, Ситничка, почетак Калора Милодановића до Филипа Вишњића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "2674baed273a",
@@ -208,7 +72,7 @@
       ],
       "reason": null,
       "note": "Суботица: Кикиндска, почетак Топчидерске до Титоградске, део Титоградске од Топчидерске према шуми, Граничарска бр.( 40, 42 ), Луја Пастера бр.( 39 и 41 ) у околини.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "dc93661fa76f",
@@ -225,7 +89,7 @@
       ],
       "reason": null,
       "note": "Палић у улицама са околином: Тресетиште, Хајдуково салаши, Палић салаши..",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "900e8a43321d",
@@ -242,7 +106,7 @@
       ],
       "reason": null,
       "note": "Ђурђин: на Мишићевском путу.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "8f41facdd9b6",
@@ -259,7 +123,7 @@
       ],
       "reason": null,
       "note": "Чантавир: Први Виногради",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "a6df5c85c690",
@@ -276,7 +140,7 @@
       ],
       "reason": null,
       "note": "Чантавир: Првомајска (67-85 и 72-90), Маршала Тита (37-81 и 46-82), Кањишка (28-44 и 49-71), Трг Петефи бригаде (8-16), Болманска (42-60 и 49-65) и Кањишки пут (57 и 65).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "4b8a3c573d53",
@@ -293,7 +157,7 @@
       ],
       "reason": null,
       "note": "Суботица: Део Иванградске ( између Београдског пута и Скерлићеве ), Београдски пут ( између Сремске и Кумичићеве ) и Кумичићева ( између Матије Гупца и Београдског пута ).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "d89cec47f8e4",
@@ -310,7 +174,7 @@
       ],
       "reason": null,
       "note": "Суботица: Јована Микића између Подгорске и Ђерђа Лукача, и крај Љермонтове (у околини Јована Микића), Део Цељске ( од бројева 62 и 69 до Јована Микића )",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "3b6bcfe86898",
@@ -327,7 +191,7 @@
       ],
       "reason": null,
       "note": "Бајмок у улицама и деловима улица у околини: Краља Томислава ( до Звездине ), Звездина, Савска, Сремска, Загребачка, део Марка Орешковића, Дубровачка, Трумбићева ( од Омладинске ), Суботичка, Шашеви салаши, Дунавска, Хрватска,Кратка, Зрињска, Бочићева, Максима Горког, део Иве Лоле Рибара, део Франа Супила, Мала, Крајишка, део Косовског трга, део Моша Пијаде, крај улица- ( Пачирски ред и Југ Богдана ), Џак и већи део Гундулићеве.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "eaf812741277",
@@ -344,7 +208,7 @@
       ],
       "reason": null,
       "note": "Пачир: Пап Пала, Сенћанска и делови Макаи и Мале у околини.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
