@@ -5,7 +5,42 @@
     "nameLatin": "Zaječar",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "a8e857d6d504",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Зајечар",
+      "time": {
+        "start": "08:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Хотел Салаш"
+      ],
+      "reason": null,
+      "note": "Хотел Салаш",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "e8cdd8fa4338",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Зајечар",
+      "time": {
+        "start": "09:30",
+        "end": "14:30"
+      },
+      "streets": [
+        "Део села Вражогрнац преко пруге"
+      ],
+      "reason": null,
+      "note": "Део села Вражогрнац преко пруге",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-17",
