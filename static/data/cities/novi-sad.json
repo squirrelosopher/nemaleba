@@ -7,57 +7,6 @@
   },
   "outages": [
     {
-      "id": "d2e36bfdebe1",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "13:00"
-      },
-      "streets": [
-        "улице Кароља Селеша и Др Јована Рашковића"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити улице Кароља Селеша и Др Јована Рашковића.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "d744d9b89d79",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Сремска Каменица",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Сремачка"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Сремачка у Сремској Каменици.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "d343ab971b78",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Футог",
-      "time": {
-        "start": null,
-        "end": "13:00"
-      },
-      "streets": [
-        "улице Славка Родића, Симе Шолаје и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити улице Славка Родића, Симе Шолаје и околне улице у Футогу.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-9-12-2026/",
-      "date": "2026-12-09"
-    },
-    {
       "id": "5ecf1f29aa3c",
       "utility": "water",
       "kind": "emergency",
@@ -400,11 +349,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-17",
-      "electricityOutages": 5,
-      "waterOutages": 4
-    },
-    {
       "date": "2026-11-18",
       "electricityOutages": 1,
       "waterOutages": 0
@@ -548,6 +492,11 @@
       "date": "2026-12-16",
       "electricityOutages": 4,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-17",
+      "electricityOutages": 4,
+      "waterOutages": 0
     }
   ]
 }

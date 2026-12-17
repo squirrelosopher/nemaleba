@@ -7,36 +7,6 @@
   },
   "outages": [
     {
-      "id": "8b5518e49d82",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Елемир",
-      "time": {
-        "start": null,
-        "end": "10:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ЕЛЕМИР – радови на санацији квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 10:30 часова.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-09-12-2026-godine/",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "d1262b816354",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Фаркаждин",
-      "time": {
-        "start": null,
-        "end": "10:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ФАРКАЖДИН – радови на санацији квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 10:30 часова.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-09-12-2026-godine/",
-      "date": "2026-12-09"
-    },
-    {
       "id": "62847e287488",
       "utility": "water",
       "kind": "emergency",
@@ -157,11 +127,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-17",
-      "electricityOutages": 4,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-18",
       "electricityOutages": 0,
@@ -305,6 +270,11 @@
     {
       "date": "2026-12-16",
       "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-17",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]
