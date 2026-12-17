@@ -28,7 +28,7 @@
       ],
       "reason": null,
       "note": "Аце Ђорковског бр. 6, 7 и 8, Двадесет седми март од бр. 27 до бр. 62, Гаврила Принципа од бр. 15 до бр. 92, Козарачка бр. 84, 89 и 91, Ветерничка, Влајкова бр. 153 и Зејнела Ајдинија од бр. 40 до бр. 89",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "66f5a9b9e6cb",
@@ -45,7 +45,7 @@
       ],
       "reason": null,
       "note": "део ул. Спасовданске у Ораовици (од ТС Горње Поље 1 према Сарајевском мосту)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "08b72cc5301b",
@@ -63,7 +63,25 @@
       ],
       "reason": null,
       "note": "Божидара Величковића од бр. 49 до бр. 83, Љубе Ненадовића од бр. 47 до бр. 79 и Симе Погачаревића бр. 1",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "a03b446e680e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-17",
+      "dateNotStated": true,
+      "areaLabel": "Лесковац",
+      "time": {
+        "start": null,
+        "end": "13:00"
+      },
+      "streets": [
+        "Косовских јунака до канала у Д"
+      ],
+      "reason": null,
+      "note": "Због квара на водоводној мрежи дошло је до прекида у водоснабдевању: - у селу Залужње - у улици Станоје Главаша од улице Косовских јунака до канала у Д. Синковцу. Нормализација водоснабдевања се очекује до 13 часова. Водоснабдевање у осталим деловима града и околине је уредно.",
+      "sourceUrl": "https://www.vodovodle.rs/servisne-informacije.php"
     }
   ],
   "history": [
@@ -215,7 +233,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

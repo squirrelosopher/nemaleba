@@ -5,45 +5,7 @@
     "nameLatin": "Raška",
     "branchCyrillic": "Краљево"
   },
-  "outages": [
-    {
-      "id": "3bd4f33ef80a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Рашка",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Марков конак - извод према Брвеници."
-      ],
-      "reason": null,
-      "note": "Марков конак - извод према Брвеници.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "16cdbe6f496a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Рашка",
-      "time": {
-        "start": "10:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Ђоровићи",
-        "Вељковићи",
-        "Вележ",
-        "Чомаге и Јошаничка бања."
-      ],
-      "reason": null,
-      "note": "Ђоровићи, Вељковићи, Вележ, Чомаге и Јошаничка бања.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-18",

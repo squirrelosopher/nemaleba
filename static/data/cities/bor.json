@@ -63,6 +63,20 @@
       "note": "Злот Улица Бранислава Миленковића Срђе Кварови на мерним местима – у шахтама",
       "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-utorak-15-12-2026-god/",
       "date": "2026-12-15"
+    },
+    {
+      "id": "3dbba0d523de",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бор",
+      "time": null,
+      "streets": [
+        "Мајданпечка улица"
+      ],
+      "reason": "Санација кварова на водоводној мрежи",
+      "note": "Мајданпечка улица Кварови на мерним местима – у шахтама",
+      "sourceUrl": "https://vodovodbor.com/dnevni-plan-rada-cetvrtak-17-12-2026-god/",
+      "date": "2026-12-17"
     }
   ],
   "history": [
@@ -214,7 +228,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

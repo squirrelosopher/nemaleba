@@ -5,42 +5,7 @@
     "nameLatin": "Negotin",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [
-    {
-      "id": "3c55d7dbe713",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Неготин",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Викенд насеље Плаветница"
-      ],
-      "reason": null,
-      "note": "Викенд насеље Плаветница",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "4ca85f526cca",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Неготин",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Села: Рогљево, Вељково, Смедовац"
-      ],
-      "reason": null,
-      "note": "Села: Рогљево, Вељково, Смедовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-18",

@@ -5,42 +5,7 @@
     "nameLatin": "Novi Beograd",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "e0305d8d739a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "ДРАГАНА ЈЕФТИЋА: 5,9-11,25,33, ИВАНА МАРКОВИЋА-ИРЦА: 2-6, СТАРО САЈМИШТЕ: 27-29, ЗЕМУНСКИ ПУТ: ББ,7"
-      ],
-      "reason": null,
-      "note": "ДРАГАНА ЈЕФТИЋА: 5,9-11,25,33, ИВАНА МАРКОВИЋА-ИРЦА: 2-6, СТАРО САЈМИШТЕ: 27-29, ЗЕМУНСКИ ПУТ: ББ,7,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "7636bcc88e15",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": "09:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "СУРЧИНСКА: 40,90Е-90ж,94-94В,9ф-9м,17, ВАЛТРОВИЋЕВА: 8"
-      ],
-      "reason": null,
-      "note": "СУРЧИНСКА: 40,90Е-90ж,94-94В,9ф-9м,17, ВАЛТРОВИЋЕВА: 8,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-18",

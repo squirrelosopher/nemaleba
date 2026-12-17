@@ -22,23 +22,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "965f44237034",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Панчево: Св.Милетића од Карађорђеве до Б.Радичевића, Б.Радичевића од Св.Милетића до М.Пијаде, М.Пијаде од Карађорђеве до Б.Радичевића и Карађорђева око угла са ул.Св.Милетића."
-      ],
-      "reason": null,
-      "note": "Панчево: Св.Милетића од Карађорђеве до Б.Радичевића, Б.Радичевића од Св.Милетића до М.Пијаде, М.Пијаде од Карађорђеве до Б.Радичевића и Карађорђева око угла са ул.Св.Милетића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "24ec9c257742",
       "utility": "electricity",
       "kind": "planned",
@@ -53,7 +36,46 @@
       ],
       "reason": null,
       "note": "Панчево: Уроша Предића од Димитрија Туцовића до Карађорђеве, Иве Курјачког од Бранка Радичевића до Карађорђеве, Михајла Пупина од Димитрија Туцовића до Карађорђеве, Карађорђева од бр.94 до Михајла Пупина.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "82e77d128bb5",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "09:00",
+        "end": null
+      },
+      "streets": [
+        "улице Дринска",
+        "Дунавска у насељу Содара",
+        "као",
+        "Бранка Радичевића",
+        "на потезу од Улице Моше Пијаде до Улице Светозара Милетића"
+      ],
+      "reason": null,
+      "note": "Због хаварије на водоводној мрежи, од 9 часова па до завршетка радова, без воде ће остати улице Дринска и Дунавска у насељу Содара, као и Улица Бранка Радичевића, на потезу од Улице Моше Пијаде до Улице Светозара Милетића.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/17/17-12-2026/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "1d31ae3df5d6",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "11:00",
+        "end": null
+      },
+      "streets": [
+        "Светог Саве",
+        "на потезу од Книћанинове до Јове Максина"
+      ],
+      "reason": null,
+      "note": "Због радова на водоводној мрежи, услед санације квара, без воде ће од 11 часова остати Улица Светог Саве, на потезу од Книћанинове до Јове Максина.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/17/17-12-2026-2/",
+      "date": "2026-12-17"
     },
     {
       "id": "d3ededfb10e8",
@@ -70,7 +92,7 @@
       ],
       "reason": null,
       "note": "Панчево: М.П.Аласа 3,5,7,9",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -222,7 +244,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }

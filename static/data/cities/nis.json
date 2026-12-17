@@ -563,23 +563,6 @@
       "dateNotStated": true
     },
     {
-      "id": "af0396b3039f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Пантелеј",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "део Стружишта;"
-      ],
-      "reason": null,
-      "note": "део Стружишта;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "923f3fe57b35",
       "utility": "water",
       "kind": "emergency",
@@ -674,6 +657,156 @@
       "dateNotStated": true
     },
     {
+      "id": "378f08873659",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Поповац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Исидора Бајића"
+      ],
+      "reason": null,
+      "note": "ПРЕКИД САОБРАЋАЈА У СЕЛУ ПОПОВАЦ астављају се радови на канализационој мрежи и због истих се обуставља саобраћај у улици Исидора Бајића. Радови се одвијају током целе недеље и због тога остаје обавештење о прекиду саобраћаја свакога дана од 8 до 15 часова на поменутој локацији",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "1cd0f6d5e1da",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Девети Мај",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Бранислава Мишића Каменка код броја 9"
+      ],
+      "reason": null,
+      "note": "ИНТЕРВЕНЦИЈА У НАСЕЉУ ДЕВЕТИ МАЈ след квара на прикључној вези нужан је ископ у улици Бранислава Мишића Каменка код броја 9. Због поправке квара на прикључној вези биће у прекиду водоснабдевање до 15 часова у наведеној улици",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "8f4b398266c7",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Доње Међурово",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Маршала Тита код броја 114"
+      ],
+      "reason": null,
+      "note": "ПОПРАВКА КВАРА У СЕЛУ ДОЊЕ МЕЂУРОВО еопходан је ископ у улици Маршала Тита код броја 114. Због поправке прикључне везе биће у прекиду водоснабдевање до 15 часова у селима Горње и Доње Међурово",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "78cbf08b0d72",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Дурлан",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ПОПРАВКА МРЕЖЕ У НАСЕЉУ ДУРЛАН кипа ЈКП“Наиссус“ интервенише у Озренској улици код броја 26. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у поменутој улици",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "2475b4272fba",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "РАДОВИ НА МРЕЖИ НА ТРОШАРИНИ току дана вршиће се поправка квара на водоводној мрежи на углу улица Бојана Митровића и Сврљишко партизанског одреда. Због интервенције биће прекида у водоснабдевању до 15 часова у поменутој улици",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "026030cecc66",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Краља Стефана Првовенчаног код броја 9"
+      ],
+      "reason": null,
+      "note": "САНИРАЊЕ КВАРА У ЦЕНТРУ ГРАДА току је ископ у улици Краља Стефана Првовенчаног код броја 9. Због поправке водоводне мреже могућ је прекид у водоснабдевању до 15 часова у наведеној улици на простору између улица 7.јули и Вожда Карађорђа",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "9e000ce04ff8",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Жарка Ђурића 44",
+        "Бане Петронијевић 17",
+        "Милоша Црњанског 18",
+        "Мокрањчева 61",
+        "69",
+        "29",
+        "Бабичког одреда 22",
+        "Гаврила Принципа 7",
+        "11",
+        "Станоја Бунушевца 12Б",
+        "у насељу Никола Тесла – Ратомира Васиљевића 2"
+      ],
+      "reason": null,
+      "note": "ПОПРАВКЕ КВАРОВА НА ПРВИМ ВЕНТИЛИМА оком дана обављаће се радови на поправкама првих вентила у улицама Жарка Ђурића 44, Бане Петронијевић 17, Милоша Црњанског 18, Мокрањчева 61, 69 и 29, Бабичког одреда 22, Гаврила Принципа 7, 9 и 11, Станоја Бунушевца 12Б, у насељу Никола Тесла – Ратомира Васиљевића 2, као и у насељу Брзи Брод – Медијана II 10, Павла Софрића 15 и Професора Др Бранимира Јанковића 5. Због интервенција могућ је прекид водоснабдевања на поменутим локацијама до 15 часова.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
+      "id": "a43e51e87505",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Трошарина",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Габровачка река"
+      ],
+      "reason": null,
+      "note": "РАДОВИ НА МРЕЖИ У НАСЕЉУ ТРОШАРИНА току дана вршиће се гашење старог прикључка у улици Габровачка река. Због интервенције биће прекида у водоснабдевању до 15 часова на простору улица Габровачка река, Хиландарски метох и Љубомира Николића",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-308/",
+      "date": "2026-12-17",
+      "dateNotStated": true
+    },
+    {
       "id": "5373f302601f",
       "utility": "electricity",
       "kind": "planned",
@@ -688,7 +821,7 @@
       ],
       "reason": null,
       "note": "део Стружишта;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -840,7 +973,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 8
     }
   ]
 }

@@ -55,22 +55,16 @@
       "date": "2026-12-15"
     },
     {
-      "id": "356f46b1dda3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-16",
-      "areaLabel": "Врање",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Вуле Антића",
-        "део улице Саве Ковачевића"
-      ],
+      "id": "b0fb1e291688",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Краља Петра Првог Ослободиоца",
+      "time": null,
+      "streets": [],
       "reason": null,
-      "note": "Вуле Антића, део улице Саве Ковачевића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+      "note": "Због оштећења на водоводној мрежи у улици Краља Петра Првог Ослободиоца, (Врањска Бања) без воде биће потрошачи те улице и околне , до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/17-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-17"
     }
   ],
   "history": [
@@ -222,7 +216,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
