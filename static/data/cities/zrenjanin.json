@@ -7,6 +7,108 @@
   },
   "outages": [
     {
+      "id": "62847e287488",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Меленци",
+      "time": {
+        "start": null,
+        "end": "14:30"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "МЕЛЕНЦИ – санација квара на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 14:30 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-11-12-2026-godine/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "9169ce486e7b",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Бригадира Ристића",
+      "time": {
+        "start": null,
+        "end": "12:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "БРИГАДИРА РИСТИЋА (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања у насељу Бригадира Ристића, 7. јула и делу Патријарха Павла до 12 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-14-12-2026-godine/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "8af6d9196e0c",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Део Милетићеве И Банатске",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ДЕО МИЛЕТИЋЕВЕ И БАНАТСКЕ (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања у делу Милетићеве од Томићеве према Клеку и делу Банатске од Црногорске према Клеку, прекид водоснабдевања до 15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-14-12-2026-godine/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "1ba90f9ee3ae",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Перлез",
+      "time": {
+        "start": null,
+        "end": "12:15"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ПЕРЛЕЗ – санација квара на водоводној мрежи, прекид водоснабдевања до 12:15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-14-12-2026-godine/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "3a04d2db117b",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Доља И Црни Шор",
+      "time": {
+        "start": null,
+        "end": "15:30"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ДОЉА И ЦРНИ ШОР (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања до 15:30 часова у Милетићевој и улицама које припадају поменутим насељима.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "8c1090b92bd7",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Дуваника",
+      "time": {
+        "start": null,
+        "end": "12:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ДУВАНИКА (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања до 12 часова: од угла Железничке и Елемирског друма до угла Железничке и Елемирског реда, Церска, Приштинска, Кикиндска, Студеничка, Кумановског одреда, Милутина Суботина, Исидоре Секулић, Индустријска зона (Фулгар и Геце), Железничка непарни бројеви до Фулгара.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "09dc9ef75a9b",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Елемир",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "ЕЛЕМИР – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 14:30.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
+      "date": "2026-12-15"
+    },
+    {
       "id": "a13c4d190f12",
       "utility": "electricity",
       "kind": "planned",
