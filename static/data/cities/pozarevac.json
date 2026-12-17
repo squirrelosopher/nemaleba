@@ -59,6 +59,21 @@
       "reason": null,
       "note": "Пољана - Николе Тесле од улице Коче Поповића према Влашком Долу",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "3fb5404e5050",
+      "utility": "water",
+      "kind": "planned",
+      "date": "2026-12-17",
+      "areaLabel": "Улица Тршћанска",
+      "time": {
+        "start": "10:00",
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "Обавештавамо Вас да ће дана 17.12.2026. године због радова на водоводној мрежи доћи до искључења воде у улици Тршћанској у периоду од 10 до 15 часова.",
+      "sourceUrl": "https://vodovod012.rs/vesti"
     }
   ],
   "history": [
@@ -210,7 +225,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

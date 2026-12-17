@@ -5,7 +5,25 @@
     "nameLatin": "Rekovac",
     "branchCyrillic": "Јагодина"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "fdf4d3dc09f4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-18",
+      "areaLabel": "Рековац",
+      "time": {
+        "start": "08:30",
+        "end": "14:30"
+      },
+      "streets": [
+        "Црпна Пумпа Водовод и Црква у Течић"
+      ],
+      "reason": null,
+      "note": "Црпна Пумпа Водовод и Црква у Течић",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-18",
