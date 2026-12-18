@@ -5,7 +5,43 @@
     "nameLatin": "Ivanjica",
     "branchCyrillic": "Чачак"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "0707fd7384af",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Ивањица",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Кушићи и Шареник"
+      ],
+      "reason": null,
+      "note": "Кушићи и Шареник",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "4c93d8a76117",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Ивањица",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Међуречје",
+        "Кртинице и Пуаћки поток"
+      ],
+      "reason": null,
+      "note": "Међуречје, Кртинице и Пуаћки поток",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-19",

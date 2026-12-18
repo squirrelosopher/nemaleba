@@ -5,7 +5,43 @@
     "nameLatin": "Ljubovija",
     "branchCyrillic": "Лозница"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "dc5c24e5e1c5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Љубовија",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Црнча и Селанац"
+      ],
+      "reason": null,
+      "note": "Црнча и Селанац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "52125d93484a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Љубовија",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Доња и Горња Оровица",
+        "Леовић"
+      ],
+      "reason": null,
+      "note": "Доња и Горња Оровица, Леовић",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-19",

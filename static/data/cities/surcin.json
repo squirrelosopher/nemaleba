@@ -5,25 +5,7 @@
     "nameLatin": "Surčin",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "49446a92142b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9"
-      ],
-      "reason": null,
-      "note": "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-19",
@@ -172,7 +154,7 @@
     },
     {
       "date": "2026-12-18",
-      "electricityOutages": 1,
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

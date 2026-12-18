@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "49446a92142b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9"
-      ],
-      "reason": null,
-      "note": "Насеље ПЕТРОВЧИЋ: ЋИРИНО СОКАЧЕ: 2-4, ДВАДЕСЕТЧЕТВРТОГ МАРТА: 4-6,10А-12,22Г,13,25-29, ГАВРИЛОВИЋЕВА: 2-4,10-12,18,1-25, ЈОВАНОВИЋЕВА: 6,26,5-13,21,25-27,37,41, ПРОГАРСКА: 2-4,12-22,9,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "1478f8583234",
       "utility": "electricity",
       "kind": "planned",
@@ -38,23 +21,6 @@
       ],
       "reason": null,
       "note": "Насеље БАТАЈНИЦА: КРАЉА РАДОСЛАВА : 165,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "601e3ae1b4d6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5"
-      ],
-      "reason": null,
-      "note": "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
@@ -291,7 +257,7 @@
     },
     {
       "date": "2026-12-18",
-      "electricityOutages": 3,
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

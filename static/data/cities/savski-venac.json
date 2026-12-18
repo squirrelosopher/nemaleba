@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "601e3ae1b4d6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5"
-      ],
-      "reason": null,
-      "note": "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "972823a3a66c",
       "utility": "electricity",
       "kind": "planned",
@@ -189,7 +172,7 @@
     },
     {
       "date": "2026-12-18",
-      "electricityOutages": 1,
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
