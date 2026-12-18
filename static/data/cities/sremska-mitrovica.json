@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "d44f3f9b0132",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "09:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб."
-      ],
-      "reason": null,
-      "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "965f1810c0bc",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,10 @@
       ],
       "reason": null,
       "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 2,
@@ -189,6 +167,11 @@
     },
     {
       "date": "2026-12-17",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
       "electricityOutages": 1,
       "waterOutages": 0
     }

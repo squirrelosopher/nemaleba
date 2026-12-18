@@ -5,31 +5,8 @@
     "nameLatin": "Vračar",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "1d39cc821409",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Врачар",
-      "time": {
-        "start": "09:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "ХАЏИ-МЕЛЕНТИЈЕВА: 30-32,40-48,54,31-33,37А-51, ИНТЕР БРИГАДА: 36-46,50-52,31-45,49-55, МОРАВСКА: 2-10,1-7"
-      ],
-      "reason": null,
-      "note": "ХАЏИ-МЕЛЕНТИЈЕВА: 30-32,40-48,54,31-33,37А-51, ИНТЕР БРИГАДА: 36-46,50-52,31-45,49-55, МОРАВСКА: 2-10,1-7,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

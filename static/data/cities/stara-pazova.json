@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "f92ccc842e11",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Стара Пазова",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Нови Бановци: Светосавска 1-145, 2-146; Београдска од бр43/58 до краја улице; Пионирска; Пролетерска; Сколска од бр.1/2 до бр.23; Рибарска 1-21, 2-23; Црногорска; Змај Јовина; Личка; Николе Тесле; Вука Караџића; Фрушкогорска 1-67, 2-90; Пољска; Краља Петра; Негошева; Б.Радичевића; Петра Кочића; Сремска; Цара Лазара; Омладинска; Ресавска; Препољска; Д.Максимовић; Крајишка; Партизанска 1-73, 2-90; Спортска."
-      ],
-      "reason": null,
-      "note": "Нови Бановци: Светосавска 1-145, 2-146; Београдска од бр43/58 до краја улице; Пионирска; Пролетерска; Сколска од бр.1/2 до бр.23; Рибарска 1-21, 2-23; Црногорска; Змај Јовина; Личка; Николе Тесле; Вука Караџића; Фрушкогорска 1-67, 2-90; Пољска; Краља Петра; Негошева; Б.Радичевића; Петра Кочића; Сремска; Цара Лазара; Омладинска; Ресавска; Препољска; Д.Максимовић; Крајишка; Партизанска 1-73, 2-90; Спортска.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b04b181475f9",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,10 @@
       ],
       "reason": null,
       "note": "Стара Пазова: Краља Петра Првог 19-77 непарна страна.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -189,6 +167,11 @@
     },
     {
       "date": "2026-12-17",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
       "electricityOutages": 1,
       "waterOutages": 0
     }

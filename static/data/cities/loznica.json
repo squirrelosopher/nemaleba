@@ -5,94 +5,8 @@
     "nameLatin": "Loznica",
     "branchCyrillic": "Лозница"
   },
-  "outages": [
-    {
-      "id": "8666b26f6822",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Јеринићи",
-        "Брезик",
-        "Драгићевићи"
-      ],
-      "reason": null,
-      "note": "Јеринићи, Брезик, Драгићевићи",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "59ae7f6d51f4",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "10:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Завлака",
-        "Мојковић",
-        "Равнаја",
-        "Бела Црква",
-        "Белотић",
-        "Горње Брезовице",
-        "Красава",
-        "Ликодра",
-        "Цветуља",
-        "Доње Брезовице",
-        "Доња Бадања",
-        "Горња Бадања",
-        "Доња Сипуља",
-        "Горња Сипуља",
-        "Помијача",
-        "Текериш",
-        "Комирић"
-      ],
-      "reason": null,
-      "note": "Завлака, Мојковић, Равнаја, Бела Црква, Белотић, Горње Брезовице, Красава, Ликодра, Цветуља, Доње Брезовице, Доња Бадања, Горња Бадања, Доња Сипуља, Горња Сипуља, Помијача, Текериш, Комирић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "e2a8e324bc48",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "12:30",
-        "end": "13:00"
-      },
-      "streets": [
-        "Драгинац",
-        "Кривајица",
-        "Бања Бадања",
-        "Цикоте",
-        "Ступница",
-        "Шурице",
-        "Брезјак",
-        "Горње и Доње Недељице",
-        "Јаребице",
-        "Велико Село",
-        "Брњац",
-        "део Корените - Тешићи и део Брезовица."
-      ],
-      "reason": null,
-      "note": "Драгинац, Кривајица, Бања Бадања, Цикоте, Ступница, Шурице, Брезјак, Горње и Доње Недељице, Јаребице, Велико Село, Брњац, део Корените - Тешићи и део Брезовица.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 3,
@@ -236,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

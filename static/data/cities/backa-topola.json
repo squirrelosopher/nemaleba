@@ -7,57 +7,6 @@
   },
   "outages": [
     {
-      "id": "2bbce67a2691",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Бачка Топола",
-      "time": {
-        "start": "08:30",
-        "end": "10:00"
-      },
-      "streets": [
-        "Б.Топола: део Петра Кочића источно од Охридске и део Партизанске северно од Лењинове."
-      ],
-      "reason": null,
-      "note": "Б.Топола: део Петра Кочића источно од Охридске и део Партизанске северно од Лењинове.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9a3d7a068401",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Бачка Топола",
-      "time": {
-        "start": "10:05",
-        "end": "11:35"
-      },
-      "streets": [
-        "Б. Топола: део Партизанске јужно од Лењинове."
-      ],
-      "reason": null,
-      "note": "Б. Топола: део Партизанске јужно од Лењинове.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "adeb7f50f903",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Бачка Топола",
-      "time": {
-        "start": "11:45",
-        "end": "14:00"
-      },
-      "streets": [
-        "Б. Топола: Далматинска и Серво Михаља."
-      ],
-      "reason": null,
-      "note": "Б. Топола: Далматинска и Серво Михаља.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b6b1a8675962",
       "utility": "electricity",
       "kind": "planned",
@@ -72,7 +21,7 @@
       ],
       "reason": null,
       "note": "Б. Топола: део Војвођанских Бригада, део М. Пупина, куће око пруге северно од (Беле Бартока и Војвођанских Бригада)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "b2ba842bdc70",
@@ -89,15 +38,10 @@
       ],
       "reason": null,
       "note": "М. Иђош: део Врбашког пута",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 4,
@@ -241,6 +185,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 2,
       "waterOutages": 0
     }
   ]

@@ -5,31 +5,8 @@
     "nameLatin": "Bački Petrovac",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [
-    {
-      "id": "6361b0c09be1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Бачки Петровац",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Бачки Петровац: Улице Штефаникова парна страна"
-      ],
-      "reason": null,
-      "note": "Бачки Петровац: Улице Штефаникова парна страна",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

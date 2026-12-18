@@ -5,31 +5,8 @@
     "nameLatin": "Ivanjica",
     "branchCyrillic": "Чачак"
   },
-  "outages": [
-    {
-      "id": "88827181598b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Шареник"
-      ],
-      "reason": null,
-      "note": "Шареник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 2,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

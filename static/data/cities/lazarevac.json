@@ -7,97 +7,41 @@
   },
   "outages": [
     {
-      "id": "48903b2ba676",
+      "id": "1e45fdfd8cac",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "areaLabel": "Лазаревац",
       "time": {
-        "start": "08:30",
-        "end": "11:30"
+        "start": "08:00",
+        "end": "15:00"
       },
       "streets": [
-        "Насеље Крушевица засеок Дом."
+        "Лајковац: насељено место Вировац-Ђурића крај."
       ],
       "reason": null,
-      "note": "Насеље Крушевица засеок Дом.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+      "note": "Лајковац: насељено место Вировац-Ђурића крај.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     },
     {
-      "id": "b148b46c6516",
+      "id": "15a0f4cb0c80",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "areaLabel": "Лазаревац",
       "time": {
         "start": "09:00",
-        "end": "11:30"
+        "end": "15:00"
       },
       "streets": [
-        "Насеље Степојевац: Старих бораца 88-198,79-123 (засеок према ромском насељу)."
+        "Љиг: насејено место Кадина Лука засеок Мишковића брдо."
       ],
       "reason": null,
-      "note": "Насеље Степојевац: Старих бораца 88-198,79-123 (засеок према ромском насељу).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "58ae5c9cc1e4",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Љиг: насеље Ивановци (засеок Станојчићи)."
-      ],
-      "reason": null,
-      "note": "Љиг: насеље Ивановци (засеок Станојчићи).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "3b501d6099fc",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "12:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље Вреоци засеок Саватијевићи."
-      ],
-      "reason": null,
-      "note": "Насеље Вреоци засеок Саватијевићи.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "4cdf5c4394ed",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Лазаревац",
-      "time": {
-        "start": "12:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насељено место Жупањац (Ромско насеље)."
-      ],
-      "reason": null,
-      "note": "Насељено место Жупањац (Ромско насеље).",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+      "note": "Љиг: насејено место Кадина Лука засеок Мишковића брдо.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -241,6 +185,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 5,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

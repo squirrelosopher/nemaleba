@@ -107,31 +107,9 @@
       "note": "ЕЛЕМИР – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 14:30.",
       "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
       "date": "2026-12-15"
-    },
-    {
-      "id": "a13c4d190f12",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Зрењанин",
-      "time": {
-        "start": "12:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Перлез: ул. Димитрија Туцовића, део Михајла Пупина, део Васе Пелагића, део Ђуре Јакшића, део Светосавске"
-      ],
-      "reason": null,
-      "note": "Перлез: ул. Димитрија Туцовића, део Михајла Пупина, део Васе Пелагића, део Ђуре Јакшића, део Светосавске",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 3,
@@ -275,6 +253,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

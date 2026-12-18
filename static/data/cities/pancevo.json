@@ -22,23 +22,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "24ec9c257742",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "09:00",
-        "end": "10:30"
-      },
-      "streets": [
-        "Панчево: Уроша Предића од Димитрија Туцовића до Карађорђеве, Иве Курјачког од Бранка Радичевића до Карађорђеве, Михајла Пупина од Димитрија Туцовића до Карађорђеве, Карађорђева од бр.94 до Михајла Пупина."
-      ],
-      "reason": null,
-      "note": "Панчево: Уроша Предића од Димитрија Туцовића до Карађорђеве, Иве Курјачког од Бранка Радичевића до Карађорђеве, Михајла Пупина од Димитрија Туцовића до Карађорђеве, Карађорђева од бр.94 до Михајла Пупина.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "82e77d128bb5",
       "utility": "water",
       "kind": "emergency",
@@ -92,15 +75,10 @@
       ],
       "reason": null,
       "note": "Панчево: М.П.Аласа 3,5,7,9",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -245,6 +223,11 @@
       "date": "2026-12-17",
       "electricityOutages": 1,
       "waterOutages": 2
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 1,
+      "waterOutages": 0
     }
   ]
 }

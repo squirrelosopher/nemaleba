@@ -5,41 +5,8 @@
     "nameLatin": "Golubac",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [
-    {
-      "id": "3eaba60f215e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Голубац",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Ливадица",
-        "Ридан",
-        "каменолом Јеленска стена",
-        "Брњица",
-        "Орлови",
-        "Чезава",
-        "Главичица",
-        "Турски Поток",
-        "Добра",
-        "Кожице",
-        "Кључ"
-      ],
-      "reason": null,
-      "note": "Ливадица, Ридан, каменолом Јеленска стена, Брњица, Орлови, Чезава, Главичица, Турски Поток, Добра, Кожице, Кључ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -183,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

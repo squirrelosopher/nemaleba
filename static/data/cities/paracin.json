@@ -7,43 +7,6 @@
   },
   "outages": [
     {
-      "id": "86b5f11d3153",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Параћин",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Ивана Горана Ковачића",
-        "део Боре Станковића",
-        "део Војводе Путника",
-        "део Теслине"
-      ],
-      "reason": null,
-      "note": "Ивана Горана Ковачића,део Боре Станковића,део Војводе Путника,део Теслине",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "7d3f31491701",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Параћин",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Део насеља Грза"
-      ],
-      "reason": null,
-      "note": "Део насеља Грза",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "f2c31f36e1cc",
       "utility": "electricity",
       "kind": "planned",
@@ -58,15 +21,49 @@
       ],
       "reason": null,
       "note": "Део села Плана",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "b827c2f7af47",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део Војводе Степе",
+        "Првомајска",
+        "део осмог марта",
+        "Петра Кочића",
+        "Милоша Поцерца",
+        "ОС Стеван Јаковљевић"
+      ],
+      "reason": null,
+      "note": "Део Војводе Степе,Првомајска,део осмог марта,Петра Кочића,Милоша Поцерца,ОС Стеван Јаковљевић",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "6b5556d6b3a4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Параћин",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Део села Бусиловац"
+      ],
+      "reason": null,
+      "note": "Део села Бусиловац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -210,6 +207,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

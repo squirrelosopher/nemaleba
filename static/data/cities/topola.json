@@ -5,32 +5,8 @@
     "nameLatin": "Topola",
     "branchCyrillic": "Крагујевац"
   },
-  "outages": [
-    {
-      "id": "b0c039078aa8",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Топола",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Без напајања ће бити део села Клока.Потрошачи који се напајају из трафостаница:Враново",
-        "излаз према Рајковцу и Туфекчићима"
-      ],
-      "reason": null,
-      "note": "Без напајања ће бити део села Клока.Потрошачи који се напајају из трафостаница:Враново,излаз према Рајковцу и Туфекчићима",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -174,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

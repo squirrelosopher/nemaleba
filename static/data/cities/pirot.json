@@ -7,74 +7,6 @@
   },
   "outages": [
     {
-      "id": "5de91352b31c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "део улице Лазе Лазаревића и Војводе Момчила."
-      ],
-      "reason": null,
-      "note": "део улице Лазе Лазаревића и Војводе Момчила.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "14201d90df5a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "08:30",
-        "end": "15:00"
-      },
-      "streets": [
-        "Пресечки Поток."
-      ],
-      "reason": null,
-      "note": "Пресечки Поток.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "55435adc6893",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "09:15",
-        "end": "11:30"
-      },
-      "streets": [
-        "Држина."
-      ],
-      "reason": null,
-      "note": "Држина.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "87e0d6dcfa2d",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "13:00",
-        "end": "14:45"
-      },
-      "streets": [
-        "Војнеговац."
-      ],
-      "reason": null,
-      "note": "Војнеговац.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "65b9fae12cde",
       "utility": "electricity",
       "kind": "planned",
@@ -90,7 +22,7 @@
       ],
       "reason": null,
       "note": "део улице Благоја Костића,Војводе Степе.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "429b4ec7c833",
@@ -107,7 +39,7 @@
       ],
       "reason": null,
       "note": "Пресечки Поток.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "f24ca57f7eb7",
@@ -124,15 +56,10 @@
       ],
       "reason": null,
       "note": "део улице Војводе Мишића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -276,6 +203,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 4,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]

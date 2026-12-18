@@ -7,26 +7,6 @@
   },
   "outages": [
     {
-      "id": "b2844e53450c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Чачак",
-      "time": {
-        "start": "08:30",
-        "end": "09:00"
-      },
-      "streets": [
-        "Заблаћу",
-        "Кукићима",
-        "Мршинцима",
-        "Горичанима и Качулицама."
-      ],
-      "reason": null,
-      "note": "Заблаћу,Кукићима,Мршинцима,Горичанима и Качулицама.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b1a102f94857",
       "utility": "electricity",
       "kind": "planned",
@@ -41,15 +21,10 @@
       ],
       "reason": null,
       "note": "Део индустријске зоне који се напаја са ТС Спонит.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -192,6 +167,11 @@
     },
     {
       "date": "2026-12-17",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
       "electricityOutages": 1,
       "waterOutages": 0
     }

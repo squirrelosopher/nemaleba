@@ -7,29 +7,58 @@
   },
   "outages": [
     {
-      "id": "58fd9b63370f",
+      "id": "4eb08a9bd294",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
+      "areaLabel": "Свилајнац",
+      "time": {
+        "start": "08:30",
+        "end": "17:00"
+      },
+      "streets": [
+        "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић."
+      ],
+      "reason": null,
+      "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "409759d67c12",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
       "areaLabel": "Свилајнац",
       "time": {
         "start": "09:00",
         "end": "16:00"
       },
       "streets": [
-        "Села Кушиљево и Витежево"
+        "Део села Тропоње"
       ],
       "reason": null,
-      "note": "Села Кушиљево и Витежево",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Део села Тропоње",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "d8ac50904346",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Свилајнац",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Део села Тропоње и Врлане"
+      ],
+      "reason": null,
+      "note": "Део села Тропоње и Врлане",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -173,6 +202,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

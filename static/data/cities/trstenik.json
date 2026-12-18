@@ -5,31 +5,8 @@
     "nameLatin": "Trstenik",
     "branchCyrillic": "Крушевац"
   },
-  "outages": [
-    {
-      "id": "d887d5f4ce8c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Трстеник",
-      "time": {
-        "start": "10:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Без ел.енергије биће потрошачи из насељеног места Оџаци који се напајају из ТС број 10 део према Чаирима"
-      ],
-      "reason": null,
-      "note": "Без ел.енергије биће потрошачи из насељеног места Оџаци који се напајају из ТС број 10 део према Чаирима",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

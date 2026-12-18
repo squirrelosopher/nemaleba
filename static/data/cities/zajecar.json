@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "a8e857d6d504",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Зајечар",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Хотел Салаш"
-      ],
-      "reason": null,
-      "note": "Хотел Салаш",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "e8cdd8fa4338",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Зајечар",
-      "time": {
-        "start": "09:30",
-        "end": "14:30"
-      },
-      "streets": [
-        "Део села Вражогрнац преко пруге"
-      ],
-      "reason": null,
-      "note": "Део села Вражогрнац преко пруге",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "ac43d6aeeded",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Село Шипиково",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "544412f312e9",
@@ -72,15 +38,10 @@
       ],
       "reason": null,
       "note": "Део села Грљан око Млина Костић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 2,
@@ -223,6 +184,11 @@
     },
     {
       "date": "2026-12-17",
+      "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
       "electricityOutages": 2,
       "waterOutages": 0
     }

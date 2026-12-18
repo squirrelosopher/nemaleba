@@ -5,65 +5,8 @@
     "nameLatin": "Inđija",
     "branchCyrillic": "Рума"
   },
-  "outages": [
-    {
-      "id": "3c10b9c9a593",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Инђија",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Инђија: Југ Богдана од бр.112/93 до краја улице; Младена Стојановића од бр.1/2 до ул.Николе Бурсаћа;"
-      ],
-      "reason": null,
-      "note": "Инђија: Југ Богдана од бр.112/93 до краја улице; Младена Стојановића од бр.1/2 до ул.Николе Бурсаћа;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "bb1f8882efe3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Инђија",
-      "time": {
-        "start": "10:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Инђија: Дунавска стамбене зграде 13-17."
-      ],
-      "reason": null,
-      "note": "Инђија: Дунавска стамбене зграде 13-17.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "ec6866295e26",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Инђија",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Инђија: ул.Митровданска; Стари део МУП-а;Зграде Јована у ул.Ј.Богдана"
-      ],
-      "reason": null,
-      "note": "Инђија: ул.Митровданска; Стари део МУП-а;Зграде Јована у ул.Ј.Богдана",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -207,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

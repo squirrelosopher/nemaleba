@@ -5,31 +5,8 @@
     "nameLatin": "Užice",
     "branchCyrillic": "Ужице"
   },
-  "outages": [
-    {
-      "id": "dd1bf85eaaa9",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Ужице",
-      "time": {
-        "start": "08:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Потрошачи са подручја Растове Косе, Мендиног Брда и Сарића Осоја и то улице: Браће Николић (део према Локви),Златарска,Алексе Шантића,Сарића Осоје,Олге Ђуровић(горњи део),Филипа Вишњића,Живка Топаловића,Четвртог пука (други део) и Петра Лековића (други део) ."
-      ],
-      "reason": null,
-      "note": "Потрошачи са подручја Растове Косе, Мендиног Брда и Сарића Осоја и то улице: Браће Николић (део према Локви),Златарска,Алексе Шантића,Сарића Осоје,Олге Ђуровић(горњи део),Филипа Вишњића,Живка Топаловића,Четвртог пука (други део) и Петра Лековића (други део) .",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-18",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-19",
       "electricityOutages": 1,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-18",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
