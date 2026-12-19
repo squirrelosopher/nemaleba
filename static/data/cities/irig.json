@@ -5,13 +5,26 @@
     "nameLatin": "Irig",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-19",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
+      "id": "d94ed07bd6f1",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Ириг",
+      "time": {
+        "start": "08:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "Врдник : ул.М.Стојадиновић; ул Железничка; ул.Раде Павловића; ул.В.Бачића"
+      ],
+      "reason": null,
+      "note": "Врдник : ул.М.Стојадиновић; ул Железничка; ул.Раде Павловића; ул.В.Бачића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

@@ -23,15 +23,69 @@
       ],
       "reason": null,
       "note": "Симино брдо, Филиповићи, Бања Бадања",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "cd43f4460dcb",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лозница",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Радинковача",
+        "Прљуша",
+        "Гај"
+      ],
+      "reason": null,
+      "note": "Радинковача, Прљуша, Гај",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "c947f75565c3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лозница",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Башчелуци",
+        "Рогоњин Споменик",
+        "Горња Плоча",
+        "Трњаци",
+        "Тршић (Матићи)",
+        "Воћњак (Гробље и Стара Школа)",
+        "Пасковац"
+      ],
+      "reason": null,
+      "note": "Башчелуци, Рогоњин Споменик, Горња Плоча, Трњаци, Тршић (Матићи), Воћњак (Гробље и Стара Школа), Пасковац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "6bbadeaa14fb",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лозница",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Гучево"
+      ],
+      "reason": null,
+      "note": "Гучево",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -174,6 +228,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

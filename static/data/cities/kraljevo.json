@@ -7,29 +7,68 @@
   },
   "outages": [
     {
-      "id": "2b7e1d095730",
+      "id": "eef1c7f03598",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "areaLabel": "Краљево",
       "time": {
-        "start": "08:00",
-        "end": "14:00"
+        "start": "08:30",
+        "end": "16:30"
       },
       "streets": [
-        "У Врби према Вранешима. У Пекчаници Врановац."
+        "Лопатница код школе",
+        "Станча",
+        "Пропљеница и Толишница."
       ],
       "reason": null,
-      "note": "У Врби према Вранешима. У Пекчаници Врановац.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Лопатница код школе, Станча, Пропљеница и Толишница.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "d8ae7f64f464",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "08:30",
+        "end": "09:00"
+      },
+      "streets": [
+        "Богутовачка бања",
+        "Богутовац",
+        "Пекчаница",
+        "Лопатница",
+        "Роћевићи-Милошевићи."
+      ],
+      "reason": null,
+      "note": "Богутовачка бања, Богутовац, Пекчаница, Лопатница, Роћевићи-Милошевићи.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "6975389633b2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "15:30",
+        "end": "16:30"
+      },
+      "streets": [
+        "Богутовачка бања",
+        "Богутовац",
+        "Пекчаница",
+        "Лопатница",
+        "Роћевићи-Милошевићи."
+      ],
+      "reason": null,
+      "note": "Богутовачка бања, Богутовац, Пекчаница, Лопатница, Роћевићи-Милошевићи.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 1,
@@ -173,6 +212,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "1478f8583234",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Земун",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Насеље БАТАЈНИЦА: КРАЉА РАДОСЛАВА : 165"
-      ],
-      "reason": null,
-      "note": "Насеље БАТАЈНИЦА: КРАЉА РАДОСЛАВА : 165,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "972823a3a66c",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "МИХАИЛА АВРАМОВИЋА: 28,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
       "id": "1e45fdfd8cac",
@@ -55,7 +38,7 @@
       ],
       "reason": null,
       "note": "Лајковац: насељено место Вировац-Ђурића крај.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "76a3ab2cb4a8",
@@ -72,7 +55,7 @@
       ],
       "reason": null,
       "note": "МАТИЦЕ СРПСКЕ: 69Ж-73Г,91И-101В, МИРИЈЕВСКИ ВЕНАЦ: 29, ШЕСНАЕСТОГ ОКТОБРА: 8,3-11, СИНГИДУНУМСКА: 1В, ТРИБАЛСКА: 2,6-6Б,30,34-36,1-19А,23-33, Насеље БЕОГРАД: МАТИЧАНСКА: 8-18А,7-21, МЕЗИЈСКА: 2А-2Б, ВИТИНСКА: 1, Насеље МИРИЈЕВО: ДОЛАЧКА: 6-6А,10-18,9-11,19-21,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "15a0f4cb0c80",
@@ -89,7 +72,7 @@
       ],
       "reason": null,
       "note": "Љиг: насејено место Кадина Лука засеок Мишковића брдо.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "f19f42bc9b57",
@@ -106,15 +89,129 @@
       ],
       "reason": null,
       "note": "Насеље МЛАДЕНОВАЦ (СЕЛО): ЈЕЛИЦЕ ОБРАДОВИЋ: 2-10,1, ПРОЛЕТЕРСКИХ БРИГАДА: 74-76,80-82,86,90-92,96-100,126-128А,134,138,142-150А,154-160,168-172,730,55-59,67-71,85-85,89-99,113,121А,127-129,137,169, СЕЛО МЛАДЕНОВАЦ: 3296,3, СЛАВКА МАНОЈЛОВИЋА: 84-94,98-100,104-106, СТРАХИЊЕ НОВАКОВИЋА-БАНА: 7, ВАРОВНИЧКА: 2,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "e78f4367fe75",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "КАПЕТАНА М.ЖУЊИЋА: 5,9,13,17-17,21"
+      ],
+      "reason": null,
+      "note": "КАПЕТАНА М.ЖУЊИЋА: 5,9,13,17-17,21,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "6adeb05b3918",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Лајковац: насеље Радљево,Стубленица,Шарбане,Бргуле,Лисо поље."
+      ],
+      "reason": null,
+      "note": "Лајковац: насеље Радљево,Стубленица,Шарбане,Бргуле,Лисо поље.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "f09a0e6675ff",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50"
+      ],
+      "reason": null,
+      "note": "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "1cdaf2b3fa02",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "ГЕНЕРАЛА ЖДАНОВА: 12"
+      ],
+      "reason": null,
+      "note": "ГЕНЕРАЛА ЖДАНОВА: 12,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "82182d238e88",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље Јунковац засеок код Дома."
+      ],
+      "reason": null,
+      "note": "Насеље Јунковац засеок код Дома.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "f15a11e495ae",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "ПАНЧЕВАЧКИ ПУТ: 200, Насеље БГ-КРЊАЧА: ДУНАВСКИХ АЛАСА: 5-77,83-93,97-103, ГРАДАШНИЧКА: ББ,40-78,82-98,102-122, Насеље Крњача: ПАНЧЕВАЧКИ ПУТ: 152А-176,180Ф-182Н,200-200Б"
+      ],
+      "reason": null,
+      "note": "ПАНЧЕВАЧКИ ПУТ: 200, Насеље БГ-КРЊАЧА: ДУНАВСКИХ АЛАСА: 5-77,83-93,97-103, ГРАДАШНИЧКА: ББ,40-78,82-98,102-122, Насеље Крњача: ПАНЧЕВАЧКИ ПУТ: 152А-176,180Ф-182Н,200-200Б,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "8c3a357bd69b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "10:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Лајковац: насељено место Лисо поље,Бргуле, Радљево засеоци( Економија и Шимнатица)."
+      ],
+      "reason": null,
+      "note": "Лајковац: насељено место Лисо поље,Бргуле, Радљево засеоци( Економија и Шимнатица).",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 10,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 4,
@@ -258,6 +355,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

@@ -5,13 +5,26 @@
     "nameLatin": "Novi Kneževac",
     "branchCyrillic": "Суботица"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-19",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
+      "id": "44523cafafbb",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Нови Кнежевац",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Нови Кнежевац: Златан Врх, Карађорђева (од Златног Врха према Центру), Транспорт."
+      ],
+      "reason": null,
+      "note": "Нови Кнежевац: Златан Врх, Карађорђева (од Златног Врха према Центру), Транспорт.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-20",
       "electricityOutages": 1,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

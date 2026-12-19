@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "3797c068c6e1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Врњачка Бања",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Потрошачи који се напајају из ТС Сунчани брег тј. делови Ужичке улице",
-        "Павла Мутавџића и делови улице Маре Јаковљевић око зграда Сунчани брег."
-      ],
-      "reason": null,
-      "note": "Потрошачи који се напајају из ТС Сунчани брег тј. делови Ужичке улице,Павла Мутавџића и делови улице Маре Јаковљевић око зграда Сунчани брег.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "eb0e68c9ab93",
       "utility": "electricity",
       "kind": "planned",
@@ -40,15 +22,27 @@
       ],
       "reason": null,
       "note": "Део насеља Гоч око старе школе , према Јефтићима и игралишту",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "20e112d4f60c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Врњачка Бања",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Делови насеља Врњци испод школе око Дреашковића и Степића"
+      ],
+      "reason": null,
+      "note": "Делови насеља Врњци испод школе око Дреашковића и Степића",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 1,
@@ -192,6 +186,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

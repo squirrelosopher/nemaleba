@@ -36,15 +36,27 @@
       ],
       "reason": null,
       "note": "Моравска - код сточне пијаце",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "3a6b41796cca",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Пожаревац",
+      "time": {
+        "start": "08:30",
+        "end": "12:00"
+      },
+      "streets": [
+        "Део Пругова према Содолу"
+      ],
+      "reason": null,
+      "note": "Део Пругова према Содолу",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 1,
@@ -187,6 +199,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

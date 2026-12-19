@@ -5,13 +5,70 @@
     "nameLatin": "Mali Zvornik",
     "branchCyrillic": "Лозница"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-19",
-      "electricityOutages": 0,
-      "waterOutages": 0
+      "id": "7f4608e93652",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Мали Зворник",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Цулине Дом",
+        "Цулине Острво",
+        "Ада",
+        "Вуковије и Цулине Табла"
+      ],
+      "reason": null,
+      "note": "Цулине Дом, Цулине Острво, Ада, Вуковије и Цулине Табла",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     },
+    {
+      "id": "88ca19ca1229",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Мали Зворник",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Сакар",
+        "Доња Трешњица",
+        "Будишић",
+        "Амајић",
+        "Читлук"
+      ],
+      "reason": null,
+      "note": "Сакар, Доња Трешњица, Будишић, Амајић,Читлук",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "f8312487c3ac",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Мали Зворник",
+      "time": {
+        "start": "12:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Доња Борина",
+        "Брасина",
+        "Радаљ",
+        "насеље Жеграп"
+      ],
+      "reason": null,
+      "note": "Доња Борина, Брасина, Радаљ, насеље Жеграп",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -154,6 +211,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

@@ -21,15 +21,44 @@
       ],
       "reason": null,
       "note": "МАТИЦЕ СРПСКЕ: 69Ж-73Г,91И-101В, МИРИЈЕВСКИ ВЕНАЦ: 29, ШЕСНАЕСТОГ ОКТОБРА: 8,3-11, СИНГИДУНУМСКА: 1В, ТРИБАЛСКА: 2,6-6Б,30,34-36,1-19А,23-33, Насеље БЕОГРАД: МАТИЧАНСКА: 8-18А,7-21, МЕЗИЈСКА: 2А-2Б, ВИТИНСКА: 1, Насеље МИРИЈЕВО: ДОЛАЧКА: 6-6А,10-18,9-11,19-21,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "e78f4367fe75",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "КАПЕТАНА М.ЖУЊИЋА: 5,9,13,17-17,21"
+      ],
+      "reason": null,
+      "note": "КАПЕТАНА М.ЖУЊИЋА: 5,9,13,17-17,21,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "f09a0e6675ff",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50"
+      ],
+      "reason": null,
+      "note": "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -172,6 +201,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }

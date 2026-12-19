@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "965f1810c0bc",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "09:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб."
-      ],
-      "reason": null,
-      "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "a3e1695a5032",
       "utility": "electricity",
       "kind": "planned",
@@ -38,15 +21,95 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "4dda81ac1b2e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121\r\n\"Сремска Митровица: Ул. Мирна\r\nУл. Небојше Малетића од бр. 1-9 и 2-14\r\nУл. Вељка Петровића од бр. 15-37 и 2-14\r\nУл. Јосифа Рајачића бр. 7\""
+      ],
+      "reason": null,
+      "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121\r\n\"Сремска Митровица: Ул. Мирна\r\nУл. Небојше Малетића од бр. 1-9 и 2-14\r\nУл. Вељка Петровића од бр. 15-37 и 2-14\r\nУл. Јосифа Рајачића бр. 7\"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "958accfd2f0c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "09:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121"
+      ],
+      "reason": null,
+      "note": "Сремска Митровица: Ул. Петра Прерадовића од бр. 69-121",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "5812cc95f1c8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "10:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "\"Сремска Митровица: Ул. Петра Прерадовића од бр. 1-39 и 6-32\r\nУл. А. Чарнојевића бр. 47\""
+      ],
+      "reason": null,
+      "note": "\"Сремска Митровица: Ул. Петра Прерадовића од бр. 1-39 и 6-32\r\nУл. А. Чарнојевића бр. 47\"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "326b7c9910b8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "12:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Сремска Митровица: Ул. Радиначки пут 197-201, 200-206, 231, 237 и бб"
+      ],
+      "reason": null,
+      "note": "Сремска Митровица: Ул. Радиначки пут 197-201, 200-206, 231, 237 и бб",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "c12a3d0330f5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сремска Митровица",
+      "time": {
+        "start": "13:30",
+        "end": "14:30"
+      },
+      "streets": [
+        "\"Сремска Митровица: Ул. Жртава фашизма од бр. 55-81 и 78-108а\r\nУл. Гајева бр. 1\r\nУл. Гаврила Принципа бр. 1д\r\nУл. Симеона Пишчевића бр. 12\r\nУл. Милоша Обилића бр. 100\""
+      ],
+      "reason": null,
+      "note": "\"Сремска Митровица: Ул. Жртава фашизма од бр. 55-81 и 78-108а\r\nУл. Гајева бр. 1\r\nУл. Гаврила Принципа бр. 1д\r\nУл. Симеона Пишчевића бр. 12\r\nУл. Милоша Обилића бр. 100\"",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 6,
@@ -190,6 +253,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

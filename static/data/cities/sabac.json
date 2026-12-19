@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "85954ce5bf31",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Шабац",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈЕ УЛ. МАНАСТИРСКА У РАДОВАШНИЦИ"
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈЕ УЛ. МАНАСТИРСКА У РАДОВАШНИЦИ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "8a491679ba16",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "d20e5783a58a",
@@ -56,15 +39,79 @@
       ],
       "reason": null,
       "note": "Прњавор, Рибари и Петловача",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "f240d9258845",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "БЕЗ НАПОНА ОСТАЈУ купци у ул.АРЧИБАЛДА РАЈСА и ШУМАДИЈСКЕ ДИВИЗИЈЕ"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА ОСТАЈУ купци у ул.АРЧИБАЛДА РАЈСА и ШУМАДИЈСКЕ ДИВИЗИЈЕ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "1e6a3da913aa",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "streets": [
+        "БЕЗ НАПОНА У ТАБАНОВИЋУ У УЛ. КРАЉА ПЕТРА ПРВОГ ОД ПРЕДМЕТНЕ ТС ДО УЛ. КАРАЂОРЂЕВЕ"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА У ТАБАНОВИЋУ У УЛ. КРАЉА ПЕТРА ПРВОГ ОД ПРЕДМЕТНЕ ТС ДО УЛ. КАРАЂОРЂЕВЕ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "ff920106f0c4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "22d38caf8d2b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:30",
+        "end": "11:00"
+      },
+      "streets": [
+        "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.ЈАЛАЧКА (до Д.Марковића)",
+        "Први део ул. Вилијема Шекспира и Први део ул. Ђуре Пуцара (до Тимочка)ул.Јалачка (Д.Марковића)"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.ЈАЛАЧКА (до Д.Марковића) , Први део ул. Вилијема Шекспира и Први део ул. Ђуре Пуцара (до Тимочка)ул.Јалачка (Д.Марковића)",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 2,
@@ -208,6 +255,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

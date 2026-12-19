@@ -5,51 +5,8 @@
     "nameLatin": "Lučani",
     "branchCyrillic": "Чачак"
   },
-  "outages": [
-    {
-      "id": "3fa4ae19fe5a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Лучани",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Део села Каона - засеок Пајовићи",
-        "Стојковићи и део села Горњи Дубац - Ливаде."
-      ],
-      "reason": null,
-      "note": "Део села Каона - засеок Пајовићи, Стојковићи и део села Горњи Дубац - Ливаде.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "652e6de067a1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-18",
-      "areaLabel": "Лучани",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Ливаде",
-        "Пајовићи",
-        "Стојковићи"
-      ],
-      "reason": null,
-      "note": "Ливаде,Пајовићи,Стојковићи",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -193,6 +150,11 @@
     {
       "date": "2026-12-18",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

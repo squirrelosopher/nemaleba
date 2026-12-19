@@ -21,15 +21,27 @@
       ],
       "reason": null,
       "note": "Српски Милетић: Црнотравска, Јоргованска",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "8695b8b589fc",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Оџаци",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Оџаци, улице: Кнез Михајлова 13-25 и 8-22, Сомборска 27-29 И 18-20, Жељезничка 18-26"
+      ],
+      "reason": null,
+      "note": "Оџаци, улице: Кнез Михајлова 13-25 и 8-22, Сомборска 27-29 И 18-20, Жељезничка 18-26",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-20",
       "electricityOutages": 0,
@@ -172,6 +184,11 @@
     },
     {
       "date": "2026-12-18",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-19",
       "electricityOutages": 0,
       "waterOutages": 0
     }
