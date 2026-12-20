@@ -7,6 +7,142 @@
   },
   "outages": [
     {
+      "id": "020d1e38008d",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Каћ",
+      "time": {
+        "start": null,
+        "end": "12:00"
+      },
+      "streets": [
+        "Улица Светозара Милетића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Светозара Милетића у Каћу.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-14-12-2026/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "725b8874695b",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Новим Лединцима",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Липарије 1 и 2"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Липарије 1 и 2 у Новим Лединцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-14-12-2026/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "1c828a24e0b1",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица Мише Димитријевића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Мише Димитријевића.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "a3b933c4e77f",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Сремским Карловцима",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Улица браће Анђелић и околне улице"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица браће Анђелић и околне улице у Сремским Карловцима.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "fc53ea41f920",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "18:00"
+      },
+      "streets": [
+        "улице Владике Ћирића и Бранислава Бороте"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 18 сати бити улице Владике Ћирића и Бранислава Бороте.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-16-12-2026/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "511ed63ed55e",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Павла Папа"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Павла Папа.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-17-12-2026/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "62f7bb962749",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "18:00"
+      },
+      "streets": [
+        "улице Бранислава Бороте, Владике Ћирића и Булевар Слободана Јовановића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 18 сати бити улице Бранислава Бороте, Владике Ћирића и Булевар Слободана Јовановића.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-17-12-2026/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "f48d12cce8dc",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "12:00"
+      },
+      "streets": [
+        "Улица Ђорђа Сервицког бр"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Ђорђа Сервицког бр.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-18-12-2026/",
+      "date": "2026-12-18"
+    },
+    {
       "id": "1154a7e4282a",
       "utility": "electricity",
       "kind": "planned",
@@ -277,11 +413,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-21",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-22",
       "electricityOutages": 2,
       "waterOutages": 0
@@ -424,6 +555,11 @@
     {
       "date": "2026-12-20",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-21",
+      "electricityOutages": 6,
       "waterOutages": 0
     }
   ]
