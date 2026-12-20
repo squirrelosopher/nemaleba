@@ -7,30 +7,6 @@
   },
   "outages": [
     {
-      "id": "f31ba3eb346d",
-      "utility": "water",
-      "kind": "planned",
-      "sourceUrl": "https://jkpvik-kg.com/najava-za-iskljucenje-vode-12-12-2026/",
-      "areaLabel": "Крагујевац",
-      "time": {
-        "start": "10:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Таковској",
-        "Скопљанској",
-        "Дрварској",
-        "Мирослава Антића",
-        "део Булевар Краљице Марије од Лазе Маринковића до Даничићеве",
-        "Лазе Маринковића",
-        "Драгољуба Божовића",
-        "Војводе Глигора"
-      ],
-      "reason": null,
-      "note": "Најава за искључење воде 12.12.2026. \n Због неопходних радова на магистралном цевоводу дн 400 мм у Лазе Маринковића у суботу 12.12.2026. године у временском периоду од 10:00 до 19:00 сати без воде ће остати потрошачи у следећим улицама: Таковској, Скопљанској, Дрварској, Мирослава Антића, део Булевар Краљице Марије од Лазе Маринковића до Даничићеве, Лазе Маринковића, Драгољуба Божовића и Војводе Глигора. \n Приликом пуштања воде може доћи до благог замућења па је потребно воду испустити док се не избистри. \n Моле се потрошачи да обезбеде воду за неопходне потребе.",
-      "date": "2026-12-12"
-    },
-    {
       "id": "7590960323d3",
       "utility": "water",
       "kind": "emergency",
@@ -923,7 +899,7 @@
       ],
       "reason": null,
       "note": "Банијских бригада, Бранка Миљковића, Далматинских бригада, Иве Андрића, Херцеговачких и Крајишких бригада, Поскурички пут, Симе Матавуља, Војвођанских бригада, Бихорска, Горњомилановачка, Мајевичка, Македонских бригада, Валентина Водника, Вршачка",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "3c5f217d01b8",
@@ -944,7 +920,7 @@
       ],
       "reason": null,
       "note": "Бозман, Јовановац - Аксићи, Гај, Кула, Игралиште",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "c5edbaf5c278",
@@ -963,7 +939,7 @@
       ],
       "reason": null,
       "note": "Грошница - Средња и Горња мала, Водојажа, Трешњевак",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "99ac84371d68",
@@ -981,15 +957,10 @@
       ],
       "reason": null,
       "note": "Корман, Горње Комарице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-20",
-      "electricityOutages": 1,
-      "waterOutages": 9
-    },
     {
       "date": "2026-11-21",
       "electricityOutages": 0,
@@ -1132,6 +1103,11 @@
     },
     {
       "date": "2026-12-19",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-20",
       "electricityOutages": 0,
       "waterOutages": 0
     }

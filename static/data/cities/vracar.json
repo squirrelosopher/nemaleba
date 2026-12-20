@@ -5,13 +5,26 @@
     "nameLatin": "Vračar",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-20",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
+      "id": "55faae5a5626",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "ГРУЖАНСКА: 16-18,8-10,12,20,24-36,11-27, ТОДОРА ОД СТАЛАЋА: 6-8,14-16, ЖИЧКА: 18-34"
+      ],
+      "reason": null,
+      "note": "ГРУЖАНСКА: 16-18,8-10,12,20,24-36,11-27, ТОДОРА ОД СТАЛАЋА: 6-8,14-16, ЖИЧКА: 18-34,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-21",
       "electricityOutages": 0,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-19",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-20",
       "electricityOutages": 0,
       "waterOutages": 0
     }
