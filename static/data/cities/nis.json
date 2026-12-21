@@ -750,6 +750,24 @@
       "date": "2026-12-20"
     },
     {
+      "id": "ede09e4b316c",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Поповац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Исидора Бајића"
+      ],
+      "reason": null,
+      "note": "ПРЕКИД САОБРАЋАЈА У СЕЛУ ПОПОВАЦ астављају се радови на канализационој мрежи и због истих се обуставља саобраћај у улици Исидора Бајића. Радови се одвијају током недеље и због тога остаје обавештење о прекиду саобраћаја свакога дана од 8 до 15 часова на поменутој локацији",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
       "id": "a6764c7bee96",
       "utility": "electricity",
       "kind": "planned",
@@ -764,7 +782,7 @@
       ],
       "reason": null,
       "note": "део улице Војводе Танкосића 1. Прилаз;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "9751c0be0ab7",
@@ -781,7 +799,7 @@
       ],
       "reason": null,
       "note": "део Паси Пољане;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "3337d226017c",
@@ -798,7 +816,117 @@
       ],
       "reason": null,
       "note": "део Медошевца;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "88f4f85c0236",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Бранко Бјеговић",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Исидоре Секулић"
+      ],
+      "reason": null,
+      "note": "ИНТЕРВЕНЦИЈА У НАСЕЉУ БРАНКО БЈЕГОВИЋ ода на површини, нужан је ископ у улици Исидоре Секулић, код броја 21. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у улици Исидоре Секулић и могућ прекид у околним улицама",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
+      "id": "12c730c486df",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Горње Међурово",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Душана Јовановића бб"
+      ],
+      "reason": null,
+      "note": "РАДОВИ НА МРЕЖИ У СЕЛУ ГОРЊЕ МЕЂУРОВО ода на површини, нужан је ископ у улици Душана Јовановића бб. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у улици Душана Јовановића али је могућ прекид и на простору села Горње и Доње Међурово",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
+      "id": "2dd9b8b59d34",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Доње Међурово",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ИНТЕРВЕНЦИЈА У СЕЛУ ДОЊЕ МЕЂУРОВО след хаварије потребан је ископ у Моравској улици, код броја 24. Због поправке прикључне везе биће у прекиду водоснабдевање до 15 часова у Моравској улици, али због радова у Горњем Међурову могућ је прекид и у селу Доње Међурово",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
+      "id": "da6f5f8246d2",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ПОПРАВКА КВАРА У ЧАИРУ след хаварија потребан је ископ у Зетској улици, код броја 41. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у делу Зетске улице, на простору између улица Војислава Илића и Љубе Дидића",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
+      "id": "1b3b493f57ed",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Горњоматејевачка 3А",
+        "Билећка 17",
+        "27",
+        "Бистричка 17",
+        "Бубањски хероји 56б",
+        "Васе Смајевића 8",
+        "Књажевачка 130",
+        "Даворина Јенка 3",
+        "Малојастребачка 7",
+        "Радоша Јованића Сеље 25",
+        "Мокрањчева 29",
+        "Николе Узуновића 94А",
+        "Гаврила Приципа 7",
+        "11",
+        "Габровачка 16",
+        "Бабичког Одреда бб",
+        "Оскара Давича 2",
+        "Чемерничка бб",
+        "у селу Доња Врежина – Преспанска 5",
+        "Милеве Марић 11 као",
+        "у насељу Горња Врежина – Подпуковника Благоја Радовића 4",
+        "Драгослава Аврамовића бб",
+        "Иверичка 30б",
+        "Светог Ђорђа бб",
+        "Благоје Радића 4а"
+      ],
+      "reason": null,
+      "note": "ПОПРАВКЕ КВАРОВА НА ПРВИМ ВЕНТИЛИМА оком дана обављаће се радови на поправкама првих вентила у улицама Горњоматејевачка 3А, Билећка 17 и 27, Бистричка 17, Бубањски хероји 56б, Васе Смајевића 8, Књажевачка 130, Даворина Јенка 3, Малојастребачка 7, Радоша Јованића Сеље 25, Мокрањчева 29, Николе Узуновића 94А, Гаврила Приципа 7,9 и 11, Габровачка 16, Бабичког Одреда бб, Оскара Давича 2, Чемерничка бб, у селу Доња Врежина – Преспанска 5 и Милеве Марић 11 као и у насељу Горња Врежина – Подпуковника Благоја Радовића 4, Драгослава Аврамовића бб, Иверичка 30б, Светог Ђорђа бб и Благоје Радића 4а. Због интервенција могућ је прекид водоснабдевања на поменутим локацијама до 15 часова.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-310/",
+      "date": "2026-12-21",
+      "dateNotStated": true
     }
   ],
   "history": [
@@ -950,7 +1078,7 @@
     {
       "date": "2026-12-21",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 6
     }
   ]
 }
