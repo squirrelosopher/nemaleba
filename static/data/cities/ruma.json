@@ -39,6 +39,36 @@
       "reason": null,
       "note": "Грабовци : ул.Кнеза Иве од Семберије;",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "209bfaf9e741",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Врдник",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Тренутно je без водоснабдевања део потрошача у Врднику, због радова на санацији цевовода Ø150 код пијаце у насељу. Успостављање нормалног водоснабдевања очекује се око 16.00 часова.",
+      "sourceUrl": "https://www.vodovod-ruma.co.rs/obavestenja/obavestenje-vrdnik-72/",
+      "date": "2026-12-21",
+      "dateNotStated": true
+    },
+    {
+      "id": "1c085cb43b8c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Рума",
+      "time": {
+        "start": "08:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "Никинци: В.Караџића; В.Мишића;"
+      ],
+      "reason": null,
+      "note": "Никинци: В.Караџића; В.Мишића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -190,7 +220,7 @@
     {
       "date": "2026-12-21",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

@@ -7,6 +7,27 @@
   },
   "outages": [
     {
+      "id": "d8ae7f64f464",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "08:30",
+        "end": "09:00"
+      },
+      "streets": [
+        "Богутовачка бања",
+        "Богутовац",
+        "Пекчаница",
+        "Лопатница",
+        "Роћевићи-Милошевићи."
+      ],
+      "reason": null,
+      "note": "Богутовачка бања, Богутовац, Пекчаница, Лопатница, Роћевићи-Милошевићи.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "eef1c7f03598",
       "utility": "electricity",
       "kind": "planned",
@@ -26,24 +47,54 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "d8ae7f64f464",
+      "id": "93da35d96128",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-22",
       "areaLabel": "Краљево",
       "time": {
-        "start": "08:30",
-        "end": "09:00"
+        "start": "09:00",
+        "end": "16:00"
       },
       "streets": [
-        "Богутовачка бања",
-        "Богутовац",
-        "Пекчаница",
-        "Лопатница",
-        "Роћевићи-Милошевићи."
+        "Потрошачи са трафостанице Цветке 1 (око Дома)."
       ],
       "reason": null,
-      "note": "Богутовачка бања, Богутовац, Пекчаница, Лопатница, Роћевићи-Милошевићи.",
+      "note": "Потрошачи са трафостанице Цветке 1 (око Дома).",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "c1a9c39de045",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "У Бреснику."
+      ],
+      "reason": null,
+      "note": "У Бреснику.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "9936c38d4d21",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "11:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "У Јарчујаку Јеротијевићи."
+      ],
+      "reason": null,
+      "note": "У Јарчујаку Јеротијевићи.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
@@ -66,6 +117,58 @@
       "reason": null,
       "note": "Богутовачка бања, Богутовац, Пекчаница, Лопатница, Роћевићи-Милошевићи.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "5fb4b93a36b3",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Жичка река."
+      ],
+      "reason": null,
+      "note": "Жичка река.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "a415ab86135e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "12:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "У Ковачима десна страна Ковачког потока према Јефтовићима."
+      ],
+      "reason": null,
+      "note": "У Ковачима десна страна Ковачког потока према Јефтовићима.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "5166e1682113",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Краљево",
+      "time": {
+        "start": "09:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "У Грдици око Пекаре и од центра Грдице према Амиги",
+        "Радијатору и према Адранима."
+      ],
+      "reason": null,
+      "note": "У Грдици око Пекаре и од центра Грдице према Амиги, Радијатору и према Адранима.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

@@ -109,23 +109,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "f09a0e6675ff",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Звездара",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50"
-      ],
-      "reason": null,
-      "note": "ХЕРОЈА ГОРАНА ОСТОЈИЋА: 6-10А,14,18,21-23,35-37, МАТИЦЕ СРПСКЕ: 59-65Г, МИРИЈЕВСКИ ВЕНАЦ: 43-49,44-46,35-37,43-49, ВЛАДАНА ДЕСНИЦЕ: 102-102А,108-110, Насеље БЕОГРАД: ЛОШИЊСКА ДОЊА: 50,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
-    },
-    {
       "id": "1cdaf2b3fa02",
       "utility": "electricity",
       "kind": "planned",
@@ -296,6 +279,74 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
+      "id": "b5fabd3bd513",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Насеље Стара Очага-према бензинској пумпи."
+      ],
+      "reason": null,
+      "note": "Насеље Стара Очага-према бензинској пумпи.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "7b9194155031",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "БУЛ КРАЉ.АЛЕКСАНДРА: 92,98-122, ГОЛСВОРДИЈЕВА: 29,33-33,37, ХАЏИ-ЂЕРИНА: 10-14,22-22,11-21,29-33, МЛАТИШУМИНА: 6А, МОЛЕРОВА: 86-88, ТРНСКА: 32,21"
+      ],
+      "reason": null,
+      "note": "БУЛ КРАЉ.АЛЕКСАНДРА: 92,98-122, ГОЛСВОРДИЈЕВА: 29,33-33,37, ХАЏИ-ЂЕРИНА: 10-14,22-22,11-21,29-33, МЛАТИШУМИНА: 6А, МОЛЕРОВА: 86-88, ТРНСКА: 32,21,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "157d10f92e36",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "КРУНСКА: 61-63Ф/8"
+      ],
+      "reason": null,
+      "note": "КРУНСКА: 61-63Ф/8,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "89bf05a48e86",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље Барошевац засеок Страна."
+      ],
+      "reason": null,
+      "note": "Насеље Барошевац засеок Страна.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
       "id": "a926f8b98aec",
       "utility": "electricity",
       "kind": "planned",
@@ -310,6 +361,23 @@
       ],
       "reason": null,
       "note": "Насеље ШЕПШИН: МЛИНСКА: 22, ШЕПШИН: 9,109,115,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "0e45d0f40a6a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б"
+      ],
+      "reason": null,
+      "note": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],

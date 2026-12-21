@@ -5,7 +5,25 @@
     "nameLatin": "Knjaževac",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "2c0c5e6ac69e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-21",
+      "areaLabel": "Књажевац",
+      "time": {
+        "start": "09:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "Минићево"
+      ],
+      "reason": null,
+      "note": "Минићево",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",
@@ -154,7 +172,7 @@
     },
     {
       "date": "2026-12-21",
-      "electricityOutages": 0,
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

@@ -246,6 +246,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "b07aece5a1ef",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "17:00"
+      },
+      "streets": [
+        "Ковиљска улица"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Ковиљска улица.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
+      "date": "2026-12-21"
+    },
+    {
       "id": "7bc19cbbdc34",
       "utility": "water",
       "kind": "emergency",
@@ -475,6 +492,108 @@
       "reason": null,
       "note": "Лединци ; Фрушкогорска",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "12f6a9f4afc4",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "streets": [
+        "Нови Сад: Дунавска 24, Војводе Путника 1, МУЗЕЈИ, КОМАНДА ГАРНИЗОНА, ДУНАВСКИ ПАРК, АРХИВ ВОЈВОДИНЕ, ЛУКА ДУНАВ, СЛОБОДНО СТОЈЕЋИ ОРМАНИ НА БЕОГРАДСКОМ КЕЈУ, РЕЧНА ПОЛИЦИЈА"
+      ],
+      "reason": null,
+      "note": "Нови Сад: Дунавска 24, Војводе Путника 1, МУЗЕЈИ, КОМАНДА ГАРНИЗОНА, ДУНАВСКИ ПАРК, АРХИВ ВОЈВОДИНЕ, ЛУКА ДУНАВ, СЛОБОДНО СТОЈЕЋИ ОРМАНИ НА БЕОГРАДСКОМ КЕЈУ, РЕЧНА ПОЛИЦИЈА",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "71e61a9d9238",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "Кисач: Војвођанска 1 – 9, 2 - 8, Шафарикова, ЦРПНА СТАНИЦА."
+      ],
+      "reason": null,
+      "note": "Кисач: Војвођанска 1 – 9, 2 - 8, Шафарикова, ЦРПНА СТАНИЦА.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "5fd9c06d7763",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "10:15",
+        "end": "11:15"
+      },
+      "streets": [
+        "Нови Сад: Петра Драпшина 1 – 23, 8 – 24, Трг Младенаца 2 – 10, 1 – 7, Железничка 1, 3, Народних хероја 5-7, Поштанска 5, СИНАГОГА, , ЕКОНОМСКА ШКОЛА, НЛБ БАНКА"
+      ],
+      "reason": null,
+      "note": "Нови Сад: Петра Драпшина 1 – 23, 8 – 24, Трг Младенаца 2 – 10, 1 – 7, Железничка 1, 3, Народних хероја 5-7, Поштанска 5, СИНАГОГА, , ЕКОНОМСКА ШКОЛА, НЛБ БАНКА",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "1e34c254dfc9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "12:15",
+        "end": "13:15"
+      },
+      "streets": [
+        "Нови Сад: Прешернова, Хероја Пинкија 91"
+      ],
+      "reason": null,
+      "note": "Нови Сад: Прешернова, Хероја Пинкија 91",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "d5a08f8cc06f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:30",
+        "end": "09:30"
+      },
+      "streets": [
+        "Нови Сад: Булевар Особођења бр. 109 – 113."
+      ],
+      "reason": null,
+      "note": "Нови Сад: Булевар Особођења бр. 109 – 113.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "78e8b34300c9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Нови Сад: Косте Миросављевића 2 – 14, Земунска 1 – 9, Димитрија Бугарског 14 А."
+      ],
+      "reason": null,
+      "note": "Нови Сад: Косте Миросављевића 2 – 14, Земунска 1 – 9, Димитрија Бугарског 14 А.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -626,7 +745,7 @@
     {
       "date": "2026-12-21",
       "electricityOutages": 6,
-      "waterOutages": 3
+      "waterOutages": 4
     }
   ]
 }

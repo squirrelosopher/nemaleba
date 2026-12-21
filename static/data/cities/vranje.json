@@ -53,6 +53,43 @@
       "note": "Због оштећења на водоводној мрежи у улици Краља Петра Првог Ослободиоца, (Врањска Бања) без воде биће потрошачи те улице и околне , до завршетка радова.",
       "sourceUrl": "https://vodovodvranje.rs/17-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
       "date": "2026-12-17"
+    },
+    {
+      "id": "f00e028a3a3f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Врање",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Југ Богданова",
+        "Станоја Главаша",
+        "Моше Пијаде",
+        "Ф.Филиповића"
+      ],
+      "reason": null,
+      "note": "Југ Богданова, Станоја Главаша, Моше Пијаде, Ф.Филиповића",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "de9e1f476461",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Врање",
+      "time": {
+        "start": "10:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Део Пролетерских бригада (зграде)"
+      ],
+      "reason": null,
+      "note": "Део Пролетерских бригада (зграде)",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [

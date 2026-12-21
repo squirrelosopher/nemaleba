@@ -5,7 +5,93 @@
     "nameLatin": "Kuršumlija",
     "branchCyrillic": "Прокупље"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "d9dd05d01317",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Куршумлија",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Дединац"
+      ],
+      "reason": null,
+      "note": "Дединац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "f18b746ad23b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Куршумлија",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Дединац"
+      ],
+      "reason": null,
+      "note": "Дединац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "d90fa13fd133",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Куршумлија",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Дединац"
+      ],
+      "reason": null,
+      "note": "Дединац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "b3adb02cbde6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Куршумлија",
+      "time": {
+        "start": "10:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Штава"
+      ],
+      "reason": null,
+      "note": "Штава",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "2a77b3252c2f",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Куршумлија",
+      "time": {
+        "start": "12:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Сеоце"
+      ],
+      "reason": null,
+      "note": "Сеоце",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

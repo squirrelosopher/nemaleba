@@ -5,7 +5,59 @@
     "nameLatin": "Šid",
     "branchCyrillic": "Сремска Митровица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "fe2fa6bc163a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Шид",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Адашевци: Светосавска 67А-105, 64-94А, 108 и бб, Светог Николе бб."
+      ],
+      "reason": null,
+      "note": "Адашевци: Светосавска 67А-105, 64-94А, 108 и бб, Светог Николе бб.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "fd2fdf09f230",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Шид",
+      "time": {
+        "start": "10:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "Шид: Максима Горког 3-53, 2-54 и бб, Јована Дучића 21-23 и бб."
+      ],
+      "reason": null,
+      "note": "Шид: Максима Горког 3-53, 2-54 и бб, Јована Дучића 21-23 и бб.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "6dfaa8ca70fe",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Шид",
+      "time": {
+        "start": "12:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Шид: Цара Душана 77-123, 58, 72 и бб."
+      ],
+      "reason": null,
+      "note": "Шид: Цара Душана 77-123, 58, 72 и бб.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

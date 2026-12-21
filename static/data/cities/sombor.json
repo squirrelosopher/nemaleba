@@ -5,7 +5,25 @@
     "nameLatin": "Sombor",
     "branchCyrillic": "Сомбор"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "6c1e6c9a2951",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Сомбор",
+      "time": {
+        "start": "12:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Сомбор, улице: Краља Петра И. 7-9, Читаоничка 2"
+      ],
+      "reason": null,
+      "note": "Сомбор, улице: Краља Петра И. 7-9, Читаоничка 2",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

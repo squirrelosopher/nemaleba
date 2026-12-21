@@ -5,7 +5,25 @@
     "nameLatin": "Sokobanja",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "f72d285fd577",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Сокобања",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Села: Чиитлук, Милушинац, Сесалац, Богдинац, Врело, Левовик и Церовица"
+      ],
+      "reason": null,
+      "note": "Села: Чиитлук, Милушинац, Сесалац, Богдинац, Врело, Левовик и Церовица",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

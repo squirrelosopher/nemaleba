@@ -5,7 +5,27 @@
     "nameLatin": "Niška Banja",
     "branchCyrillic": "Ниш"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "8fd3a9b36316",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Нишка бања",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Банцарево",
+        "Чукљеник",
+        "Горња и Доња Студена и Бојанине воде;"
+      ],
+      "reason": null,
+      "note": "Банцарево, Чукљеник, Горња и Доња Студена и Бојанине воде;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

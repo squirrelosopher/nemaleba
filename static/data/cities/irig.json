@@ -7,6 +7,23 @@
   },
   "outages": [
     {
+      "id": "30748dac5041",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Ириг",
+      "time": {
+        "start": "08:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "Врдник: М.Стојадиновић; Железничка; Раде Павловића; В.Бачића;"
+      ],
+      "reason": null,
+      "note": "Врдник: М.Стојадиновић; Железничка; Раде Павловића; В.Бачића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "d94ed07bd6f1",
       "utility": "electricity",
       "kind": "planned",
@@ -22,6 +39,23 @@
       "reason": null,
       "note": "Врдник : ул.М.Стојадиновић; ул Железничка; ул.Раде Павловића; ул.В.Бачића",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "704396c7ed5e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Ириг",
+      "time": {
+        "start": "08:00",
+        "end": "14:30"
+      },
+      "streets": [
+        "Врдник: 9.Војвођ.Бригаде 13-63, 20А-72, 65-75, 74-84, 121-137, 112-126А, 128-140(2), 137-бб, бр.ББ(Сандић,Симић и Њењић); Р.Павловића 3-7, 10-12; М.Стојадиновић ББ4, ББ8 и ББ9; М.Лаћарца 19, од бр.18 и 17 до ББ6, од бр.20 и 21 до бр.ББ3 и ББ9; С.Ц.Мигала 2-12 и 1; Брилова 1-ББ1, 2-ББ2; насеље Витезић;"
+      ],
+      "reason": null,
+      "note": "Врдник: 9.Војвођ.Бригаде 13-63, 20А-72, 65-75, 74-84, 121-137, 112-126А, 128-140(2), 137-бб, бр.ББ(Сандић,Симић и Њењић); Р.Павловића 3-7, 10-12; М.Стојадиновић ББ4, ББ8 и ББ9; М.Лаћарца 19, од бр.18 и 17 до ББ6, од бр.20 и 21 до бр.ББ3 и ББ9; С.Ц.Мигала 2-12 и 1; Брилова 1-ББ1, 2-ББ2; насеље Витезић;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

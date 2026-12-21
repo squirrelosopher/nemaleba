@@ -5,7 +5,44 @@
     "nameLatin": "Vladičin Han",
     "branchCyrillic": "Врање"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "990a5d752602",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Владичин Хан",
+      "time": {
+        "start": "06:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Јастребац",
+        "Теговиште",
+        "Ракитово"
+      ],
+      "reason": null,
+      "note": "Јастребац, Теговиште, Ракитово",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "38cbe31820e1",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-22",
+      "areaLabel": "Владичин Хан",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "комплетно подручје Ружиће и Козница"
+      ],
+      "reason": null,
+      "note": "комплетно подручје Ружиће и Козница",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",

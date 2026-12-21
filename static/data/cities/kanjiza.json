@@ -5,7 +5,25 @@
     "nameLatin": "Kanjiža",
     "branchCyrillic": "Суботица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "7e3b40b4c081",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Кањижа",
+      "time": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Адорјан: Пап Пала (од Јожеф Атиле према гробљу)."
+      ],
+      "reason": null,
+      "note": "Адорјан: Пап Пала (од Јожеф Атиле према гробљу).",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-22",
