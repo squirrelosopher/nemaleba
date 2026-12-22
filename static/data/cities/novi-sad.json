@@ -7,193 +7,6 @@
   },
   "outages": [
     {
-      "id": "1c828a24e0b1",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Улица Мише Димитријевића"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица Мише Димитријевића.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "a3b933c4e77f",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Сремским Карловцима",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Улица браће Анђелић и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Улица браће Анђелић и околне улице у Сремским Карловцима.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-15-12-2026/",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "fc53ea41f920",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "18:00"
-      },
-      "streets": [
-        "улице Владике Ћирића и Бранислава Бороте"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 18 сати бити улице Владике Ћирића и Бранислава Бороте.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-16-12-2026/",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "511ed63ed55e",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Павла Папа"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Павла Папа.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-17-12-2026/",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "62f7bb962749",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "18:00"
-      },
-      "streets": [
-        "улице Бранислава Бороте, Владике Ћирића и Булевар Слободана Јовановића"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 18 сати бити улице Бранислава Бороте, Владике Ћирића и Булевар Слободана Јовановића.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-17-12-2026/",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "f48d12cce8dc",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "12:00"
-      },
-      "streets": [
-        "Улица Ђорђа Сервицког бр"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Ђорђа Сервицког бр.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-18-12-2026/",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "b07aece5a1ef",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "17:00"
-      },
-      "streets": [
-        "Ковиљска улица"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Ковиљска улица.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "7bc19cbbdc34",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "13:00"
-      },
-      "streets": [
-        "Улица Сомборска рампа и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица Сомборска рампа и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "9504b5445efa",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Живојина Ћулума и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Живојина Ћулума и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "47c662f71150",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Руменка",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Фејеш Кларе Мире и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Фејеш Кларе Мире и околне улице у Руменки.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "c7083301beb8",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "07:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "насеље Ветерник"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи без воде ће од 7 до 17 сати бити насеље Ветерник.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
       "id": "e4d457bbdf97",
       "utility": "electricity",
       "kind": "planned",
@@ -274,23 +87,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "38b4949c77bd",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Поповица и Парагово"
-      ],
-      "reason": null,
-      "note": "Због планираних радова Електродистрибуције Нови Сад, без воде ће од 9 до 10 сати бити Поповица и Парагово.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
       "id": "ebf805ac5e9a",
       "utility": "electricity",
       "kind": "planned",
@@ -357,57 +153,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "d0b150672faf",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Горње ливаде"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Горње ливаде.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "021d3a893c04",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "17:00"
-      },
-      "streets": [
-        "Пејићеви салаши и Ченеј"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Пејићеви салаши и Ченеј.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "5b3d08051fd3",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Коче Васиљевића и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Коче Васиљевића и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
       "id": "12f6a9f4afc4",
       "utility": "electricity",
       "kind": "planned",
@@ -440,23 +185,6 @@
       "reason": null,
       "note": "Кисач: Војвођанска 1 – 9, 2 - 8, Шафарикова, ЦРПНА СТАНИЦА.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
-    },
-    {
-      "id": "ae8d84c76a44",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "08:30",
-        "end": "11:30"
-      },
-      "streets": [
-        "Кисач и Стапановићево"
-      ],
-      "reason": null,
-      "note": "Због планираних радова Електродистрибуције Нови Сад, без воде ће од 8.30 до 11.30 сати бити Кисач и Стапановићево.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-sredu-23-12-2026/",
-      "date": "2026-12-23"
     },
     {
       "id": "5fd9c06d7763",
@@ -747,7 +475,7 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 7,
-      "waterOutages": 5
+      "waterOutages": 0
     }
   ]
 }
