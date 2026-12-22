@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "2cfaf5368dc5",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Белољин."
-      ],
-      "reason": null,
-      "note": "Белољин.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "c32b2a70b6f6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "09:00",
-        "end": "11:30"
-      },
-      "streets": [
-        "Болничка"
-      ],
-      "reason": null,
-      "note": "Болничка",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "8d9399572ade",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Баштованска",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "2097360ed340",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Конђжељ и Мађаре",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "f8325e893d72",
@@ -89,7 +55,7 @@
       ],
       "reason": null,
       "note": "Појатска",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "c246d008e38e",
@@ -106,7 +72,7 @@
       ],
       "reason": null,
       "note": "Део ул. 9 октобар и део ул. Кнез Михајлова",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "961bbe325bcd",
@@ -123,7 +89,7 @@
       ],
       "reason": null,
       "note": "Косанчић Ивана",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "5744bf421565",
@@ -140,7 +106,7 @@
       ],
       "reason": null,
       "note": "Бабин Поток",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "0fb25f04f732",
@@ -157,7 +123,7 @@
       ],
       "reason": null,
       "note": "Део ул. 9 октобар и део ул. Кнез Михајлова",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "b77d64ec9877",
@@ -174,6 +140,23 @@
       ],
       "reason": null,
       "note": "Конђжељ и Мађаре",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "ff911b6596db",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Прокупље",
+      "time": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "streets": [
+        "Жикице Јовановића Шпанца и део Милоша Обилића горњи део"
+      ],
+      "reason": null,
+      "note": "Жикице Јовановића Шпанца и део Милоша Обилића горњи део",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
     }
   ],

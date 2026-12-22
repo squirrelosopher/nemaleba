@@ -7,41 +7,6 @@
   },
   "outages": [
     {
-      "id": "8a491679ba16",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Шабац",
-      "time": {
-        "start": "09:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ"
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "d20e5783a58a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Шабац",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Прњавор",
-        "Рибари и Петловача"
-      ],
-      "reason": null,
-      "note": "Прњавор, Рибари и Петловача",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "f240d9258845",
       "utility": "electricity",
       "kind": "planned",
@@ -56,7 +21,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ купци у ул.АРЧИБАЛДА РАЈСА и ШУМАДИЈСКЕ ДИВИЗИЈЕ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "1e6a3da913aa",
@@ -73,7 +38,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА У ТАБАНОВИЋУ У УЛ. КРАЉА ПЕТРА ПРВОГ ОД ПРЕДМЕТНЕ ТС ДО УЛ. КАРАЂОРЂЕВЕ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "ff920106f0c4",
@@ -90,7 +55,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "22d38caf8d2b",
@@ -108,7 +73,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.ЈАЛАЧКА (до Д.Марковића) , Први део ул. Вилијема Шекспира и Први део ул. Ђуре Пуцара (до Тимочка)ул.Јалачка (Д.Марковића)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "7133b9945da3",
@@ -125,7 +90,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈУ КУПЦИ У УЛ.МИЛОША ОБИЛИЋА И КНЕЗА МИЛОША У ВЕЛИКОЈ ВРАЊСКОЈ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "ef8f4abcdee9",
@@ -142,7 +107,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈЕ СЕЛО ШТИТАР",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "80364dbebe3c",
@@ -159,6 +124,24 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈЕ УЛ.ШАБАЧКА У ВЕЛИКОЈ ВРАЊСКОЈ",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "e54809ce82ae",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Шабац",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "БЕЗ НАПОНА ОСТАЈЕ УЛ.КАРАЂОРЂЕВА ОД ТС ПА ДО УЛ. БОРЕ ТИРИЋА",
+        "УЛ.БОРЕ ТИРИЋА И УЛ. МИЛАНА ОБРЕНОВИЋА"
+      ],
+      "reason": null,
+      "note": "БЕЗ НАПОНА ОСТАЈЕ УЛ.КАРАЂОРЂЕВА ОД ТС ПА ДО УЛ. БОРЕ ТИРИЋА, УЛ.БОРЕ ТИРИЋА И УЛ. МИЛАНА ОБРЕНОВИЋА",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],

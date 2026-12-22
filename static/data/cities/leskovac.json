@@ -7,25 +7,6 @@
   },
   "outages": [
     {
-      "id": "088db9e41bce",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Лесковац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Сејаница",
-        "Ковачева Бара",
-        "Мужан и Виље Коло"
-      ],
-      "reason": null,
-      "note": "Сејаница, Ковачева Бара, Мужан и Виље Коло",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "d6752ca5d5a6",
       "utility": "electricity",
       "kind": "planned",
@@ -40,7 +21,7 @@
       ],
       "reason": null,
       "note": "Номаница",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "68542bc1e46a",
@@ -64,12 +45,12 @@
       ],
       "reason": null,
       "note": "Аце Ђорковског бр. 6, 7 и 8, Двадесет седми март од бр. 27 до бр. 62, Гаврила Принципа од бр. 15 до бр. 92, Козарачка бр. 84, 89 и 91, Ветерничка, Влајкова бр. 153 и Зејнела Ајдинија од бр. 40 до бр. 89",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "aa0700de1bd5",
       "utility": "water",
-      "kind": "emergency",
+      "kind": "planned",
       "date": "2026-12-22",
       "areaLabel": "Лесковац",
       "time": {
@@ -80,7 +61,7 @@
         "које су повезане на ову улицу"
       ],
       "reason": null,
-      "note": "Због квара на водоводној мрежи дошло је до прекида у водоснабдевању у Великом Трњану, Пресечини и Шаиновцу. Нормализација водоснабдевања се очекује до 16 часова. --- Због извођења завршних радова на повезивању реконструисане водоводне мреже са постојећом у улици Љубе Ненадовића у Лесковцу, у оквиру инвестиције коју реализује ЈКП Водовод Лесковац, доћи ће до краткотрајног прекида у водоснабдевању у уторак, 22.12.2026. године, од 08.00 часова до завршетка радова, а најкасније до 16.00 часова.\nПрек",
+      "note": "Због извођења завршних радова на повезивању реконструисане водоводне мреже са постојећом у улици Љубе Ненадовића у Лесковцу, у оквиру инвестиције коју реализује ЈКП Водовод Лесковац, доћи ће до краткотрајног прекида у водоснабдевању у уторак, 22.12.2026. године, од 08.00 часова до завршетка радова, а најкасније до 16.00 часова.\nПрекид у водоснабдевању обухватиће: улицу Љубе Ненадовића и бочне улице које су повезане на ову улицу.\nЗа време трајања прекида, цистерна са водом биће постављена у улици",
       "sourceUrl": "https://www.vodovodle.rs/servisne-informacije.php"
     },
     {
@@ -98,7 +79,7 @@
       ],
       "reason": null,
       "note": "Живково",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "c5b97d64513a",
@@ -115,7 +96,7 @@
       ],
       "reason": null,
       "note": "Део Шишаве - према Доњој Ломници",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

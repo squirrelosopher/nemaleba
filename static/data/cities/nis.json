@@ -626,57 +626,6 @@
       "dateNotStated": true
     },
     {
-      "id": "a6764c7bee96",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Медијана",
-      "time": {
-        "start": "08:30",
-        "end": "11:00"
-      },
-      "streets": [
-        "део улице Војводе Танкосића 1. Прилаз;"
-      ],
-      "reason": null,
-      "note": "део улице Војводе Танкосића 1. Прилаз;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9751c0be0ab7",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Палилула - Ниш",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "део Паси Пољане;"
-      ],
-      "reason": null,
-      "note": "део Паси Пољане;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "3337d226017c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Црвени крст",
-      "time": {
-        "start": "11:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "део Медошевца;"
-      ],
-      "reason": null,
-      "note": "део Медошевца;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "88f4f85c0236",
       "utility": "water",
       "kind": "emergency",
@@ -787,6 +736,123 @@
       "dateNotStated": true
     },
     {
+      "id": "d9e4bd6897cc",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Поповац",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Исидора Бајића"
+      ],
+      "reason": null,
+      "note": "ПРЕКИД САОБРАЋАЈА У СЕЛУ ПОПОВАЦ астављају се радови на канализационој мрежи и због истих се обуставља саобраћај у улици Исидора Бајића. Радови се одвијају током недеље и због тога остаје обавештење о прекиду саобраћаја свакога дана од 8 до 15 часова на поменутој локацији",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
+      "date": "2026-12-22",
+      "dateNotStated": true
+    },
+    {
+      "id": "df71791b3018",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Доња Топоница",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Мршала Тита"
+      ],
+      "reason": null,
+      "note": "РАДОВИ НА МРЕЖИ У СЕЛУ ДОЊА ТОПОНИЦА ода на површини, нужан је ископ у улици Мршала Тита, код споменика. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у краћем временском интервалу на простору села Доња Топоница",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
+      "date": "2026-12-22",
+      "dateNotStated": true
+    },
+    {
+      "id": "ed3c5e5499ae",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ПОПРАВКА КВАРА У ЧАИРУ след хаварије потребан је ископ у Зеткој улици, код броја 41. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у делу Зетске улице, на простору између улица Војислава Илића и Љубе Дидића",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
+      "date": "2026-12-22",
+      "dateNotStated": true
+    },
+    {
+      "id": "ba2e5a0607d3",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Таковска 13",
+        "21",
+        "Љубише Поповића Славка 3",
+        "Бабички Одреди 31",
+        "Дурмиторска 39",
+        "Стојана Миљковића 11",
+        "Војводе Путника 59",
+        "Светобрежанска 17",
+        "Ћурлинска 34",
+        "Топличка 4",
+        "Белопаланачка 28",
+        "Васе Чарапића 82",
+        "Димитрија Туцовића 1",
+        "10А",
+        "Мостарска 2",
+        "Доњоврежинска 11",
+        "Хумска 10А",
+        "32",
+        "Булевар Светог Цара Константина 126",
+        "42",
+        "Војводе Косте Вујиновића 5",
+        "Радоја Дакића 49а",
+        "Хумска 10А",
+        "Старца Вујадина 8",
+        "8а",
+        "Вишеградска 32А",
+        "Павла Јуришића Штрума 18",
+        "Горњоматејевачка 3А",
+        "у селу Мокра – Зелени Венац бб",
+        "у Бубањ селу – 7"
+      ],
+      "reason": null,
+      "note": "ПОПРАВКЕ КВАРОВА НА ПРВИМ ВЕНТИЛИМА оком дана обављаће се радови на поправкама првих вентила у улицама Таковска 13 и 21, Љубише Поповића Славка 3, Бабички Одреди 31, Дурмиторска 39, Стојана Миљковића 11, Војводе Путника 59, Светобрежанска 17, Ћурлинска 34, Топличка 4, Белопаланачка 28, Васе Чарапића 82, Димитрија Туцовића 1, 2, 3 и 10А, Мостарска 2, Доњоврежинска 11, Хумска 10А и 32, Булевар Светог Цара Константина 126 и 42, Војводе Косте Вујиновића 5, Радоја Дакића 49а, Хумска 10А, Старца Вујадина 8 и 8а, Вишеградска 32А, Павла Јуришића Штрума 18, Горњоматејевачка 3А, у селу Мокра – Зелени Венац бб, у Бубањ селу – 7. Јула 14, у селу Габровац – Победе 2 и 32а, Габровачки пут II део бб и 94, у насељу Бранко Бјеговић – Чајничка 7 као и у насељу Брзи Брод – Гаврила Динића 3. Због интервенција могућ је прекид водоснабдевања на поменутим локацијама до 15 часова.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
+      "date": "2026-12-22",
+      "dateNotStated": true
+    },
+    {
+      "id": "aa0985fd31be",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Чалијe",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Борова"
+      ],
+      "reason": null,
+      "note": "ИНТЕРВЕНЦИЈА У НАСЕЉУ ЧАЛИЈE ода на површини, нужан је ископ у улици Борова, код броја 7. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова на простору од улице Мирисних врба до ауто-пута",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
+      "date": "2026-12-22",
+      "dateNotStated": true
+    },
+    {
       "id": "46c96d2e3bc9",
       "utility": "electricity",
       "kind": "planned",
@@ -806,7 +872,22 @@
       ],
       "reason": null,
       "note": "делови улица Војводе Танкосића, Драгише Цветковића (23,31, непарни бр. 35-45, бб) и Уроша Предића (4,5);",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "76f861eae2ac",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "У среду 23. децембра настављају се радови на углу улица Димитрија Туцовића и Алексе Ненадовића. Због интервенције на водоводној мрежи већег пречника биће у прекиду водоснабдевање од 8 до 15 часова на простору од железничке станице до села Александрово. Без воде биће насеља: Ледена стена, Милка Протић, насеље Девети мај, КП завод, Индустријска зона Доње Међурово (фабрике Шинвон, Јура, Леони), села: Горње Међурово, Доње Међурово, Мрамор, Мраморски поток и Чокот. Ауто-цистерне за снабдевање пијаћом водом биће стациониране на локацијама: код Житопека, у индустријској зони Доње Међурово, у насељу Милка Протић и код КП завода.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%bd%d0%b0%d1%98%d0%b0%d0%b2%d0%b0-%d1%80%d0%b0%d0%b4%d0%be%d0%b2%d0%b0-%d0%bd%d0%b0-%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd%d0%be%d1%98-%d1%81%d1%82%d0%b5%d0%bd%d0%b8/",
+      "date": "2026-12-23"
     },
     {
       "id": "8fd3a9b36316",
@@ -825,7 +906,7 @@
       ],
       "reason": null,
       "note": "Банцарево, Чукљеник, Горња и Доња Студена и Бојанине воде;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "f688b320fffb",
@@ -842,7 +923,7 @@
       ],
       "reason": null,
       "note": "део улице Станоја Главаша;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "920ef144fbc3",
@@ -868,7 +949,7 @@
       ],
       "reason": null,
       "note": "делови улица Алберта Анштајна, Бохињске, Царице Милице, Габровачке, Милешевске, Милеве Марић Анштајн, Просветне, Радомира Антића, Зајечарске, Жичке и Врежинског булевара;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "6a06674c0b0c",
@@ -888,7 +969,7 @@
       ],
       "reason": null,
       "note": "делови улица Алексе Маркишића, Колубарске, Мавровске, Зворничке и Живорада Костића Моравца;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -1040,7 +1121,7 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 5
     }
   ]
 }

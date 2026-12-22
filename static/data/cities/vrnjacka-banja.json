@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "eb0e68c9ab93",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Врњачка Бања",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Део насеља Гоч око старе школе",
-        "према Јефтићима и игралишту"
-      ],
-      "reason": null,
-      "note": "Део насеља Гоч око старе школе , према Јефтићима и игралишту",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "20e112d4f60c",
       "utility": "electricity",
       "kind": "planned",
@@ -39,7 +21,7 @@
       ],
       "reason": null,
       "note": "Делови насеља Врњци испод школе око Дреашковића и Степића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "0384adbd1ae9",
@@ -56,7 +38,27 @@
       ],
       "reason": null,
       "note": "Делови насеља Врњци испод школе око Драшковића и Степића а насеља Лозна и део Руђинаца испод пруге у трајању од два сата у овом термину.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "d35ce1ba651a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Врњачка Бања",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеља Штулац",
+        "Дубље",
+        "Попина",
+        "Брезовица и Стублице.Замена оштећених стубова од 28.11.2026 године."
+      ],
+      "reason": null,
+      "note": "Насеља Штулац,Дубље,Попина,Брезовица и Стублице.Замена оштећених стубова од 28.11.2026 године.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

@@ -7,57 +7,6 @@
   },
   "outages": [
     {
-      "id": "4eb08a9bd294",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "08:30",
-        "end": "17:00"
-      },
-      "streets": [
-        "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић."
-      ],
-      "reason": null,
-      "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "409759d67c12",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Део села Тропоње"
-      ],
-      "reason": null,
-      "note": "Део села Тропоње",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "d8ac50904346",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-21",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Део села Тропоње и Врлане"
-      ],
-      "reason": null,
-      "note": "Део села Тропоње и Врлане",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "e166ed3e54d4",
       "utility": "electricity",
       "kind": "planned",
@@ -72,7 +21,7 @@
       ],
       "reason": null,
       "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "e056389e630c",
@@ -89,7 +38,7 @@
       ],
       "reason": null,
       "note": "Део села Грабовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "81b1eb8c15c3",
@@ -106,7 +55,7 @@
       ],
       "reason": null,
       "note": "Део села Бобово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "3758750b269e",
@@ -123,7 +72,7 @@
       ],
       "reason": null,
       "note": "Део села Грабовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "d21aa084bf07",
@@ -140,7 +89,7 @@
       ],
       "reason": null,
       "note": "Села Грабовац .Седларе. Тропоње и Врлане",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "737a4a80a52d",
@@ -157,13 +106,47 @@
       ],
       "reason": null,
       "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "e2192b141fed",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-24",
+      "areaLabel": "Свилајнац",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Део села Бобово"
+      ],
+      "reason": null,
+      "note": "Део села Бобово",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "d761490b5eaf",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Свилајнац",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Село Седларе"
+      ],
+      "reason": null,
+      "note": "Село Седларе",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "e19bf887ea67",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
       "areaLabel": "Свилајнац",
       "time": {
         "start": "09:00",
