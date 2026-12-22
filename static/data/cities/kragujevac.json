@@ -7,210 +7,6 @@
   },
   "outages": [
     {
-      "id": "7590960323d3",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "угао Атинске и Љубе Вучића"
-      ],
-      "reason": "поправка затварача",
-      "note": "Аеродром, угао Атинске и Љубе Вучића ( од 08:00 до 12:00 часова ), поправка затварача.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "b54315e1a210",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Бресница",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Зетска"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Бресница, ул. Зетска ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "c3531d20969d",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Грошница",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Мине Карађић"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Грошница, ул. Мине Карађић ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "68c912dd4882",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Шумарице",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Горњомилановачка"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Хаваријска искључења на дан 14.12.2026. \n \n Шумарице, ул. Горњомилановачка ( од 08:00 до 12:00 часова ), поправка уличне линије.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "3dede951f6db",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Града Караре"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Аеродром, ул. Града Караре ( од 12:00 до 15:00 часова ), поправка уличне линије.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "3fe0e1152edc",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Атинска"
-      ],
-      "reason": "поправка затварача",
-      "note": "Аеродром, ул. Атинска ( од 12:00 до 15:00 часова ), поправка затварача.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "2bc47a60ef3c",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Бресница",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Михајла Пупина"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Бресница, ул. Михајла Пупина ( од 12:00 до 15:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "8393f78fc99e",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Краљевачког Батаљона"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Станово, ул. Краљевачког Батаљона ( од 12:00 до 15:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "b8e9166eefdf",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Бресница",
-      "time": {
-        "start": "15:00",
-        "end": "18:00"
-      },
-      "streets": [
-        "Велимира Стевановића"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Бресница, ул. Велимира Стевановића ( од 15:00 до 18:00 часова ), поправка уличне линије.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "88f64c66aea2",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Бресница",
-      "time": {
-        "start": "15:00",
-        "end": "18:00"
-      },
-      "streets": [
-        "Београдског Батаљона"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Бресница, ул. Београдског Батаљона ( од 15:00 до 18:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "f47a51e56b91",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Петровац",
-      "time": {
-        "start": "15:00",
-        "end": "18:00"
-      },
-      "streets": [
-        "Душана Ђорђевића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Петровац, ул. Душана Ђорђевића ( од 15:00 до 18:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "0e5e79f7a1e3",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-14-12-2026/",
-      "areaLabel": "Пивара",
-      "time": {
-        "start": "15:00",
-        "end": "18:00"
-      },
-      "streets": [
-        "Драгослава Стевановића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Пивара, ул. Драгослава Стевановића ( од 15:00 до 18:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-14"
-    },
-    {
       "id": "1405e9672021",
       "utility": "water",
       "kind": "emergency",
@@ -1201,11 +997,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-22",
-      "electricityOutages": 0,
-      "waterOutages": 1
-    },
-    {
       "date": "2026-11-23",
       "electricityOutages": 4,
       "waterOutages": 9
@@ -1349,6 +1140,11 @@
       "date": "2026-12-21",
       "electricityOutages": 2,
       "waterOutages": 12
+    },
+    {
+      "date": "2026-12-22",
+      "electricityOutages": 2,
+      "waterOutages": 0
     }
   ]
 }
