@@ -23,6 +23,26 @@
       "dateNotStated": true
     },
     {
+      "id": "53c210e641d2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "делови улица Југ Богданове",
+        "Козарачке",
+        "Стевана Немање",
+        "Обилићевог венца и Трга Павла Стојковића;"
+      ],
+      "reason": null,
+      "note": "делови улица Југ Богданове, Козарачке, Стевана Немање, Обилићевог венца и Трга Павла Стојковића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "46c96d2e3bc9",
       "utility": "electricity",
       "kind": "planned",
@@ -43,6 +63,35 @@
       "reason": null,
       "note": "делови улица Војводе Танкосића, Драгише Цветковића (23,31, непарни бр. 35-45, бб) и Уроша Предића (4,5);",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "5daee88d2872",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "08:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "делови улица Рајићеве (1",
+        "7",
+        "9",
+        "11)",
+        "Учитељ Милине (2-17",
+        "19) и Косте Стаменковића (18",
+        "19",
+        "21",
+        "25",
+        "27",
+        "31",
+        "33",
+        "35);"
+      ],
+      "reason": null,
+      "note": "делови улица Рајићеве (1,7,9,11), Учитељ Милине (2-17, 19) и Косте Стаменковића (18,19,21,25,27,31,33,35);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

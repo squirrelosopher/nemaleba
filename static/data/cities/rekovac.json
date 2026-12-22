@@ -5,7 +5,25 @@
     "nameLatin": "Rekovac",
     "branchCyrillic": "Јагодина"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "566ebf69bdd9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Рековац",
+      "time": {
+        "start": "08:30",
+        "end": "15:30"
+      },
+      "streets": [
+        "Део села Вукмановац"
+      ],
+      "reason": null,
+      "note": "Део села Вукмановац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-23",

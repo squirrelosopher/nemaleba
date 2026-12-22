@@ -754,7 +754,7 @@
       "dateNotStated": true
     },
     {
-      "id": "df71791b3018",
+      "id": "a40ffa89fbb5",
       "utility": "water",
       "kind": "emergency",
       "areaLabel": "Доња Топоница",
@@ -763,10 +763,10 @@
         "end": "15:00"
       },
       "streets": [
-        "Мршала Тита"
+        "Маршала Тита"
       ],
       "reason": null,
-      "note": "РАДОВИ НА МРЕЖИ У СЕЛУ ДОЊА ТОПОНИЦА ода на површини, нужан је ископ у улици Мршала Тита, код споменика. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у краћем временском интервалу на простору села Доња Топоница",
+      "note": "РАДОВИ НА МРЕЖИ У СЕЛУ ДОЊА ТОПОНИЦА ода на површини, нужан је ископ у улици Маршала Тита, код споменика. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у краћем временском интервалу на простору села Доња Топоница",
       "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
       "date": "2026-12-22",
       "dateNotStated": true
@@ -782,7 +782,7 @@
       },
       "streets": [],
       "reason": null,
-      "note": "ПОПРАВКА КВАРА У ЧАИРУ след хаварије потребан је ископ у Зеткој улици, код броја 41. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у делу Зетске улице, на простору између улица Војислава Илића и Љубе Дидића",
+      "note": "ПОПРАВКА КВАРА У ЧАИРУ след хаварије потребан је ископ у Зетској улици, код броја 41. Због поправке водоводне мреже биће у прекиду водоснабдевање до 15 часова у делу Зетске улице, на простору између улица Војислава Илића и Љубе Динића",
       "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
       "date": "2026-12-22",
       "dateNotStated": true
@@ -851,6 +851,26 @@
       "sourceUrl": "https://jkpnaissus.co.rs/%d0%ba%d0%b2%d0%b0%d1%80%d0%be%d0%b2%d0%b8-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b4%d0%be%d0%b2%d0%be%d0%b4%d0%bd%d0%be%d1%98-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b8-%d0%bf%d1%80%d0%b5%d0%ba%d0%b8%d0%b4-311/",
       "date": "2026-12-22",
       "dateNotStated": true
+    },
+    {
+      "id": "53c210e641d2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "делови улица Југ Богданове",
+        "Козарачке",
+        "Стевана Немање",
+        "Обилићевог венца и Трга Павла Стојковића;"
+      ],
+      "reason": null,
+      "note": "делови улица Југ Богданове, Козарачке, Стевана Немање, Обилићевог венца и Трга Павла Стојковића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "46c96d2e3bc9",
@@ -970,6 +990,86 @@
       "reason": null,
       "note": "делови улица Алексе Маркишића, Колубарске, Мавровске, Зворничке и Живорада Костића Моравца;",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "5daee88d2872",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "08:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "делови улица Рајићеве (1",
+        "7",
+        "9",
+        "11)",
+        "Учитељ Милине (2-17",
+        "19) и Косте Стаменковића (18",
+        "19",
+        "21",
+        "25",
+        "27",
+        "31",
+        "33",
+        "35);"
+      ],
+      "reason": null,
+      "note": "делови улица Рајићеве (1,7,9,11), Учитељ Милине (2-17, 19) и Косте Стаменковића (18,19,21,25,27,31,33,35);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "433cae5dea49",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Пантелеј",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "делови улица Јаниса Јанулиса и Доњоврежинске;"
+      ],
+      "reason": null,
+      "note": "делови улица Јаниса Јанулиса и Доњоврежинске;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "359d58424d1b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део Насеља 9. Мај;"
+      ],
+      "reason": null,
+      "note": "део Насеља 9. Мај;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "5a9f16dc60ab",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "15:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "део Доњег Власа;"
+      ],
+      "reason": null,
+      "note": "део Доњег Власа;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

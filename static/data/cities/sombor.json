@@ -7,6 +7,40 @@
   },
   "outages": [
     {
+      "id": "14054562a6c9",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Сомбор",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Станишић: Далматинска 5-29 и 18-60, Ј.Томића 35-39+бб"
+      ],
+      "reason": null,
+      "note": "Станишић: Далматинска 5-29 и 18-60, Ј.Томића 35-39+бб",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "8053cf07e791",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Сомбор",
+      "time": {
+        "start": "11:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Станишић: Штросмајерова 141-183 и 144-178, Савска 11 и 4-6"
+      ],
+      "reason": null,
+      "note": "Станишић: Штросмајерова 141-183 и 144-178, Савска 11 и 4-6",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "6c1e6c9a2951",
       "utility": "electricity",
       "kind": "planned",
@@ -22,6 +56,23 @@
       "reason": null,
       "note": "Сомбор, улице: Краља Петра И. 7-9, Читаоничка 2",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "0ae945ed59ff",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Сомбор",
+      "time": {
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "streets": [
+        "Сомбор: 21.Октобра бр.21"
+      ],
+      "reason": null,
+      "note": "Сомбор: 21.Октобра бр.21",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
