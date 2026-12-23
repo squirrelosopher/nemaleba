@@ -330,6 +330,23 @@
       "date": "2026-12-23"
     },
     {
+      "id": "254b9b720d74",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "насеље Бегеч"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити насеље Бегеч.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-sredu-23-12-2026/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "a64b83e49db5",
       "utility": "water",
       "kind": "emergency",
@@ -450,6 +467,57 @@
       "reason": null,
       "note": "Нови Сад ; АУТОКАРОСЕРИЈА",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "46fb5e7ab444",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Нови Сад: СКЦ."
+      ],
+      "reason": null,
+      "note": "Нови Сад: СКЦ.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "51638a85e5a6",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-26",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Римски Шанчеви: ЗАВОД ЗА КУКУРУЗ, ЗАВОД ЗА ПШЕНИЦУ, АГРОКОП, ИНТЕРГРАФ, БАЧКА ПУТ, ЗЕМ.ЗАДРУГА Н.С."
+      ],
+      "reason": null,
+      "note": "Римски Шанчеви: ЗАВОД ЗА КУКУРУЗ, ЗАВОД ЗА ПШЕНИЦУ, АГРОКОП, ИНТЕРГРАФ, БАЧКА ПУТ, ЗЕМ.ЗАДРУГА Н.С.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "698cfadb7719",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-26",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "13:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Римски Шанчеви: ЗАВОД ЗА ШЕЋЕРНУ РЕПУ, ЗАВОД ЗА СОЈУ И КРМНО БИЉЕ, ЕКОНОМИЈА ФОРГАЧ."
+      ],
+      "reason": null,
+      "note": "Римски Шанчеви: ЗАВОД ЗА ШЕЋЕРНУ РЕПУ, ЗАВОД ЗА СОЈУ И КРМНО БИЉЕ, ЕКОНОМИЈА ФОРГАЧ.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -601,7 +669,7 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 4,
-      "waterOutages": 3
+      "waterOutages": 4
     }
   ]
 }

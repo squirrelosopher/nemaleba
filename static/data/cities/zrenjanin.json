@@ -22,6 +22,21 @@
       "reason": null,
       "note": "Зрењанин: део 9. Јануара, Аеродромски Пут Бб, Багљаш Асвалтна База, Вељка Петровића, Данила Киша, Др Лазе Мијатова, Ивана Тургењева, Каплара Момчила Гаврића, Лава Толстоја, Пчеларска, део Слободана Пенезића, Стевана Алексића, део Багљаш Аеродром",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "51a022d765ca",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Лазарево",
+      "time": {
+        "start": null,
+        "end": "15:15"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ЛАЗАРЕВО – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 15:15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-23-12-2026-godine/",
+      "date": "2026-12-23"
     }
   ],
   "history": [
@@ -173,7 +188,7 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

@@ -39,6 +39,21 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "b79e19afa8ec",
+      "utility": "water",
+      "kind": "planned",
+      "date": "2026-12-23",
+      "areaLabel": "Улица Боже Димитријевића (горњи део од продавнице Тина ка новом гробљу)",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "Обавештавамо Вас да ће дана 23.12.2026. године због превезивања цевовода доћи до искључења воде у улици Боже Димитријевића (горњи део, од продавнице Тина ка новом гробљу) у периоду од 08 до 15 часова.",
+      "sourceUrl": "https://vodovod012.rs/vesti"
+    },
+    {
       "id": "ba615cc40c77",
       "utility": "electricity",
       "kind": "planned",
@@ -222,7 +237,7 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

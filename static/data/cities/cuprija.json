@@ -24,23 +24,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "525e24b92cda",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Ћуприја",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац"
-      ],
-      "reason": null,
-      "note": "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
-    },
-    {
       "id": "b10584448859",
       "utility": "electricity",
       "kind": "planned",
@@ -55,6 +38,23 @@
       ],
       "reason": null,
       "note": "део Сења према Стубици",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "525e24b92cda",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Ћуприја",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац"
+      ],
+      "reason": null,
+      "note": "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],

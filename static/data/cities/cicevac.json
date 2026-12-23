@@ -5,7 +5,25 @@
     "nameLatin": "Ćićevac",
     "branchCyrillic": "Крушевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "02d19db3ec5a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Ћићевац",
+      "time": {
+        "start": "09:30",
+        "end": "10:30"
+      },
+      "streets": [
+        "Делови улица Николе Тесле и Милоја Закића у Ћићевцу."
+      ],
+      "reason": null,
+      "note": "Делови улица Николе Тесле и Милоја Закића у Ћићевцу.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-24",

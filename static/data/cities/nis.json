@@ -870,6 +870,22 @@
       "dateNotStated": true
     },
     {
+      "id": "c43f4e3d23f9",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ниш",
+      "time": {
+        "start": null,
+        "end": "18:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ПРОДУЖЕТАК РАДОВА НА ЛЕДЕНОЈ СТЕНИ астављају се радови на углу улица Димитрија Туцовића и Алексе Ненадовића. Због интервенције на водоводној мрежи већег пречника остаје у прекиду водоснабдевање до 18 часова а нормализација водоснабдевања на целом простору очекује се до 21 час. Без воде су насеља: Ледена стена, Милка Протић, насеље Девети мај, КП завод, Индустријска зона Доње Међурово (фабрике Шинвон, Јура, Леони), села: Горње Међурово, Доње Међурово, Мрамор, Мраморски поток, Батушинац, Александрово и Чокот. Ауто-цистерне за снабдевање пијаћом водом остају стациониране на локацијама у индустријској зони Доње Међурово и код КП завода.",
+      "sourceUrl": "https://jkpnaissus.co.rs/%d0%bd%d0%be%d0%b2%d0%be-%d1%81%d0%b0%d0%be%d0%bf%d1%88%d1%82%d0%b5%d1%9a%d0%b5-%d0%be-%d0%b2%d0%be%d0%b4%d0%be%d1%81%d0%bd%d0%b0%d0%b1%d0%b4%d0%b5%d0%b2%d0%b0%d1%9a%d1%83-32/",
+      "date": "2026-12-23",
+      "dateNotStated": true
+    },
+    {
       "id": "bc4af65d9655",
       "utility": "water",
       "kind": "emergency",
@@ -1012,6 +1028,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
+      "id": "636f3d19f5a8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-24",
+      "areaLabel": "Палилула - Ниш",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део Бубањ села"
+      ],
+      "reason": null,
+      "note": "део Бубањ села",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "5a9f16dc60ab",
       "utility": "electricity",
       "kind": "planned",
@@ -1027,6 +1060,66 @@
       "reason": null,
       "note": "део Доњег Власа;",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "ad71d1321df7",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "део улице Жарка Ђурића;"
+      ],
+      "reason": null,
+      "note": "део улице Жарка Ђурића;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "5b4a6b74f561",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Нишка бања",
+      "time": {
+        "start": "09:00",
+        "end": "11:30"
+      },
+      "streets": [
+        "део села Просек;"
+      ],
+      "reason": null,
+      "note": "део села Просек;",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "a6653f7e0c41",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "14:30",
+        "end": "16:30"
+      },
+      "streets": [
+        "делови улица Звечанске",
+        "Штросмајерове",
+        "Симе Матавуља",
+        "Косовске",
+        "Каменичког виса",
+        "Драинчеве",
+        "Драгољуба Станковића – Турјанца и Генерала Милојка Лешјанина (57",
+        "58",
+        "60",
+        "72);"
+      ],
+      "reason": null,
+      "note": "делови улица Звечанске, Штросмајерове, Симе Матавуља, Косовске, Каменичког виса, Драинчеве, Драгољуба Станковића – Турјанца и Генерала Милојка Лешјанина (57,58,60,72);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -1178,7 +1271,7 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 6,
-      "waterOutages": 7
+      "waterOutages": 8
     }
   ]
 }
