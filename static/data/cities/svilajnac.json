@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "e166ed3e54d4",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "08:30",
-        "end": "17:00"
-      },
-      "streets": [
-        "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић."
-      ],
-      "reason": null,
-      "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "e056389e630c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Свилајнац",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Део села Грабовац"
-      ],
-      "reason": null,
-      "note": "Део села Грабовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "3758750b269e",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Део села Грабовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "d21aa084bf07",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Села Грабовац .Седларе. Тропоње и Врлане",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "81b1eb8c15c3",
@@ -89,7 +55,7 @@
       ],
       "reason": null,
       "note": "Део села Бобово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "737a4a80a52d",
@@ -106,7 +72,7 @@
       ],
       "reason": null,
       "note": "Без напајања ел. енергијом : ул.Моравска, Радоја Домановића , 1. Маја, Јабланичка , Десанке Максимовић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "e2192b141fed",
@@ -123,7 +89,7 @@
       ],
       "reason": null,
       "note": "Део села Бобово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "e19bf887ea67",
@@ -140,7 +106,7 @@
       ],
       "reason": null,
       "note": "Део села Бобово",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "d761490b5eaf",
@@ -157,15 +123,10 @@
       ],
       "reason": null,
       "note": "Село Седларе",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 3,
@@ -309,6 +270,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]

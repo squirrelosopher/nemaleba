@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "e0972c11d96b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Кушићи и Шареник"
-      ],
-      "reason": null,
-      "note": "Кушићи и Шареник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "f6e546343aad",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Горњи Шљивићи у Ивањици",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "3a4be8713656",
@@ -55,15 +38,10 @@
       ],
       "reason": null,
       "note": "Ерчеге - засеок Стеванићи",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 1,
@@ -207,6 +185,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 2,
       "waterOutages": 0
     }
   ]

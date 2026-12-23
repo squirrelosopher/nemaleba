@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "28d5968ca99f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Мерошина",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Дудулајце"
-      ],
-      "reason": null,
-      "note": "Дудулајце",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "5f2d4ca74328",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Мерошина",
-      "time": {
-        "start": "13:30",
-        "end": "14:30"
-      },
-      "streets": [
-        "Балиновац"
-      ],
-      "reason": null,
-      "note": "Балиновац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "9daffe5c1499",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Девча",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "12bb35036bd0",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Девча",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "7a696d4b23c2",
@@ -89,15 +55,10 @@
       ],
       "reason": null,
       "note": "Баличевац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 1,
@@ -241,6 +202,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

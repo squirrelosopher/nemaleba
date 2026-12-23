@@ -5,48 +5,8 @@
     "nameLatin": "Stara Pazova",
     "branchCyrillic": "Рума"
   },
-  "outages": [
-    {
-      "id": "f724bd3397ec",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Стара Пазова",
-      "time": {
-        "start": "10:30",
-        "end": "11:00"
-      },
-      "streets": [
-        "С.Пазова : Део ул.Масарикова око бр.31"
-      ],
-      "reason": null,
-      "note": "С.Пазова : Део ул.Масарикова око бр.31",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "695eef3e85c6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Стара Пазова",
-      "time": {
-        "start": "10:30",
-        "end": "11:00"
-      },
-      "streets": [
-        "С.Пазова: Део Масарикове око бр.31"
-      ],
-      "reason": null,
-      "note": "С.Пазова: Део Масарикове око бр.31",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 1,
@@ -190,6 +150,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

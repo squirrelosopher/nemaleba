@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "20e112d4f60c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Врњачка Бања",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Делови насеља Врњци испод школе око Дреашковића и Степића"
-      ],
-      "reason": null,
-      "note": "Делови насеља Врњци испод школе око Дреашковића и Степића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "0384adbd1ae9",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Делови насеља Врњци испод школе око Драшковића и Степића а насеља Лозна и део Руђинаца испод пруге у трајању од два сата у овом термину.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "d35ce1ba651a",
@@ -58,15 +41,10 @@
       ],
       "reason": null,
       "note": "Насеља Штулац,Дубље,Попина,Брезовица и Стублице.Замена оштећених стубова од 28.11.2026 године.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 1,
@@ -209,6 +187,11 @@
     },
     {
       "date": "2026-12-22",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
       "electricityOutages": 1,
       "waterOutages": 0
     }

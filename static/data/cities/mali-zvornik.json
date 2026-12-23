@@ -7,67 +7,6 @@
   },
   "outages": [
     {
-      "id": "7f4608e93652",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Мали Зворник",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Цулине Дом",
-        "Цулине Острво",
-        "Ада",
-        "Вуковије и Цулине Табла"
-      ],
-      "reason": null,
-      "note": "Цулине Дом, Цулине Острво, Ада, Вуковије и Цулине Табла",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "88ca19ca1229",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Мали Зворник",
-      "time": {
-        "start": "10:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Сакар",
-        "Доња Трешњица",
-        "Будишић",
-        "Амајић",
-        "Читлук"
-      ],
-      "reason": null,
-      "note": "Сакар, Доња Трешњица, Будишић, Амајић,Читлук",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "f8312487c3ac",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Мали Зворник",
-      "time": {
-        "start": "12:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Доња Борина",
-        "Брасина",
-        "Радаљ",
-        "насеље Жеграп"
-      ],
-      "reason": null,
-      "note": "Доња Борина, Брасина, Радаљ, насеље Жеграп",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "2b3c2449c499",
       "utility": "electricity",
       "kind": "planned",
@@ -84,7 +23,7 @@
       ],
       "reason": null,
       "note": "Амајић, Амајић Каменолом, Будишић и Горњи Будишић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "bf98e15796dc",
@@ -101,7 +40,7 @@
       ],
       "reason": null,
       "note": "Горњи и Доњи Читлук",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "9d32c8d72ace",
@@ -120,7 +59,7 @@
       ],
       "reason": null,
       "note": "Велика Река 1, Ребељ, Врањача",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "9189216e14bb",
@@ -137,7 +76,7 @@
       ],
       "reason": null,
       "note": "град Љубовија и следећа села: Лоњин, Узовница, Грачаница, Постење, Рујевац, Лазе, Доња Љубовиђа, Горња Љубовиђа Сарићи, Берловине, Поднемић, Грабовица, Врхпоље, Цапарић, Дрлаче, Лукића брдо, Горња Трешњица, Грчић и Бачевци",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "7ad35e17fb6f",
@@ -161,15 +100,10 @@
       ],
       "reason": null,
       "note": "Доња и Горња Оровица, Леовић, Сарићи, Торник, Доњи и Горњи Савковић, Оровичка планина, Разбојиште, Горње Кошље и Водице",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 0,
@@ -313,6 +247,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

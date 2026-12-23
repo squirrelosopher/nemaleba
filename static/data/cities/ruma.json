@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "20ec319f4243",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Вогањ и Стејановци",
-      "time": {
-        "start": "08:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "насељима Стејановци"
-      ],
-      "reason": null,
-      "note": "Дана 15.12.2026. године у периоду од 8.00 до 13.00 часова, ради интервенције на водоводној мрежи Ø300 у ул. Индустријска, за време трајања радова, без водоснабдевања ће остати потрошачи: у насељима Стејановци и Вогањ.",
-      "sourceUrl": "https://www.vodovod-ruma.co.rs/obavestenja/obavestenje-voganj-i-stejanovci/",
-      "date": "2026-12-15"
-    },
-    {
       "id": "209bfaf9e741",
       "utility": "water",
       "kind": "emergency",
@@ -51,15 +34,10 @@
       ],
       "reason": null,
       "note": "Никинци: В.Караџића; В.Мишића;",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 1
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 3,
@@ -203,6 +181,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

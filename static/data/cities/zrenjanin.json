@@ -7,65 +7,6 @@
   },
   "outages": [
     {
-      "id": "3a04d2db117b",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Доља И Црни Шор",
-      "time": {
-        "start": null,
-        "end": "15:30"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ДОЉА И ЦРНИ ШОР (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања до 15:30 часова у Милетићевој и улицама које припадају поменутим насељима.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "8c1090b92bd7",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Дуваника",
-      "time": {
-        "start": null,
-        "end": "12:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "ДУВАНИКА (ЗРЕЊАНИН) – радови на водоводној мрежи, прекид водоснабдевања до 12 часова: од угла Железничке и Елемирског друма до угла Железничке и Елемирског реда, Церска, Приштинска, Кикиндска, Студеничка, Кумановског одреда, Милутина Суботина, Исидоре Секулић, Индустријска зона (Фулгар и Геце), Железничка непарни бројеви до Фулгара.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "09dc9ef75a9b",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Елемир",
-      "time": null,
-      "streets": [],
-      "reason": null,
-      "note": "ЕЛЕМИР – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 14:30.",
-      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-15-12-2026-godine/",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "97a5d997c0a6",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Зрењанин",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Зрењанин: Војислава Илића, део Др Тихомира Остојића, Јаше Томића, део Милана Станивуковића, Новосадска, Томе Роксандића, део Булевар Вељка Влаховића, Здравка Челара, Косте Рацина, Новосадска, део Стражиловска, Филипа Филиповића"
-      ],
-      "reason": null,
-      "note": "Зрењанин: Војислава Илића, део Др Тихомира Остојића, Јаше Томића, део Милана Станивуковића, Новосадска, Томе Роксандића, део Булевар Вељка Влаховића, Здравка Челара, Косте Рацина, Новосадска, део Стражиловска, Филипа Филиповића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "e16466576b3b",
       "utility": "electricity",
       "kind": "planned",
@@ -80,15 +21,10 @@
       ],
       "reason": null,
       "note": "Зрењанин: део 9. Јануара, Аеродромски Пут Бб, Багљаш Асвалтна База, Вељка Петровића, Данила Киша, Др Лазе Мијатова, Ивана Тургењева, Каплара Момчила Гаврића, Лава Толстоја, Пчеларска, део Слободана Пенезића, Стевана Алексића, део Багљаш Аеродром",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 2
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 2,
@@ -231,6 +167,11 @@
     },
     {
       "date": "2026-12-22",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
       "electricityOutages": 1,
       "waterOutages": 0
     }

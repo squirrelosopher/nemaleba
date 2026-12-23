@@ -7,41 +7,6 @@
   },
   "outages": [
     {
-      "id": "e8afd6ca0683",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Бачка Топола",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Б. Топола - део Светог Стефана измедју Пере Сегединца и Охридске"
-      ],
-      "reason": null,
-      "note": "Б. Топола - део Светог Стефана измедју Пере Сегединца и Охридске",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "d7807583a86f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Бачка Топола",
-      "time": {
-        "start": "13:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Б. Топола - део Михајла Пупина",
-        "део Кис Ференца"
-      ],
-      "reason": null,
-      "note": "Б. Топола - део Михајла Пупина, део Кис Ференца",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "afae2a6ba548",
       "utility": "electricity",
       "kind": "planned",
@@ -56,7 +21,7 @@
       ],
       "reason": null,
       "note": "Карађорђево: Личка, део Светозара Марковића, Бранка Радичевића, део Лењинове.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "b434177268d6",
@@ -73,7 +38,7 @@
       ],
       "reason": null,
       "note": "Б. Топола: део Војвођанске Бригаде јужно од Чантавирског пута, Радничка.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "d61c129a7d13",
@@ -90,15 +55,10 @@
       ],
       "reason": null,
       "note": "Б. Топола : део Васе Пелагића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 0,
@@ -242,6 +202,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]

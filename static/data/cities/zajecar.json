@@ -7,41 +7,6 @@
   },
   "outages": [
     {
-      "id": "094be271c067",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Зајечар",
-      "time": {
-        "start": "09:00",
-        "end": "09:30"
-      },
-      "streets": [
-        "Зајечар",
-        "ул. Милана Миљковића бр. 46"
-      ],
-      "reason": null,
-      "note": "Зајечар, ул. Милана Миљковића бр. 46",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "006a1dc150e0",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Зајечар",
-      "time": {
-        "start": "09:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Село Шипиково"
-      ],
-      "reason": null,
-      "note": "Село Шипиково",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "6800c5665bfc",
       "utility": "electricity",
       "kind": "planned",
@@ -56,7 +21,7 @@
       ],
       "reason": null,
       "note": "Зајечар Насеље Краљевица - 2 Т.Ц (зграда у Авноју Б1)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "8d13c3c73713",
@@ -74,7 +39,7 @@
       ],
       "reason": null,
       "note": "Зајечар, Насеље Краљевица -2 Т.Ц.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "169260de07dc",
@@ -91,7 +56,7 @@
       ],
       "reason": null,
       "note": "Зајечар улице: Обилићев Венац, Истарска, Л.Рибар и део ул.7. Септембра.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "eb41cd103dbd",
@@ -108,7 +73,7 @@
       ],
       "reason": null,
       "note": "Село Шипиково",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "8192ef5140ab",
@@ -125,7 +90,7 @@
       ],
       "reason": null,
       "note": "Зајечар улице: Војводе Путника бр 1,3 и 5, доњи део Тимочке Буне (око Гостопримнице), Н. Пашића непарна од броја 79 до 89 и парна од 108 до 124.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "539d4c99a0b7",
@@ -142,7 +107,7 @@
       ],
       "reason": null,
       "note": "Зајечар улице: Стрељачка, Гробљанска, Граничарска, Ресавска, Љ.Нешића од 149 до броја 159 и горњи део И.Милутиновића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "79a66e489f16",
@@ -159,7 +124,7 @@
       ],
       "reason": null,
       "note": "Зајечар улице: Дубљанска, Јадарска, Гајева, Поп Лукина, део Х.Вељкове од бр 34 до 59 и Ђ.Симеоновића од бр. 40 до бр 44.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "2f91c05ca206",
@@ -176,15 +141,10 @@
       ],
       "reason": null,
       "note": "Зајечар улице: Новосадска, Х.Станкова, Тимочк кеј, Сокобањска, део Подгоричке и део Међумурске.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 2,
@@ -328,6 +288,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 8,
       "waterOutages": 0
     }
   ]

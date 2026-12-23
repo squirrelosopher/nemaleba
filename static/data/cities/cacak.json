@@ -7,42 +7,6 @@
   },
   "outages": [
     {
-      "id": "e5435b4a58c4",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Чачак",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Корисници у делу Мрчајеваца ка Краљеву",
-        "око ауто-плаца Тошић."
-      ],
-      "reason": null,
-      "note": "Корисници у делу Мрчајеваца ка Краљеву, око ауто-плаца Тошић.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "2d290c1729e0",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Чачак",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Корисници на Спомен Парку",
-        "део испод градског гробља."
-      ],
-      "reason": null,
-      "note": "Корисници на Спомен Парку, део испод градског гробља.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b9cef4641774",
       "utility": "electricity",
       "kind": "planned",
@@ -57,15 +21,10 @@
       ],
       "reason": null,
       "note": "Потрошачи у Јездини и Придворици.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 7,
@@ -209,6 +168,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 1,
       "waterOutages": 0
     }
   ]

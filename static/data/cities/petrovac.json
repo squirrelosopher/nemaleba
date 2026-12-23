@@ -7,42 +7,6 @@
   },
   "outages": [
     {
-      "id": "41fb2e3641ae",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Петровац",
-      "time": {
-        "start": "07:30",
-        "end": "15:30"
-      },
-      "streets": [
-        "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)"
-      ],
-      "reason": null,
-      "note": "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "739daa4b03a7",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Петровац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Каменово",
-        "Трновче",
-        "Косанићи и Дубочка Млава"
-      ],
-      "reason": null,
-      "note": "Каменово, Трновче, Косанићи и Дубочка Млава",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "1c3ef9059d90",
       "utility": "electricity",
       "kind": "planned",
@@ -57,7 +21,7 @@
       ],
       "reason": null,
       "note": "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "53988ce466f2",
@@ -74,7 +38,7 @@
       ],
       "reason": null,
       "note": "Манастирица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "5e57a732c80a",
@@ -91,7 +55,7 @@
       ],
       "reason": null,
       "note": "засеоци у Мелници: Дражилоње, Гршљана и Црвени Брег, Витовница, Мелница, Кладурово, Кладурово Велика Претржа, Брезовица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "dd7b4ec0465f",
@@ -108,15 +72,10 @@
       ],
       "reason": null,
       "note": "засеоци у Мелници: Дражилоње, Гршљана и Црвени Брег, Витовница, Мелница, Кладурово, Кладурово Велика Претржа, Брезовица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 0,
@@ -259,6 +218,11 @@
     },
     {
       "date": "2026-12-22",
+      "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
       "electricityOutages": 2,
       "waterOutages": 0
     }

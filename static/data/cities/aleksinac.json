@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "52198c300dfe",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Алексинац",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Село Ћићина од главног пута до трафостанице у селу"
-      ],
-      "reason": null,
-      "note": "Село Ћићина од главног пута до трафостанице у селу",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "d3e6db72fddc",
       "utility": "electricity",
       "kind": "planned",
@@ -40,15 +23,10 @@
       ],
       "reason": null,
       "note": "Села Пруговац, Липовац, Црна Бара и Коњска Пољана",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 0,
@@ -191,6 +169,11 @@
     },
     {
       "date": "2026-12-22",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
       "electricityOutages": 1,
       "waterOutages": 0
     }

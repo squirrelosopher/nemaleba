@@ -7,57 +7,6 @@
   },
   "outages": [
     {
-      "id": "20b6f902786f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Део насељеног места Прештип."
-      ],
-      "reason": null,
-      "note": "Део насељеног места Прештип.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "6dd896ca1062",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "10:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насељена места Велико Крушинце и Срндаље."
-      ],
-      "reason": null,
-      "note": "Насељена места Велико Крушинце и Срндаље.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "0fa625e3ef90",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "10:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Део насељеног места Моравске улице."
-      ],
-      "reason": null,
-      "note": "Део насељеног места Моравске улице.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "00c9919463f1",
       "utility": "electricity",
       "kind": "planned",
@@ -76,7 +25,7 @@
       ],
       "reason": null,
       "note": "Насељена места Ћелије,Суваја,Мајдево ,Грабак,Мало Гркљане.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "777decfbd96c",
@@ -93,7 +42,7 @@
       ],
       "reason": null,
       "note": "Део насељеног места Велики Купци око школе.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "9f22b4ac5a22",
@@ -110,7 +59,7 @@
       ],
       "reason": null,
       "note": "Део индустријске зоне на Јасичком путу око ОМВ пумпеТС зона Д2.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "13abfff1ad04",
@@ -129,15 +78,10 @@
       ],
       "reason": null,
       "note": "Део улице Багдалски венац,Владимира Ђорђевића,Иве Андрића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 3,
@@ -281,6 +225,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 4,
       "waterOutages": 0
     }
   ]

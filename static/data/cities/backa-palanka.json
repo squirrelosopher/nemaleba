@@ -5,31 +5,8 @@
     "nameLatin": "Bačka Palanka",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [
-    {
-      "id": "e1e8b922189c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Бачка Паланка",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Пивнице : Људевита Штура 24-32 и 31-41,Штефаникова 1-19 и 2-34,М.Тита 1-31,Прашка 2-8,Вашариште 11 и бб,Масарикова 1-29 и 2-20,П.Драпшина 1-21 и 2"
-      ],
-      "reason": null,
-      "note": "Пивнице : Људевита Штура 24-32 и 31-41,Штефаникова 1-19 и 2-34,М.Тита 1-31,Прашка 2-8,Вашариште 11 и бб,Масарикова 1-29 и 2-20,П.Драпшина 1-21 и 2",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-23",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-24",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-22",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-23",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
