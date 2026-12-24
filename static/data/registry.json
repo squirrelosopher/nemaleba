@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T14:47:58.094Z",
+  "generatedAt": "2026-12-24T15:36:30.284Z",
   "summary": {
     "date": "2026-12-24",
     "electricityOutages": 162,
-    "waterOutages": 42,
+    "waterOutages": 48,
     "affected": [
       {
         "id": "beograd",
@@ -102,6 +102,22 @@
         }
       },
       {
+        "id": "krusevac",
+        "nameCyrillic": "Крушевац",
+        "electricityOutages": 4,
+        "waterOutages": 4,
+        "days": {
+          "2026-12-24": [
+            3,
+            4
+          ],
+          "2026-12-25": [
+            1,
+            0
+          ]
+        }
+      },
+      {
         "id": "pirot",
         "nameCyrillic": "Пирот",
         "electricityOutages": 6,
@@ -194,22 +210,6 @@
         }
       },
       {
-        "id": "krusevac",
-        "nameCyrillic": "Крушевац",
-        "electricityOutages": 4,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-24": [
-            3,
-            0
-          ],
-          "2026-12-25": [
-            1,
-            0
-          ]
-        }
-      },
-      {
         "id": "leskovac",
         "nameCyrillic": "Лесковац",
         "electricityOutages": 3,
@@ -294,6 +294,22 @@
         }
       },
       {
+        "id": "valjevo",
+        "nameCyrillic": "Ваљево",
+        "electricityOutages": 1,
+        "waterOutages": 2,
+        "days": {
+          "2026-12-24": [
+            1,
+            1
+          ],
+          "2026-12-25": [
+            0,
+            1
+          ]
+        }
+      },
+      {
         "id": "vladicin-han",
         "nameCyrillic": "Владичин Хан",
         "electricityOutages": 3,
@@ -346,18 +362,6 @@
           "2026-12-24": [
             2,
             0
-          ]
-        }
-      },
-      {
-        "id": "valjevo",
-        "nameCyrillic": "Ваљево",
-        "electricityOutages": 1,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-24": [
-            1,
-            1
           ]
         }
       },
@@ -724,6 +728,18 @@
             0
           ]
         }
+      },
+      {
+        "id": "cacak",
+        "nameCyrillic": "Чачак",
+        "electricityOutages": 0,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-24": [
+            0,
+            1
+          ]
+        }
       }
     ]
   },
@@ -876,7 +892,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 84,
-      "waterOutages": 40
+      "waterOutages": 45
     }
   ],
   "providers": [
@@ -1080,6 +1096,26 @@
       "url": "https://vodovodca.rs/",
       "coverage": [
         "cacak"
+      ]
+    },
+    {
+      "id": "jkp-vodovod-krusevac",
+      "utility": "water",
+      "nameCyrillic": "Водовод Крушевац",
+      "phone": "0800 303 037",
+      "url": "https://vodovodks.rs/",
+      "coverage": [
+        "krusevac"
+      ]
+    },
+    {
+      "id": "jkp-vodovod-uzice",
+      "utility": "water",
+      "nameCyrillic": "Водовод Ужице",
+      "phone": "0800 313 100",
+      "url": "https://www.vodovod-ue.co.rs/",
+      "coverage": [
+        "uzice"
       ]
     }
   ],
@@ -2072,15 +2108,6 @@
       ],
       "lastReadAt": "2026-12-22T17:29:48.996Z",
       "unavailableSince": "2026-12-22T22:56:14.342Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-24T10:14:46.962Z",
-      "unavailableSince": "2026-12-24T14:47:58.094Z"
     }
   ]
 }
