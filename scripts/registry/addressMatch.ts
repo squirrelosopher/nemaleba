@@ -78,11 +78,11 @@ function load(): void {
   streetNames = folded;
 }
 
-// Which municipalities a page speaks for. Usually itself; for Belgrade and Niš, every
-// gradska opština inside them, because the page rolls their outages up the same way.
+// Which municipalities a page speaks for: itself, and every gradska opština inside it,
+// because the page rolls their outages up the same way. Belgrade is only its parts; Užice is
+// one beside Sevojno, and was matched against the streets of Sevojno alone.
 function municipalityIds(cityNameCyrillic: string): string[] {
-  const parts = municipalitiesOf(cityNameCyrillic);
-  const names = parts.length > 0 ? [...parts] : [cityNameCyrillic];
+  const names = [cityNameCyrillic, ...municipalitiesOf(cityNameCyrillic)];
 
   return names.flatMap((name) => {
     const place = placeNamed(name, cityNameCyrillic);

@@ -63,6 +63,10 @@ describe('matching against the register', () => {
     expect(match.streets).toEqual(['косте абрашевића']);
   });
 
+  it('finds the streets of a city that is a municipality beside its own part', () => {
+    expect(matchAddresses('Ужице', outage('Ужице', ['Кондина'], 'Ужице')).streets).toEqual(['кондина']);
+  });
+
   it('finds a settlement named in the label', () => {
     const match = matchAddresses('Ниш', outage('Габровац', [], 'Ниш'));
 
