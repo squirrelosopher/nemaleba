@@ -15,6 +15,12 @@ const REQUEST_TIMEOUT_MS = 20_000;
 // against a city losing its page for an hour.
 const RETRY_AFTER_MS = [2_000, 6_000];
 
+// The page with which the firewall that about ten of the waterworks share turns a visitor
+// away. It comes with status 200, so where a page was expected and not JSON it was taken for
+// the utility's own: Užice was reported as a site that had changed shape, on 24 December, by a
+// run that had never seen it.
+const WAITING_PAGE = /location\.reload\(\)[\s\S]*One moment, please/i;
+
 // Enough of an unexpected answer to tell a firewall's page from a site under repair.
 const SNIPPET_LENGTH = 120;
 
@@ -89,7 +95,13 @@ async function fetchOnce(url: string): Promise<string> {
     }
 
     const buffer = await response.arrayBuffer();
-    return new TextDecoder('utf-8').decode(buffer).replace(/^\uFEFF/, '');
+    const body = new TextDecoder('utf-8').decode(buffer).replace(/^\uFEFF/, '');
+
+    if (WAITING_PAGE.test(body)) {
+      throw new SourceUnreachable(`a firewall's waiting page came back for ${url}`);
+    }
+
+    return body;
   } catch (error) {
     if (error instanceof SourceUnreachable) {
       throw error;

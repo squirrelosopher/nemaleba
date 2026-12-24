@@ -18,6 +18,7 @@ import type { OutageSource } from './OutageSource';
 import { VodovodCacakSource } from './vodovodCacak';
 import { VodovodLeskovacSource } from './vodovodLeskovac';
 import { VodovodPozarevacSource } from './vodovodPozarevac';
+import { VodovodUziceSource } from './vodovodUzice';
 
 const bodies = new Map(CAPTURES.map(({ url, name }) => [
   url, readFileSync(`data/fixtures/${name}`, 'utf-8')
@@ -240,6 +241,21 @@ describe('live diagnostics with simulated upstream responses', () => {
     expect(cutOff(runs)).toBe(false);
     expect(cutOff(runs.slice(1))).toBe(true);
   });
+
+  // A page and not a parser: the same answer to a JSON source was always told apart.
+  it.each([new VodovodUziceSource(), new VodovodLeskovacSource(), new BvkBeogradSource()])(
+    '$id does not take a firewall\'s waiting page for a page that changed shape',
+    async (source) => {
+      useFetch(() => new Response(
+        '<html><head><title></title><script>(function(){ setTimeout(function(){ window.location.reload(); }, 5000); }())</script></head><body>One moment, please...</body></html>'
+      ));
+
+      await expect(withoutPauses(collectFrom(source))).resolves.toMatchObject({
+        fault: Fault.Unreachable,
+        unreadable: expect.arrayContaining([expect.stringContaining('waiting page')])
+      });
+    }
+  );
 
   it('reports a parser failure as that source\'s fault, and not by throwing', async () => {
     useFetch(() => new Response('<h3>Kvar na mreži - bez datuma</h3><p>Busije</p>'));
