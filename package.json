@@ -7,7 +7,7 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.scripts.json && tsc -p worker/tsconfig.json",
     "check:sources": "tsx scripts/ci/checkSources.ts",
     "data": "tsx scripts/pipeline.ts",
     "test": "svelte-kit sync && vitest run",
@@ -21,6 +21,7 @@
     "await:deploy": "tsx scripts/ci/awaitDeployment.ts"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@lucide/svelte": "^1.37.0",
     "@playwright/test": "^1.65.2",
     "@sveltejs/adapter-static": "^3.0.10",
@@ -32,7 +33,7 @@
     "tsx": "^4.23.13",
     "typescript": "^6.0.3",
     "vite": "^8.2.2",
-    "vitest": "^3.2.7",
+    "vitest": "^5.1.2",
     "web-push": "^3.6.7"
   },
   "dependencies": {
