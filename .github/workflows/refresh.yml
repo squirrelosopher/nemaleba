@@ -207,8 +207,3 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           MISSED_SLOTS: ${{ needs.build.outputs.missed }}
           DELIVERY: ${{ needs.notify.outputs.delivery }}
-          FAILED_JOBS: >-
-            ${{ needs.build.result == 'failure' && 'build' || '' }}
-            ${{ needs.deploy.result == 'failure' && 'deploy' || '' }}
-            ${{ needs.notify.result == 'failure' && 'notify' || '' }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

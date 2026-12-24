@@ -7,7 +7,6 @@ import {
   describeProblems,
   placeProblems,
   problemsIn,
-  runProblems,
   scheduleProblems,
   sourceProblems,
   track,
@@ -18,6 +17,9 @@ import {
 // A red run mails the maintainer every time; twenty-two in ten days, all for the same
 // expired token, taught them to stop reading. GitHub mails once when the issue opens and
 // once for each comment, and a comment is written only for something new.
+//
+// A run that failed is not reported here. GitHub mails about it by itself, and on 24 December
+// one failed build arrived twice, a minute apart.
 const LABEL = 'data-health';
 const API = 'https://api.github.com';
 
@@ -26,8 +28,7 @@ interface Issue {
   body: string | null;
 }
 
-const { GITHUB_TOKEN, GITHUB_REPOSITORY, MISSED_SLOTS, DELIVERY, FAILED_JOBS, RUN_URL } =
-  process.env;
+const { GITHUB_TOKEN, GITHUB_REPOSITORY, MISSED_SLOTS, DELIVERY } = process.env;
 
 async function github<T>(method: string, path: string, body?: unknown): Promise<T> {
   const response = await fetch(`${API}/repos/${GITHUB_REPOSITORY}${path}`, {
@@ -69,9 +70,7 @@ function titleFor(open: TrackedProblem[]): string {
 async function run(): Promise<void> {
   const now = new Date();
   const labels = new Map(SOURCES.map(({ id, label }) => [id, label]));
-  const failed = (FAILED_JOBS ?? '').split(' ').filter(Boolean);
   const found = [
-    ...runProblems(failed, RUN_URL ?? ''),
     ...scheduleProblems(Number(MISSED_SLOTS ?? 0)),
     ...deliveryProblems(DELIVERY ?? ''),
     ...sourceProblems(await readSourceHealth(), labels, now),

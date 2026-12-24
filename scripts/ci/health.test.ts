@@ -4,7 +4,6 @@ import {
   describeProblems,
   placeProblems,
   problemsIn,
-  runProblems,
   scheduleProblems,
   sourceProblems,
   track,
@@ -53,13 +52,6 @@ describe('what is worth telling the maintainer', () => {
   it('forgives a late slot and not a morning of them', () => {
     expect(scheduleProblems(3)).toEqual([]);
     expect(scheduleProblems(4)).toHaveLength(1);
-  });
-
-  it('names the jobs of a run that failed', () => {
-    expect(runProblems([], 'url')).toEqual([]);
-    expect(runProblems(['build'], 'https://run')).toMatchObject([
-      { key: 'run', detail: 'build failed in https://run' }
-    ]);
   });
 
   it('reports an unknown place only while it is arriving', () => {

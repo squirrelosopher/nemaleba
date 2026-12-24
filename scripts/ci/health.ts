@@ -86,20 +86,6 @@ export function scheduleProblems(missedSlots: number): Problem[] {
   ];
 }
 
-/** `failed` names the jobs of this run that did not work. */
-export function runProblems(failed: string[], runUrl: string): Problem[] {
-  return failed.length === 0
-    ? []
-    : [
-        {
-          key: 'run',
-          title: 'The collection itself fails',
-          detail: `${failed.join(', ')} failed in ${runUrl}`,
-          advice: 'The site keeps serving the last good collection. The log of that job says why.'
-        }
-      ];
-}
-
 /** `outcome` is GitHub's word for how the sending step ended; empty on a push, which sends none. */
 export function deliveryProblems(outcome: string): Problem[] {
   return outcome === 'failure'

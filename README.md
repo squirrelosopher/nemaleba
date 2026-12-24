@@ -186,11 +186,12 @@ something to look at, gets a comment only when something *new* goes wrong, and c
 a day after the last problem was seen. GitHub mails for each of those and for nothing else.
 Reported are a source that has not answered for a day, and at once: a parser that failed, a
 source that went silent, a page that stopped being updated, slots that nobody collected for,
-a place name no register knows, notifications that could not be sent, and a run that failed.
+a place name no register knows, and notifications that could not be sent.
 
-A red run now means the run itself did not work. It used to mean any of the above, on every
-run for as long as it lasted, and twenty-two mails in ten days about one expired token is how
-the one that mattered goes unread.
+A red run now means the run itself did not work, and the mail GitHub sends about it is the only
+one: it is not repeated in the issue. It used to mean any of the above, on every run for as long
+as it lasted, and twenty-two mails in ten days about one expired token is how the one that
+mattered goes unread.
 
 ### Sending exactly once
 
