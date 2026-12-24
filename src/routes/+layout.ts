@@ -1,6 +1,6 @@
 import { browser } from '$app/environment';
 import { base } from '$app/paths';
-import { loadRegistry, REGISTRY_DEPENDENCY } from '$lib/data/outageRepository';
+import { loadRegistry, OUTAGE_DATA } from '$lib/data/outageRepository';
 import type { Registry } from '$lib/domain/city';
 import type { LayoutLoad } from './$types';
 
@@ -12,7 +12,7 @@ export const trailingSlash = 'always';
 let held: { registry: Registry; loadedAt: number } | null = null;
 
 export const load: LayoutLoad = async ({ fetch, depends }) => {
-  depends(REGISTRY_DEPENDENCY);
+  depends(OUTAGE_DATA);
 
   try {
     const loaded = { registry: await loadRegistry(fetch, base), loadedAt: Date.now() };

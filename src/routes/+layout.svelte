@@ -4,12 +4,17 @@
   import { fly } from 'svelte/transition';
   import { cubicOut } from 'svelte/easing';
   import { afterNavigate, beforeNavigate, invalidate } from '$app/navigation';
+  import { base } from '$app/paths';
   import { page } from '$app/state';
   import { PUBLIC_SITE_ORIGIN } from '$env/static/public';
   import { Locale, translator } from '$lib/i18n/translator.svelte';
   import { localePath, pathWithoutLocale } from '$lib/i18n/routing';
   import { registerServiceWorker } from '$lib/notifications/pushClient';
-  import { REGISTRY_DEPENDENCY, REGISTRY_REFRESH_MS } from '$lib/data/outageRepository';
+  import {
+    canReadCity,
+    OUTAGE_DATA,
+    REGISTRY_REFRESH_MS
+  } from '$lib/data/outageRepository';
   import { trail } from '$lib/navigation/trail.svelte';
   import { notificationLog } from '$lib/notifications/notificationLog.svelte';
   import { badgeTab } from '$lib/notifications/tabBadge';
@@ -44,11 +49,17 @@
   // when the tab opened, so arriving is not itself a reason to read it twice.
   let openedAt = 0;
 
-  function refreshRegistryIfOld(): void {
+  async function refreshIfOld(): Promise<void> {
     const readAt = Math.max(data.loadedAt, openedAt);
 
-    if (openedAt > 0 && Date.now() - readAt > REGISTRY_REFRESH_MS) {
-      invalidate(REGISTRY_DEPENDENCY);
+    if (openedAt === 0 || Date.now() - readAt <= REGISTRY_REFRESH_MS) {
+      return;
+    }
+
+    const { city } = page.params;
+
+    if (!city || (await canReadCity(base, city))) {
+      await invalidate(OUTAGE_DATA);
     }
   }
 
@@ -56,7 +67,7 @@
     openedAt = Date.now();
     const onVisible = () => {
       if (document.visibilityState === 'visible') {
-        refreshRegistryIfOld();
+        refreshIfOld();
       }
     };
 
@@ -65,7 +76,7 @@
   });
 
   afterNavigate((navigation) => {
-    refreshRegistryIfOld();
+    refreshIfOld();
     trail.walked(
       navigation.from?.url.pathname ?? null,
       navigation.to?.url.pathname ?? null,

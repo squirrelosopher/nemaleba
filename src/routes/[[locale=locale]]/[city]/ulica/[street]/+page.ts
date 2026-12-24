@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { base } from '$app/paths';
-import { loadCityDataset } from '$lib/data/outageRepository';
+import { loadCityDataset, OUTAGE_DATA } from '$lib/data/outageRepository';
 import { streetNamed } from '$lib/search/streetSearch';
 import type { PageLoad } from './$types';
 
@@ -10,7 +10,9 @@ import type { PageLoad } from './$types';
 // client-side navigation with the dataset already in hand.
 export const prerender = false;
 
-export const load: PageLoad = async ({ fetch, params }) => {
+export const load: PageLoad = async ({ fetch, params, depends }) => {
+  depends(OUTAGE_DATA);
+
   const [dataset, street] = await Promise.all([
     loadCityDataset(fetch, base, params.city),
     // The slug cannot be spelled back into a name -- it is folded, undiacriticked and

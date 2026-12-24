@@ -41,12 +41,14 @@
 
   // Who to call, which is a wider list: nearly every municipality has a water company
   // long before it has a feed worth reading, and its number is the more useful of the two.
-  const water = $derived(waterSource ? undefined : waterUtilityFor(cityId));
+  // The town's own company first: Ruma's waterworks announces for Irig, and Irig still has
+  // one of its own to call.
+  const water = $derived(waterUtilityFor(cityId));
 
   const contacts = $derived(
     [
       electricity ? fromProvider(electricity) : undefined,
-      waterSource ? fromProvider(waterSource) : water ? fromUtility(water) : undefined
+      water ? fromUtility(water) : waterSource ? fromProvider(waterSource) : undefined
     ].filter((contact) => contact !== undefined)
   );
 

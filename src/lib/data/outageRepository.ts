@@ -4,9 +4,11 @@ type Fetcher = typeof fetch;
 
 const HTTP_NOT_FOUND = 404;
 
-// Named by the root layout's load, so a tab that stays open can ask for the registry
-// again without reloading the page.
-export const REGISTRY_DEPENDENCY = 'app:registry';
+// Named by every load that reads collected data, so a tab that stays open can ask for all
+// of it again without reloading the page. The registry says which sources could be read and
+// a city's file holds what they said; refreshed apart, a warning could disappear while the
+// incomplete schedule it was about stayed on screen.
+export const OUTAGE_DATA = 'app:outage-data';
 
 // How old the registry in an open tab may get before the next navigation reads it again.
 // Pages are published every few hours and served with a ten-minute cache, so checking
@@ -28,8 +30,7 @@ export async function loadCityDataset(
   base: string,
   cityId: string
 ): Promise<CityDataset | null> {
-  const path = `${base}/data/cities/${cityId}.json`;
-  const response = await fetcher(path);
+  const response = await fetcher(datasetPath(base, cityId));
 
   if (response.status === HTTP_NOT_FOUND) {
     return null;
@@ -42,6 +43,23 @@ export async function loadCityDataset(
   return (await response.json()) as CityDataset;
 }
 
+/**
+ * Whether a city's schedule can be had right now. Asked before an open tab reads everything
+ * again: on a phone between masts the page then stays as it was, with its own age on it,
+ * rather than turning into an error or passing old rows off as just collected.
+ */
+export async function canReadCity(base: string, cityId: string): Promise<boolean> {
+  try {
+    return (await fetch(datasetPath(base, cityId))).ok;
+  } catch {
+    return false;
+  }
+}
+
+function datasetPath(base: string, cityId: string): string {
+  return `${base}/data/cities/${cityId}.json`;
+}
+
 // Straight from the network, past whatever the browser is holding. A notification is
 // sent the moment the data is collected, while the page carrying it is published a
 // minute later and then cached for ten, so a reader who taps at once can be looking at
@@ -51,7 +69,7 @@ export async function reloadCityDataset(
   cityId: string
 ): Promise<CityDataset | null> {
   try {
-    const response = await fetch(`${base}/data/cities/${cityId}.json`, { cache: 'reload' });
+    const response = await fetch(datasetPath(base, cityId), { cache: 'reload' });
 
     return response.ok ? ((await response.json()) as CityDataset) : null;
   } catch {
