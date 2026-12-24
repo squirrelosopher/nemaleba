@@ -489,8 +489,10 @@ No single source can stop the publish, and none is taken at its word when someth
 | `silent` | read without trouble and gave nothing, where the last readable run gave something |
 
 `registry.json` carries the cities behind each in `unavailable`, and the site says there that
-the data is not confirmed instead of "no outages". Only when more than half of the sources are
-unreachable at once is nothing published: that is this end's network and not theirs.
+the data is not confirmed instead of "no outages". Only when not one source can be reached is
+nothing published: that is this end's network and not theirs. Many failing together is not. About
+ten of the waterworks sit behind the same firewall, and when it turns a run away the rest of the
+country still gets its page.
 
 **A page can be wrong only in its age.** BVK's own cache served its page of 29 September
 until 24 December: it answered 200, it parsed, it gave thirteen rows an hour, every check

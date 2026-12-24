@@ -10,7 +10,7 @@ import { isoDate } from '../time/serbianDate';
 import { BvkBeogradSource } from './bvkBeograd';
 import { EpsDistribucijaSource } from './epsDistribucija';
 import { checkSource } from './checkSource';
-import { collectFrom } from './collectSource';
+import { collectFrom, cutOff } from './collectSource';
 import { JkpGornjiMilanovacSource } from './jkpGornjiMilanovac';
 import { NaissusNisSource } from './naissusNis';
 import { SOURCES } from './outageSources';
@@ -53,10 +53,14 @@ beforeEach(() => {
   vi.useFakeTimers({ now: CAPTURED_AT, toFake: ['setTimeout', 'clearTimeout', 'Date'] });
 });
 
+function check(source: OutageSource, previous: SourceHealth = {}) {
+  return withoutPauses(checkSource(source, previous));
+}
+
 // Lets the pauses between attempts pass at once, while real responses are still read.
-async function check(source: OutageSource, previous: SourceHealth = {}) {
+async function withoutPauses<T>(started: Promise<T>): Promise<T> {
   let settled = false;
-  const work = checkSource(source, previous).finally(() => {
+  const work = started.finally(() => {
     settled = true;
   });
 
@@ -215,6 +219,26 @@ describe('live diagnostics with simulated upstream responses', () => {
     expect(result.fault).toBe(Fault.Frozen);
     expect(result.branches).toContain('Лесковац');
     expect(result.branches).not.toContain('Београд');
+  });
+
+  // 24 December: ten waterworks behind one firewall refused a run and an eleventh timed out.
+  // The electricity had been read, and nothing was published.
+  it('publishes what it could read, however many of the others refuse', async () => {
+    const electricity = new EpsDistribucijaSource();
+    useFetch((url) =>
+      EPS_FEED.test(url)
+        ? new Response(quietEpsFor(url))
+        : new Response('<html>One moment, please...</html>')
+    );
+    const runs = [await collectFrom(electricity)];
+
+    for (const source of [new NaissusNisSource(), new VodovodCacakSource()]) {
+      runs.push(await withoutPauses(collectFrom(source)));
+    }
+
+    expect(runs.map(({ fault }) => fault)).toEqual([null, Fault.Unreachable, Fault.Unreachable]);
+    expect(cutOff(runs)).toBe(false);
+    expect(cutOff(runs.slice(1))).toBe(true);
   });
 
   it('reports a parser failure as that source\'s fault, and not by throwing', async () => {

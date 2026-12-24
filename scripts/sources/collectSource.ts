@@ -61,6 +61,16 @@ export async function collectFrom(source: OutageSource): Promise<SourceRunResult
   }
 }
 
+/**
+ * Whether it is this machine that has no network, in which case the site already being served
+ * is better than one that knows nothing. It used to be enough that half of the sources failed.
+ * On 24 December a firewall ten of the waterworks share turned one run away, an eleventh timed
+ * out, and the electricity of the whole country, read without trouble, was not published.
+ */
+export function cutOff(runs: SourceRunResult[]): boolean {
+  return runs.every(({ fault, outages }) => fault === Fault.Unreachable && outages.length === 0);
+}
+
 // A source of one feed; those of several judge each feed themselves, since a fresh one would
 // vouch here for a frozen one beside it.
 function frozenSince(source: OutageSource, outages: RawOutage[]): string | null {

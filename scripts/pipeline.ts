@@ -46,7 +46,7 @@ import {
   readUnknownPlaces,
   writeUnknownPlaces
 } from './registry/unknownPlaces';
-import { collectFrom, type SourceRunResult } from './sources/collectSource';
+import { collectFrom, cutOff, type SourceRunResult } from './sources/collectSource';
 import { SOURCES } from './sources/outageSources';
 import { isoDate } from './time/serbianDate';
 
@@ -71,11 +71,6 @@ async function loadPreviousRegistry(): Promise<Registry | undefined> {
   }
 }
 
-// Losing this many at once is this machine's network and not theirs: on 26 and 27 November
-// ten of the eighteen "failed" in the same minute and were all back an hour later. The site
-// already being served is better than one that knows nothing.
-const MAX_SHARE_UNREACHABLE = 0.5;
-
 // Every source is a different host, so waiting for each in turn spent the run idle: the
 // eighteen of them answer in seventeen seconds one after another and in three at once.
 //
@@ -90,11 +85,9 @@ async function collectAll(): Promise<Collection> {
     questioned(run, previous)
   );
 
-  const unreachable = runs.filter(({ fault, outages }) => fault === Fault.Unreachable && outages.length === 0);
-
-  if (unreachable.length > SOURCES.length * MAX_SHARE_UNREACHABLE) {
-    unreachable.forEach(({ source, unreadable }) => console.error(`  ${source.id}: ${unreadable[0]}`));
-    throw new Error(`${unreachable.length} of ${SOURCES.length} sources unreachable; publishing nothing`);
+  if (cutOff(runs)) {
+    runs.forEach(({ source, unreadable }) => console.error(`  ${source.id}: ${unreadable[0]}`));
+    throw new Error('not one source could be reached; publishing nothing');
   }
 
   const current: SourceHealth = {};
