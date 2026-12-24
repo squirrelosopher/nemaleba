@@ -15,9 +15,8 @@ Copy `.env.example` to `.env` before running `npm run check`: the public variabl
 exist for `$env/static/public` to declare them, though they can be left empty. Nothing
 else needs them — the push keys only matter if you are working on notifications.
 
-The dataset is committed, so the site has real data without touching any source. Node 20
-builds the site; Wrangler refuses to run on anything below 22, so keep both available and
-switch only for `worker/` commands.
+The dataset is committed, so the site has real data without touching any source. Use Node 24
+(`nvm use` reads `.nvmrc`).
 
 ## Browser tests
 
@@ -47,12 +46,15 @@ rows. Nothing else changes.
 2. Write `scripts/sources/<name>.ts` implementing `OutageSource`, and a parser under
    `scripts/parsing/` if the announcements need one. Several existing parsers
    (`waterProse.ts`, `vikAnnouncement.ts`) already handle common shapes.
-3. Add it to `SOURCES` in `scripts/pipeline.ts`.
-4. Capture a fixture: add the URL to `scripts/dev/captureFixtures.ts` and run
-   `npm run fixtures`. Capture under the same user agent the source really sends —
-   four of them answer the collector's own agent with an error and a browser one with the
-   page.
+   Pass WordPress posts through `readAnnouncements`, which shows an announcement in its own
+   words when your parser finds nothing in it. List every city it writes rows for in
+   `coverage`, and set `newestWithinDays` if the utility is busy enough to have one.
+3. Add it to `SOURCES` in `scripts/sources/outageSources.ts`.
+4. Capture a fixture: add the URL to `scripts/dev/sourceFixtures.ts` and run
+   `npm run fixtures`.
 5. Add a case to `scripts/parsing/parsers.test.ts` and run `npm test`.
+6. Lay the parsed rows beside the page. Seven sources here once parsed without an error,
+   gave a healthy number of rows, and left out the outage of the day.
 
 A source without a fixture is a source nobody can change safely. The parser tests are the
 only check that catches a parser quietly changing its mind, because the source-health

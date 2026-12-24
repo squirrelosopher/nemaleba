@@ -17,20 +17,27 @@
 | Water | ЈКП Водовод Инђија | WordPress REST API, categories `хаварије` and `радови` |
 | Water | ЈКП Водовод Бор | WordPress REST API, category `radovi-dnevni` |
 | Water | ЈКП Горњи Милановац | WordPress REST API, category `сервисне-информације` |
+| Water | ЈКП ВиК Зрењанин | WordPress REST API, category `vesti`: a daily list, and prose for the large ones |
+| Water | ЈКП Водовод Ваљево | WordPress REST API, in Latin script |
+| Water | ЈП Водовод Врање | WordPress REST API |
+| Water | ЈП Јединство Кладово | WordPress REST API, service information |
+| Water | ЈКП Водовод Чачак | WordPress REST API: planned works in the title, faults in one post rewritten daily |
+| Water | ЈКП Водовод Лесковац | HTML scrape of `servisne-informacije.php` |
+| Water | ЈКП Водовод Пожаревац | HTML scrape of `/vesti` |
 
 Candidate utilities come from the industry body's own member directory at
 udruzenjevodovoda.org/clanovi, which is the only reliable list; the domains follow no
 naming pattern. Of the 36 members listed, eleven answer on `/wp-json/wp/v2/posts`, and of
-those only some publish outages in a category worth reading: Čačak posts them as images
-with no text at all, Loznica's `Kvarovi` stopped in 2019 and Zaječar's in 2023, and
-Zrenjanin and Valjevo file everything under a single `Vesti`.
+those only some publish outages in a category worth reading: Loznica's `Kvarovi` stopped in
+2019 and Zaječar's in 2023.
 
-Bor serves `403` to the collector's own user agent while answering a browser one, so it is
-the single source fetched under `BROWSER_USER_AGENT`. Its daily work plan is the richest
-water feed of the lot, which is what buys the exception.
+Every source is asked with a browser's user agent, because a third of these hosts refuse
+one that says it is a collector (`scripts/sources/httpClient.ts`).
 
-Ruma covers its villages as well as the town, so one source answers for several places at
-once. Inđija splits faults and planned works into two categories, the same shape as BVK,
+Ruma's waterworks supplies two municipalities and Novi Sad's announces for Sremski
+Karlovci as well, so one source answers for several pages. A settlement in a title is looked
+up in the address register to find whose it is: Врдник is Irig's.
+Inđija splits faults and planned works into two categories, the same shape as BVK,
 which is where its `OutageKind` comes from. Gornji Milanovac files the water report in the
 same category as funeral notices, so the title has to be matched before the body is read,
 and only the `ВОДОСНАБДЕВАЊЕ` section of it.
@@ -52,10 +59,11 @@ names only what the page's rows were read from, which is a scraped source or not
 Aleksinac cites electricity alone. *To report a fault* also answers for the municipalities
 no water source covers, out of `src/lib/domain/waterUtilities.ts` -- a contacts-only
 directory of name and number per city, kept out of `registry.json` because it is static
-and would otherwise be inlined into all 885 prerendered pages. A city a scraped source
-covers is deliberately absent from it: that number already travels with the provider, and
-recording it twice is how the two drift apart. A municipality in neither list shows
-electricity alone rather than a number nobody answers.
+and would otherwise be inlined into all 885 prerendered pages. A city whose own utility is
+scraped is deliberately absent from it: that number already travels with the provider, and
+recording it twice is how the two drift apart. Irig is in both, being announced for by Ruma
+and having a utility of its own, and there the local number is the one shown. A municipality
+in neither list shows electricity alone rather than a number nobody answers.
 
 BVK publishes two pages: `/kvarovi-na-mrezi/` (current faults, mapped to
 `OutageKind.Emergency`) and `/planirani-radovi/` (announced works, mapped to
@@ -131,15 +139,48 @@ Adding a utility means adding one `OutageSource` implementation. Nothing else ch
 
 ## Deployment
 
-GitHub Pages, driven by `.github/workflows/refresh.yml`. Five jobs:
+GitHub Pages, driven by `.github/workflows/refresh.yml`. Four jobs:
 
 | job | runs on | does |
 | --- | --- | --- |
-| `build` | the schedule, the Worker's dispatch and pushes to `main` | tests the parsers, collects outages, builds the site |
+| `build` | the Worker's dispatch, `clock.yml` and pushes to `main` | tests the parsers, collects outages, builds the site |
 | `deploy` | after `build` | publishes it to Pages |
 | `notify` | every run, after `deploy` | waits for the deployment to serve this build, sends pending notifications (never on a push), commits the refreshed dataset back |
-| `ledger` | after `build` | fails the run if a place name arrived that no register knows |
-| `freshness` | after `build` | fails the run if the previous collection is older than it should be |
+| `health` | every run, last | keeps one issue up to date with whatever needs a look |
+
+### What starts a run
+
+The Cloudflare Worker's cron does, on the hours in `scripts/ci/schedule.ts`: hourly from 03
+to 09 UTC, every second hour to 20, nothing overnight. GitHub's own `schedule` drops most of
+the runs it is given, so it is only the cover: `clock.yml` asks three times an hour whether
+a slot has passed that nobody collected for, and starts the refresh if so.
+
+**The Worker's GitHub token** is what lets it start a workflow, and when it stops working the
+collections fall back to the few GitHub gets round to. It expired on 16 December 2026, ninety
+days after it was made, and the site went from thirteen collections a day to three. Make the
+next one a *fine-grained* token for this repository alone, with **Actions: read and write**
+and **no expiration**, and give it to the Worker:
+
+```
+cd worker
+npx wrangler secret put GITHUB_TOKEN
+```
+
+Wrangler asks for the value after the command. Typed as part of the command it becomes the
+secret's *name*, which Cloudflare shows to anybody who can open the dashboard.
+
+### Being told when something is wrong
+
+The `health` job keeps a single issue labelled `data-health`. It opens when there is
+something to look at, gets a comment only when something *new* goes wrong, and closes itself
+a day after the last problem was seen. GitHub mails for each of those and for nothing else.
+Reported are a source that has not answered for a day, and at once: a parser that failed, a
+source that went silent, a page that stopped being updated, slots that nobody collected for,
+a place name no register knows, notifications that could not be sent, and a run that failed.
+
+A red run now means the run itself did not work. It used to mean any of the above, on every
+run for as long as it lasted, and twenty-two mails in ten days about one expired token is how
+the one that mattered goes unread.
 
 ### Sending exactly once
 
@@ -185,9 +226,11 @@ recorded against them, and records each card as its push service answers:
 So one reader's failed push no longer hides the outage from them because someone else's
 went through: a dead or rate-limited push service costs that reader a delay rather than
 a silent miss. An outage leaves the ledger a day after its date, by which time no run
-announces it again. The ledger before this one was a bare list of outage ids; it is read
-as delivered to everyone, so the change repeats nothing, and those entries drop out once
-`notify` finds their outages gone from every dataset.
+announces it again.
+
+A card that groups every city opens the notifications list, and the list holds only what the
+card brought. On a heavy day the card first says less about each outage and then leaves some
+out; those are not recorded, and go out with the next run.
 
 ### A replaced subscription follows the reader
 
@@ -242,8 +285,7 @@ notification button disables itself rather than failing on tap:
 | `PUSH_ADMIN_ORIGIN` / `PUSH_ADMIN_TOKEN` | lets the job read subscribers from the Worker |
 
 The dataset is committed back by the workflow's own `GITHUB_TOKEN`, which needs
-`contents: write` — already declared at the top of the workflow. Settings → Actions →
-General → Workflow permissions must allow read and write for that to hold.
+`contents: write` — declared on the one job that commits. Every other job reads only.
 
 ### Compute budget
 
@@ -251,9 +293,9 @@ Thirteen runs a day, not twenty-four, and the schedule says why: measured over t
 announcements in `data/fixtures`, 07:00 and 08:00 local carry a third of the day and
 nothing has ever been published between 23:00 and 05:00.
 
-GitHub bills each job rounded up to the whole minute, and a run is four jobs, so the
-arithmetic matters: roughly 390 runs a month against an allowance of 2,000 minutes on a
-private repository. Public repositories are unmetered.
+Public repositories are not billed for Actions minutes, so the reason to keep runs few is
+the eighteen sites being read, not the cost. On a private repository it would matter: a run
+is four jobs, each rounded up to the minute, against an allowance of 2,000 a month.
 
 ## Working on another machine
 
@@ -267,9 +309,8 @@ npm run dev
 That is enough to run and develop the site. The dataset is committed, so the app has
 real data without touching any source.
 
-Two Node versions are involved. The site builds on Node 20; Wrangler refuses to run on
-anything below 22, so keep both available (`nvm install 20 && nvm install 22`) and switch
-only for `worker/` commands.
+Node 24, as `.nvmrc` says; `nvm use` picks it up, and so do the workflows. Wrangler runs on
+it too.
 
 ### What is not in the repository
 
@@ -306,7 +347,7 @@ subscriber.
 | --- | --- |
 | repository and CI | github.com/squirrelosopher/nemaleba |
 | site | GitHub Pages, published by the `deploy` job |
-| refresh schedule | the two crons in `.github/workflows/refresh.yml` |
+| refresh schedule | the Worker's crons in `worker/wrangler.toml`, covered by `.github/workflows/clock.yml` |
 | push subscriptions | Cloudflare Worker `nemaleba-push` + D1 `nemaleba-subscriptions` |
 | secrets | GitHub Actions secrets; `ADMIN_TOKEN` also a Wrangler secret |
 
@@ -318,6 +359,10 @@ npm run notify      push new outages to subscribers
 npm run await:deploy  wait until Pages serves the build just made (CI only)
 npm run dev         dev server, incl. local /api/push/subscribe
 npm run build       static build into build/
+npm test            parsers, pipeline, notifications and the Worker
+npm run check       types: the site, the scripts and the Worker
+npm run test:e2e    Android, iPhone and iPad browsers against the last build
+npm run check:sources  read every live source once and say what it gave
 npm run push:keys   generate VAPID keys
 npm run push:test   send one notification to local subscribers
 ```
@@ -423,13 +468,39 @@ would have been misled by us.
 
 ## Source health
 
-`npm run data` records how many entries each source produced in
-`static/data/sources.json`. If a source that has produced entries before returns none,
-the run exits non-zero and publishes nothing.
+No single source can stop the publish, and none is taken at its word when something is off.
+`static/data/sources.json` records how each one was read, and these make it *unverified*:
 
-That case is almost always a broken parser rather than a quiet day, and publishing it
-would tell every visitor their power is fine — the worst way for this site to be wrong.
-Set `ALLOW_EMPTY_SOURCES=1` to publish anyway when the silence is genuine.
+| fault | what happened |
+| --- | --- |
+| `unreachable` | the host refused, timed out or answered with something else, three times over |
+| `frozen` | it answers, but its newest announcement is older than that utility ever goes without one |
+| `parser` | the page changed shape: the parser threw, or a part that lists outages gave none |
+| `silent` | read without trouble and gave nothing, where the last readable run gave something |
+
+`registry.json` carries the cities behind each in `unavailable`, and the site says there that
+the data is not confirmed instead of "no outages". Only when more than half of the sources are
+unreachable at once is nothing published: that is this end's network and not theirs.
+
+**A page can be wrong only in its age.** BVK's own cache served its page of 29 September
+until 24 December: it answered 200, it parsed, it gave thirteen rows an hour, every check
+was green, and Belgrade was told for three months that it had no water outages. BVK is now
+asked at an address its cache has not seen, and age is judged page by page, so that a fresh
+page does not vouch for a frozen one beside it: BVK's list of faults by its newest fault, each
+of EPS's pages by the day printed on it. A busy utility with a single feed states how recent
+its newest announcement has to be (`newestWithinDays`).
+
+**An announcement no parser takes apart is still shown**, in the utility's own words
+(`scripts/parsing/unparsedAnnouncement.ts`). On 17 December all of Zrenjanin was without
+water from nine to noon; the notice was prose where the parser looked for a list, and the
+page said nothing.
+
+**What was announced for today and later outlives a bad hour.** When a source cannot be read
+the site keeps, for up to a day, the rows it already knew about dated today or later. Past
+ones are never carried, so yesterday's outage is not shown as today's.
+
+Set `ALLOW_EMPTY_SOURCES=1` for a run whose silence is known to be genuine; a source that is
+silent by nature says so with `silenceIsExpected`.
 
 ## Preferences and subscription state
 
@@ -456,8 +527,6 @@ npx wrangler secret put ADMIN_TOKEN
 npx wrangler deploy
 ```
 
-Wrangler needs Node 22 or newer, which is ahead of what the site itself builds on.
-
 Schema changes live in `worker/migrations` and are named `vMAJOR.MINOR.PATCH__what.sql`.
 Wrangler applies the ones a database has not seen and records them in a `d1_migrations`
 table, so `migrations apply` is safe to run repeatedly and says what is outstanding:
@@ -469,17 +538,13 @@ npx wrangler d1 migrations list nemaleba-subscriptions --remote
 Nothing applies them for you. No CI job touches the Worker or the database, so a schema
 change is a deliberate step taken before the deploy that depends on it.
 
-There is one migration, and it describes the whole schema. It was four — an init and three
-follow-ups that added the comments table, `comments.address_hash` and
-`user_preferences.notify_grouped` — collapsed on the move to GitHub, while no database
-outside development had anything worth keeping. A database migrated through the four has
-the same tables, columns, types and defaults; only the column *order* differs, since
-`ALTER TABLE` appends, and nothing reads a column by position.
+`v1.0.0__init.sql` describes the whole schema as it was at the move to GitHub. From there on
+each change is a new file rather than an edit of an earlier one: the first is all `CREATE
+TABLE IF NOT EXISTS`, which is safe to re-run but cannot alter a table that already exists.
 
-From here on, write each migration as a new file rather than editing an earlier one.
-`v1.0.0__init.sql` is all `CREATE TABLE IF NOT EXISTS`, which is safe to re-run but cannot
-alter a table that already exists — adding a column to a live table needs its own
-`ALTER TABLE` migration.
+Every write goes through a rate limit of twenty a minute from one address (`WRITE_LIMITER`).
+The free database takes a hundred thousand writes a day from everybody together, and one
+script could have spent them.
 
 `ALLOWED_ORIGIN` is a comma separated list, so the Pages URL and the custom domain can
 both call the Worker without a redeploy between them. A newly created workers.dev
@@ -490,7 +555,7 @@ Then set `PUBLIC_API_ENDPOINT` and `PUBLIC_VAPID_KEY` at build time, and
 `VAPID_PRIVATE_KEY`, `PUSH_ADMIN_ORIGIN`, `PUSH_ADMIN_TOKEN` as Actions secrets.
 
 Locally, `npm run dev` serves the same routes under `/api` and stores state in
-`.cache/`, so both push and confirmations work without Cloudflare.
+`.cache/`, so push and comments work without Cloudflare.
 
 ### Where a notification opens
 
@@ -585,35 +650,15 @@ as generated output. The sitemap lists the bare Latin URLs plus `/sr-cyr` and `/
 Latin alias is left out because it points back at the bare URL, and the notification pages
 are excluded as private to the reader.
 
-## Confirmations (backend only, UI removed)
-
-The report control was removed from the UI. The Worker routes and the `confirmations`
-table remain, so re-enabling means re-adding the client component — nothing server-side
-needs rebuilding.
-
-Votes are keyed by outage id and an anonymous voter id generated in the browser
-(`nemaleba:voter`), stored in the same D1 database.
-
-Counts are shared: the number comes from `COUNT(*)` over all voters in D1, so every
-visitor sees the same value. `localStorage` holds only the anonymous voter id, never the
-count. **This requires the Worker to be deployed** — with no reachable API the buttons
-disable themselves rather than silently failing.
-
-Two further caveats:
-
-- Outage ids are content hashes of the source text. If a utility edits an announcement,
-  the id changes and its confirmations no longer match.
-- An anonymous voter id only stops casual double-voting. It is not abuse-proof; add
-  IP-based rate limiting in the Worker (`CF-Connecting-IP`) before promoting the counts
-  to anything load-bearing.
+## The Worker's routes
 
 | Route | Purpose |
 | --- | --- |
-| `POST /push/subscribe` | store or clear a push subscription |
+| `POST /push/subscribe` | store, replace or clear what an endpoint follows |
 | `GET /push/cities` | cities an endpoint is subscribed to |
-| `GET /subscribers` | token-protected, used by Actions to fan out |
-| `GET /confirmations` | counts for a batch of outage ids |
-| `POST /confirm` | toggle one confirmation |
+| `GET`, `POST /push/preferences` | language, utilities and grouping of an endpoint |
+| `GET`, `POST /comments` | a municipality's comments of the last day |
+| `GET`, `DELETE /subscribers` | token-protected, used by Actions to fan out and to drop dead endpoints |
 
 iOS delivers web push only to PWAs added to the Home Screen. Desktop needs the browser
 process alive; Android does not.
