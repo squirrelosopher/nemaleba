@@ -2,7 +2,7 @@ name: Check live sources
 
 # Reads every source once from GitHub's network and says what it got, for when a source
 # misbehaves there and not at home. By hand only: every collection already records the same
-# thing, and a daily red run because one of eighteen sites did not answer told nobody
+# thing, and a daily red run because one of twenty sites did not answer told nobody
 # anything.
 on:
   workflow_dispatch:

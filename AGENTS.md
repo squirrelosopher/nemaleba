@@ -94,7 +94,7 @@ and record it in the plan. Do not offer a menu of unrelated alternatives.
 | Build | `npm run build` | Prerenders about 790 pages into `build/` |
 | Browsers | `npm run build && npm run test:e2e` | Android, iPhone and iPad profiles, under a minute |
 | UI | `npm run dev` → http://localhost:5173 | `?fail` on a city URL shows the error page |
-| Live collection | `npm run data` | **Hits 18 live utility sites and rewrites `static/data/`**. Run it only when the task needs live behaviour, and keep its output out of the change. |
+| Live collection | `npm run data` | **Hits 20 live utility sites and rewrites `static/data/`**. Run it only when the task needs live behaviour, and keep its output out of the change. |
 
 Evidence rules:
 

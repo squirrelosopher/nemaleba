@@ -10,11 +10,13 @@ import { FeedReading, parseEpsFeed } from './epsTable';
 import { parseGornjiMilanovacReport } from './jkpGornjiMilanovac';
 import { parseIndjijaAnnouncement } from './vodovodIndjija';
 import { parseKladovoNotice } from './jedinstvoKladovo';
+import { parseKrusevacNotice } from './vodovodKrusevac';
 import { parseLeskovacNotices } from './vodovodLeskovac';
 import { parseNisAnnouncement } from './naissusNis';
 import { parseNoviSadAnnouncement } from './vikNoviSad';
 import { parsePozarevacNotices } from './vodovodPozarevac';
 import { parseRumaAnnouncement } from './vodovodRuma';
+import { parseUziceNotice, readUziceArticle } from './vodovodUzice';
 import { parseValjevoAnnouncement } from './vodovodValjevo';
 import { parseVikAnnouncement } from './vikAnnouncement';
 import { parseVranjeAnnouncement } from './vodovodVranje';
@@ -221,6 +223,28 @@ const CASES: Case[] = [
   {
     name: 'Водовод Пожаревац',
     parse: () => parsePozarevacNotices(text('pozarevac.html'), 'https://vodovod012.rs/vesti')
+  },
+  {
+    name: 'Водовод Крушевац',
+    parse: () =>
+      (JSON.parse(text('krusevac.json')) as { date: string; content: string }[]).flatMap(
+        ({ date, content }) =>
+          parseKrusevacNotice(content, date, 'https://vodovodks.rs/sr/informations/info-servis')
+      )
+  },
+  {
+    name: 'Водовод Ужице',
+    parse: () =>
+      [1, 2, 3, 4, 5].flatMap((place) => {
+        const article = readUziceArticle(text(`uzice-${place}.html`), '2026-12-24');
+
+        return parseUziceNotice(
+          article.title,
+          article.content,
+          article.postedAt,
+          'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/x'
+        );
+      })
   },
   // Pančevo also reads a date from its own title and hands it over as `statedDate`; the
   // fixture case leaves it out, so both run the prose parser's own reading of the day.

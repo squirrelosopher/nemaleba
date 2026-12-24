@@ -7,11 +7,13 @@ import { VikNoviSadSource } from './vikNoviSad';
 import { VodovodBorSource } from './vodovodBor';
 import { VodovodCacakSource } from './vodovodCacak';
 import { VodovodIndjijaSource } from './vodovodIndjija';
+import { VodovodKrusevacSource } from './vodovodKrusevac';
 import { VodovodLeskovacSource } from './vodovodLeskovac';
 import { VodovodPancevoSource } from './vodovodPancevo';
 import { VodovodPozarevacSource } from './vodovodPozarevac';
 import { VodovodRumaSource } from './vodovodRuma';
 import { VodovodSremskaMitrovicaSource } from './vodovodSremskaMitrovica';
+import { VodovodUziceSource } from './vodovodUzice';
 import { VikKragujevacSource } from './vikKragujevac';
 import { VikZrenjaninSource } from './vikZrenjanin';
 import { VodovodValjevoSource } from './vodovodValjevo';
@@ -36,5 +38,7 @@ export const SOURCES: OutageSource[] = [
   new VodovodLeskovacSource(),
   new VodovodPozarevacSource(),
   new JedinstvoKladovoSource(),
-  new VodovodCacakSource()
+  new VodovodCacakSource(),
+  new VodovodKrusevacSource(),
+  new VodovodUziceSource()
 ];

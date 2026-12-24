@@ -6,9 +6,11 @@ import { parseNisAnnouncement } from './naissusNis';
 import { announcementAsText } from './unparsedAnnouncement';
 import { parseNoviSadAnnouncement } from './vikNoviSad';
 import { parseCacakNotice } from './vodovodCacak';
+import { parseKrusevacNotice } from './vodovodKrusevac';
 import { parseLeskovacNotices } from './vodovodLeskovac';
 import { parsePozarevacNotices } from './vodovodPozarevac';
 import { parseRumaAnnouncement } from './vodovodRuma';
+import { parseUziceNotice, readUziceArticle, uziceArticlePaths } from './vodovodUzice';
 import { parseWaterProse } from './waterProse';
 
 // Announcements the utilities really published in late 2026 and the site did not show, or
@@ -208,6 +210,157 @@ describe('BVK', () => {
   it('does not take a maintenance page for a day without faults', () => {
     expect(parseBvkFaults('<h1>Сајт је у изради</h1>', SOURCE).unreadable).toHaveLength(1);
     expect(parseBvkPlannedWorks('<h1>Сајт је у изради</h1>', SOURCE).unreadable).toHaveLength(1);
+  });
+});
+
+describe('Kruševac', () => {
+  const read = (content: string, posted = '2026-12-24') =>
+    parseKrusevacNotice(content, posted, SOURCE);
+  const places = (rows: RawOutage[]) => rows.map((row) => [row.areaLabel, ...row.streets]);
+
+  it('gives every settlement of a notice a row with its own streets', () => {
+    const rows = read(
+      '<p>Због санације квара на водоводној мрежи дана 24.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Милића од Мачве; Пакашница - Војводе Мишића (од касарне до краја насеља) и пратеће улице; Себечевац.</p>'
+    );
+
+    expect(places(rows)).toEqual([
+      ['Крушевац', 'Милића од Мачве'],
+      ['Пакашница', 'Војводе Мишића (од касарне до краја насеља) и пратеће улице'],
+      ['Крушевац', 'Себечевац']
+    ]);
+    expect(rows.every(({ time }) => time?.start === '08:00' && time.end === '15:00')).toBe(true);
+    expect(rows.every(({ kind }) => kind === OutageKind.Emergency)).toBe(true);
+  });
+
+  it('reads a list that goes on in the next paragraph', () => {
+    expect(
+      places(
+        read(
+          '<p>Због реконструкције водоводне мреже дана 06.11.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац -</p><p>Милетине буне (од Краља Милутина до Цанкареве), Хиландарска.</p>'
+        )
+      )
+    ).toEqual([['Крушевац', 'Милетине буне (од Краља Милутина до Цанкареве)', 'Хиландарска']]);
+  });
+
+  it('keeps the hours of each part of a sentence that gives two', () => {
+    const rows = read(
+      '<p>Због оштећења водоводне мреже дана 04.09.2026. године, до 18.00 часова без воде ће бити Здравиње, а до 20.00 часова без воде ће бити део Падежа (од Дома до краја села) и Вратаре.</p>'
+    );
+
+    expect(rows.map(({ date, time, streets }) => [date, time?.end, streets])).toEqual([
+      ['2026-09-04', '18:00', ['Здравиње']],
+      ['2026-09-04', '20:00', ['део Падежа (од Дома до краја села)', 'Вратаре']]
+    ]);
+  });
+
+  it('does not lose a list to the water tank mentioned inside it', () => {
+    expect(
+      places(
+        read(
+          '<p>Дана 24.08.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Пушкинова, Босанска где je за кориснике постављене цистерна са пијаћом водом код вртића, Саве Мркаља.</p>'
+        )
+      )
+    ).toEqual([['Крушевац', 'Пушкинова', 'Босанска', 'Саве Мркаља']]);
+  });
+
+  it('names both villages of "Велика и Мала Врбница"', () => {
+    expect(
+      places(read('<p>Дана 18.03.2026. године без воде ће бити Жабаре, Велика и Мала Врбница.</p>'))
+    ).toEqual([['Крушевац', 'Жабаре', 'Велика Врбница', 'Мала Врбница']]);
+  });
+
+  it('shows a warning in its own words, without a street it does not promise', () => {
+    const rows = read(
+      '<p>Дана 30.11.2026. године, у сеоским насељима Станци, Бован и Пасјак може доћи до привременог прекида у водоснабдевању.</p>'
+    );
+
+    expect(rows).toMatchObject([{ date: '2026-11-30', areaLabel: 'Крушевац', streets: [] }]);
+    expect(rows[0].note).toContain('Станци, Бован и Пасјак');
+  });
+
+  it.each([
+    '<p>За кориснике који су остали без воде биће постављене цистерне са пијаћом водом на следећим локацијама:</p><p>- Срње – код продавнице;</p>',
+    '<p>Услед извођења радова одређује се затварање за саобраћај део улице Жртава фашизма.</p>',
+    '<p>Због техничког квара на телефонској централи онемогућена је комуникација путем фиксне телефоније.</p>'
+  ])('makes no row of %s', (content) => {
+    expect(read(content)).toEqual([]);
+  });
+});
+
+describe('Užice', () => {
+  const read = (title: string, content: string, posted: string) =>
+    parseUziceNotice(title, content, posted, SOURCE);
+
+  it('reads a numbered list past the numbers and the names inside it', () => {
+    const [row] = read(
+      'Obaveštenje o prekidu vodosnadbevanja 29.04.2026.',
+      '<p>U sredu 29.04.2026. godine u periodu od 09:00h do 15h bez vode će ostati potrošači sledećih ulica:</p><div>1. Donji deo ulice Olge Đurović do broja 26</div><div>2.Beogradska -gornji deo od broja 13</div><div>3. Mijaila Radovića</div><p>Za sve vreme prekida biće postavljena cisterna.</p>',
+      '2026-04-28'
+    );
+
+    expect(row).toMatchObject({
+      date: '2026-04-29',
+      kind: OutageKind.Planned,
+      time: { start: '09:00', end: '15:00' },
+      streets: [
+        'Доњи део улице Олге Ђуровић до броја 26',
+        'Београдска -горњи део од броја 13',
+        'Мијаила Радовића'
+      ]
+    });
+  });
+
+  it('keeps the streets that may lose water apart from those that will', () => {
+    const rows = read(
+      'Obaveštenje',
+      '<p>U petak 14.08.2026. god. u periodu od 8-20h bez vode će biti potrošači ulice Miloša Perovića.</p><p>Povremeni prekidi za vreme izvođenja radova su mogući i u sledećim ulicama:</p><div>1. Koštička</div><div>2. Takovska</div><p>Napomena: Plan isključenja podložan je promenama.</p>',
+      '2026-08-13'
+    );
+
+    expect(rows.map(({ date, streets }) => [date, streets])).toEqual([
+      ['2026-08-14', ['Милоша Перовића']],
+      ['2026-08-14', []]
+    ]);
+    expect(rows[1].note).toMatch(/^Повремени прекиди .* 1\. Коштичка 2\. Таковска$/);
+  });
+
+  it('reads a fault of the same day', () => {
+    expect(
+      read(
+        'Kvar u ulici Doktora Ivana Ribara',
+        '<p>Zbog pucanja cevi, danas oko 14 časova, bez vode su ostali potrošači u sledećih ulica koji se snabdevaju preko HS STJEPOVIĆA LUKA i to :</p><div>1.Ulica Doktora Ivana Ribara</div><div>2.Ulica Mocartova</div><p>Ekipe su na terenu.</p>',
+        '2026-08-04'
+      )
+    ).toMatchObject([
+      {
+        date: '2026-08-04',
+        kind: OutageKind.Emergency,
+        streets: ['Доктора Ивана Рибара', 'Моцартова']
+      }
+    ]);
+  });
+
+  it('makes no outage of a repair nobody lost water over', () => {
+    const content =
+      '<p>Došlo je do havarije na vodovodnoj mreži. Snabdevanje vodom nije prekidano, tako da nijedan potrošač nije ostao bez vode.</p>';
+
+    expect(read('Obaveštenje za javnost', content, '2026-12-15')).toEqual([]);
+    expect(
+      announcementAsText({ city: 'Ужице', title: '', content, postedAt: '2026-12-15', sourceUrl: SOURCE })
+    ).toEqual([]);
+  });
+
+  const article = (day: string, month: string) =>
+    `<article class="post blog-single-post"><span class="day">${day}</span> <span class="month">${month}</span><h2><a href="#">Kvar</a></h2><p>Bez vode.</p></article>`;
+
+  it('dates an article, which names no year, in the last one that fits', () => {
+    expect(readUziceArticle(article('30', 'Dec'), '2027-01-02').postedAt).toBe('2026-12-30');
+    expect(readUziceArticle(article('02', 'Jan'), '2027-01-02').postedAt).toBe('2027-01-02');
+  });
+
+  it('fails the source over a page that is no longer the news or an article', () => {
+    expect(() => uziceArticlePaths('<h1>Sajt u izradi</h1>')).toThrow('lists no articles');
+    expect(() => readUziceArticle('<h1>Sajt u izradi</h1>', '2026-12-24')).toThrow('without a heading');
   });
 });
 

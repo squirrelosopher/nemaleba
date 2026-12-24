@@ -30,6 +30,30 @@ export const CAPTURES: Capture[] = [
     name: 'pozarevac.html',
     url: 'https://vodovod012.rs/vesti'
   },
+  { name: 'krusevac.json', url: 'https://vodovodks.rs/api/info-servis' },
+  // Užice's list and the five articles at its top on the day of the capture. After a new
+  // capture of the list these have to be the ones it then begins with.
+  { name: 'uzice-news.html', url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1' },
+  {
+    name: 'uzice-1.html',
+    url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/obavestenje_o_prekidu_vodosnadbevanja_17.12.2026_godine'
+  },
+  {
+    name: 'uzice-2.html',
+    url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/obavestenje_za_javnost'
+  },
+  {
+    name: 'uzice-3.html',
+    url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/obavestenje_o_prekidu_vodosnadbevanja_15.12.2026_godine_1'
+  },
+  {
+    name: 'uzice-4.html',
+    url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/cisterna_sa_pijacom_vodom_jkp_vodovod_1'
+  },
+  {
+    name: 'uzice-5.html',
+    url: 'https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1/obavestenje_o_prekidu_vodosnadbevanja_petak_14.08.2026._god'
+  },
 
   { name: 'naissus-nis.json', url: wordPress('https://jkpnaissus.co.rs/wp-json/wp/v2/posts', 42, 15) },
   {

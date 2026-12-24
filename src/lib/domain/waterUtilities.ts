@@ -89,7 +89,6 @@ const WATER_UTILITIES: WaterUtility[] = [
   { nameCyrillic: 'ЈКП Осечина', phone: '014 3451 847', cities: ['osecina'] },
   { nameCyrillic: 'Градска чистоћа Лајковац', phone: '014 3431 194', cities: ['lajkovac'] },
   { nameCyrillic: 'Водовод Мионица', phone: '014 3422 259', cities: ['mionica'] },
-  { nameCyrillic: 'Водовод Ужице', phone: '0800 313 100', cities: ['uzice'] },
   { nameCyrillic: 'Водовод Златибор', phone: '0800 333 113', cities: ['cajetina'] },
   { nameCyrillic: '12. септембар Бајина Башта', phone: '031 864 544', cities: ['bajina-basta'] },
   { nameCyrillic: 'Услуга Прибој', phone: '033 445 243', cities: ['priboj'] },
@@ -98,7 +97,6 @@ const WATER_UTILITIES: WaterUtility[] = [
   { nameCyrillic: 'ЈКП Ивањица', phone: '032 662 549', cities: ['ivanjica'] },
 
   { nameCyrillic: 'Водовод Краљево', phone: '0800 353 708', cities: ['kraljevo'] },
-  { nameCyrillic: 'Водовод Крушевац', phone: '037 415 334', cities: ['krusevac'] },
   { nameCyrillic: 'Расина Брус', phone: '037 825 486', cities: ['brus'] },
   { nameCyrillic: 'ЈКП Варварин', phone: '037 788 455', cities: ['varvarin'] },
   { nameCyrillic: 'ЈКСП Александровац', phone: '037 552 155', cities: ['aleksandrovac'] },

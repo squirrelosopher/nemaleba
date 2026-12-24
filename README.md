@@ -24,6 +24,8 @@
 | Water | ЈКП Водовод Чачак | WordPress REST API: planned works in the title, faults in one post rewritten daily |
 | Water | ЈКП Водовод Лесковац | HTML scrape of `servisne-informacije.php` |
 | Water | ЈКП Водовод Пожаревац | HTML scrape of `/vesti` |
+| Water | ЈКП Водовод Крушевац | the site's own JSON, `/api/info-servis`: settlement by settlement, nearly every day |
+| Water | ЈКП Водовод Ужице | HTML scrape of `/vesti/aktuelnosti_1` and its five newest articles, in Latin script |
 
 Candidate utilities come from the industry body's own member directory at
 udruzenjevodovoda.org/clanovi, which is the only reliable list; the domains follow no
@@ -31,12 +33,20 @@ naming pattern. Of the 36 members listed, eleven answer on `/wp-json/wp/v2/posts
 those only some publish outages in a category worth reading: Loznica's `Kvarovi` stopped in
 2019 and Zaječar's in 2023.
 
+Two were looked at on 24 December 2026 and left out. Šabac publishes its interruptions, but
+its site answered one visit with a redirect to a page that is not its own, and every row here
+links the reader to where it came from. Subotica's site did not answer at all.
+
 Every source is asked with a browser's user agent, because a third of these hosts refuse
 one that says it is a collector (`scripts/sources/httpClient.ts`).
 
 Ruma's waterworks supplies two municipalities and Novi Sad's announces for Sremski
 Karlovci as well, so one source answers for several pages. A settlement in a title is looked
 up in the address register to find whose it is: Врдник is Irig's.
+Kruševac's list gives the settlement before the dash and its streets after it; an entry with no
+dash is a village, a quarter or a street, and the notice does not say which, so it stands under
+the city by the name it was given. Užice's articles carry a day and a month and no year, which
+is taken from the order they stand in.
 Inđija splits faults and planned works into two categories, the same shape as BVK,
 which is where its `OutageKind` comes from. Gornji Milanovac files the water report in the
 same category as funeral notices, so the title has to be matched before the body is read,
@@ -294,7 +304,7 @@ announcements in `data/fixtures`, 07:00 and 08:00 local carry a third of the day
 nothing has ever been published between 23:00 and 05:00.
 
 Public repositories are not billed for Actions minutes, so the reason to keep runs few is
-the eighteen sites being read, not the cost. On a private repository it would matter: a run
+the twenty sites being read, not the cost. On a private repository it would matter: a run
 is four jobs, each rounded up to the minute, against an allowance of 2,000 a month.
 
 ## Working on another machine

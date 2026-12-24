@@ -3,8 +3,9 @@ import { clock } from './dates';
 
 // One reading of "when" for every source. There used to be six, each with its own list of
 // hour words, and each missed what another knew: "од 8 до 22 сата" had no window on
-// Belgrade's planned works because that parser wanted minutes on both ends.
-const HOUR_WORD = '(?:часова|часа|часу|час|сати|сата|сат|ч|h)(?!\\p{L})';
+// Belgrade's planned works because that parser wanted minutes on both ends. "х" is the "h" of
+// a notice written in Latin script, once the text has been put into Cyrillic.
+const HOUR_WORD = '(?:часова|часа|часу|час|сати|сата|сат|ч|h|х)(?!\\p{L})';
 const CLOCK = '(\\d{1,2})(?:[:.](\\d{2}))?';
 
 // "од 8 до 15 часова", "од 08.30 до 18 сати", "10-11 часова", "између 9 и 12 часова". The
@@ -21,7 +22,7 @@ const AT = new RegExp(`(?<!\\p{L})у\\s+(\\d{1,2})(?:(?:[:.]|\\s+и\\s+)(\\d{2})
 
 // Sremska Mitrovica: "у времену од 8,30 до 13,30 сати". A comma between two numbers is a
 // time only next to a word that makes it one; elsewhere it separates house numbers.
-const COMMA_CLOCK = /(\d{1,2}),(\d{2})(?=\s*(?:до\s+\d{1,2},\d{2}\s*)?(?:часова|часа|сати|сата|h))/giu;
+const COMMA_CLOCK = /(\d{1,2}),(\d{2})(?=\s*(?:до\s+\d{1,2},\d{2}\s*)?(?:часова|часа|сати|сата|h|х))/giu;
 
 // "у трајању од 4 сата", "у року од 24 часа", "могу трајати до 4 сата": how long, not when.
 const DURATION = new RegExp(
