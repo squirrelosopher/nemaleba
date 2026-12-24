@@ -7,57 +7,6 @@
   },
   "outages": [
     {
-      "id": "fe2fa6bc163a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Шид",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Адашевци: Светосавска 67А-105, 64-94А, 108 и бб, Светог Николе бб."
-      ],
-      "reason": null,
-      "note": "Адашевци: Светосавска 67А-105, 64-94А, 108 и бб, Светог Николе бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "fd2fdf09f230",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Шид",
-      "time": {
-        "start": "10:30",
-        "end": "11:30"
-      },
-      "streets": [
-        "Шид: Максима Горког 3-53, 2-54 и бб, Јована Дучића 21-23 и бб."
-      ],
-      "reason": null,
-      "note": "Шид: Максима Горког 3-53, 2-54 и бб, Јована Дучића 21-23 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "6dfaa8ca70fe",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Шид",
-      "time": {
-        "start": "12:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Шид: Цара Душана 77-123, 58, 72 и бб."
-      ],
-      "reason": null,
-      "note": "Шид: Цара Душана 77-123, 58, 72 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "7ed5330941e8",
       "utility": "electricity",
       "kind": "planned",
@@ -72,7 +21,7 @@
       ],
       "reason": null,
       "note": "Ердевик: Фрушкогорска 3-23 и 2-22",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "cc4958019880",
@@ -89,7 +38,7 @@
       ],
       "reason": null,
       "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     },
     {
       "id": "77008375cf86",
@@ -106,15 +55,10 @@
       ],
       "reason": null,
       "note": "Сремска Митровица: Вогањски пут од бр. 29а-71 и б.б.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 3,
@@ -258,6 +202,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

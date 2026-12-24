@@ -5,13 +5,26 @@
     "nameLatin": "Voždovac",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-11-24",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
+      "id": "b6b5dc6e7f7d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-26",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "ЈОВЕ ИЛИЋА: 102, КОСТЕ ЈОВАНОВИЋА: 82,87, ПРИЛУЧКА: 4"
+      ],
+      "reason": null,
+      "note": "ЈОВЕ ИЛИЋА: 102, КОСТЕ ЈОВАНОВИЋА: 82,87, ПРИЛУЧКА: 4,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-25",
       "electricityOutages": 2,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-23",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
       "electricityOutages": 0,
       "waterOutages": 0
     }

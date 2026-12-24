@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "85c68bf141aa",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Апатин",
-      "time": {
-        "start": "09:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Апатин, улице: Трг Слободе зграда БЛОК 5"
-      ],
-      "reason": null,
-      "note": "Апатин, улице: Трг Слободе зграда БЛОК 5",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "720c1f5cbf2b",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Апатин, улице: Ловачка, 29.Новембра, Карађорђева, Нова, Ј.колака 1-21 и 2-20, Пригревачка, М.Орешковића 1-11, Српских Владара 49-69 и 56-66, Блок Лика, Ђ.Ђаковића 11",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "24438a45c04e",
@@ -55,15 +38,10 @@
       ],
       "reason": null,
       "note": "Апатин: Трг Ослобођења 10-18",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -207,6 +185,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 2,
       "waterOutages": 0
     }
   ]

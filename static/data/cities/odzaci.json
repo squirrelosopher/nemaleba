@@ -5,31 +5,8 @@
     "nameLatin": "Odžaci",
     "branchCyrillic": "Сомбор"
   },
-  "outages": [
-    {
-      "id": "75dccb030d29",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Оџаци",
-      "time": {
-        "start": "10:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Ратково: С.Марковића, Лењинова, В.Степе , И.Л.Рибара, део Р.Павловића и Карађорђева."
-      ],
-      "reason": null,
-      "note": "Ратково: С.Марковића, Лењинова, В.Степе , И.Л.Рибара, део Р.Павловића и Карађорђева.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

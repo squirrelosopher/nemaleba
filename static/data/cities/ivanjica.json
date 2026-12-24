@@ -5,48 +5,8 @@
     "nameLatin": "Ivanjica",
     "branchCyrillic": "Чачак"
   },
-  "outages": [
-    {
-      "id": "f6e546343aad",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Горњи Шљивићи у Ивањици"
-      ],
-      "reason": null,
-      "note": "Горњи Шљивићи у Ивањици",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "3a4be8713656",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Ивањица",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Ерчеге - засеок Стеванићи"
-      ],
-      "reason": null,
-      "note": "Ерчеге - засеок Стеванићи",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -190,6 +150,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

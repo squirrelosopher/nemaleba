@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "0fb25f04f732",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Прокупље",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Део ул. 9 октобар и део ул. Кнез Михајлова"
-      ],
-      "reason": null,
-      "note": "Део ул. 9 октобар и део ул. Кнез Михајлова",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b77d64ec9877",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "Конђжељ и Мађаре",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "ff911b6596db",
@@ -55,15 +38,10 @@
       ],
       "reason": null,
       "note": "Жикице Јовановића Шпанца и део Милоша Обилића горњи део",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 2,
@@ -206,6 +184,11 @@
     },
     {
       "date": "2026-12-23",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
       "electricityOutages": 1,
       "waterOutages": 0
     }

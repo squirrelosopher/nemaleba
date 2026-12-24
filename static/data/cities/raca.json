@@ -7,76 +7,6 @@
   },
   "outages": [
     {
-      "id": "fdf847ab87be",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Рача",
-      "time": {
-        "start": "08:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Зелена Пијаца"
-      ],
-      "reason": null,
-      "note": "Зелена Пијаца",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9720be5cf024",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Рача",
-      "time": {
-        "start": "08:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Хајдук Вељкова",
-        "Карађорђева",
-        "Краља Петра Првог"
-      ],
-      "reason": null,
-      "note": "Хајдук Вељкова, Карађорђева, Краља Петра Првог",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "64c93e11cb9e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Рача",
-      "time": {
-        "start": "11:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Рача - Стубичка"
-      ],
-      "reason": null,
-      "note": "Рача - Стубичка",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "910cc49a693a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Рача",
-      "time": {
-        "start": "11:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Рача - Расадник"
-      ],
-      "reason": null,
-      "note": "Рача - Расадник",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "31ed6ac0ed80",
       "utility": "electricity",
       "kind": "planned",
@@ -91,7 +21,7 @@
       ],
       "reason": null,
       "note": "Рача - Браће Хаџића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "91874763acaf",
@@ -108,7 +38,7 @@
       ],
       "reason": null,
       "note": "Рача - Виногради",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "a0bdf930e3ed",
@@ -125,7 +55,7 @@
       ],
       "reason": null,
       "note": "Рача - Ђуре Јакшића",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "01399e50e1db",
@@ -146,15 +76,10 @@
       ],
       "reason": null,
       "note": "Немањина, Николе Пашића, Карађорђева, Краља Петра Првог, Његошева",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -297,6 +222,11 @@
     },
     {
       "date": "2026-12-23",
+      "electricityOutages": 4,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
       "electricityOutages": 4,
       "waterOutages": 0
     }

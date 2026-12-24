@@ -5,31 +5,8 @@
     "nameLatin": "Bujanovac",
     "branchCyrillic": "Врање"
   },
-  "outages": [
-    {
-      "id": "56bd45cdea15",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Бујановац",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Житорађе"
-      ],
-      "reason": null,
-      "note": "Житорађе",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

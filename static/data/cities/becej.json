@@ -5,31 +5,8 @@
     "nameLatin": "Bečej",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [
-    {
-      "id": "bbc0499591aa",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Бечеј",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Бечеј : Део улице Тополски пут од улице Јожеф Атиле према Бачкој Тополи."
-      ],
-      "reason": null,
-      "note": "Бечеј : Део улице Тополски пут од улице Јожеф Атиле према Бачкој Тополи.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 1,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

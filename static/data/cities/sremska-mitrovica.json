@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "277cbb69c9d5",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "09:30",
-        "end": "13:30"
-      },
-      "streets": [
-        "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб."
-      ],
-      "reason": null,
-      "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "d4ea77a1e67b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Сремска Митровица",
-      "time": {
-        "start": "13:30",
-        "end": "14:30"
-      },
-      "streets": [
-        "Нова Бингула: ЈНА 35-91 и 42-102."
-      ],
-      "reason": null,
-      "note": "Нова Бингула: ЈНА 35-91 и 42-102.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "611099c95747",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Лежимир: Викенд насеље Бановац 105 и бб, Викенд насеље Гај Косовац 111-127, 159, 229, 112-126, 158, 190, 238, 240 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "20f0aaeede18",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Стара Бингула: Школска 1-21, 2-10 и бб, Задружна 25-39, 40-56 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "9c0e4d90b7d2",
@@ -89,7 +55,7 @@
       ],
       "reason": null,
       "note": "Дивош: Слобода 1-29, 2-26, 46, 126 и бб.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "72b582cc35c6",
@@ -106,15 +72,10 @@
       ],
       "reason": null,
       "note": "Лаћарак: Мачванска, Церска 14-16.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 2,
@@ -258,6 +219,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 4,
       "waterOutages": 0
     }
   ]

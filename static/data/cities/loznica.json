@@ -7,61 +7,6 @@
   },
   "outages": [
     {
-      "id": "2e2c637ec2a5",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Симино брдо",
-        "Филиповићи",
-        "Бања Бадања"
-      ],
-      "reason": null,
-      "note": "Симино брдо, Филиповићи, Бања Бадања",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "1ac5dbbfc93f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Лозница улица Вука Караџића од економске школе до Учитељске"
-      ],
-      "reason": null,
-      "note": "Лозница улица Вука Караџића од економске школе до Учитељске",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "2fba133bfb13",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Орловачки пут",
-        "Лекића пут",
-        "Шабачки пут од Лекића пута до ОМВ пумпе"
-      ],
-      "reason": null,
-      "note": "Орловачки пут, Лекића пут, Шабачки пут од Лекића пута до ОМВ пумпе",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "7cd0d9d66547",
       "utility": "electricity",
       "kind": "planned",
@@ -78,7 +23,7 @@
       ],
       "reason": null,
       "note": "Симино брдо, Филиповићи, Бања Бадања",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "4ae67f53a855",
@@ -95,7 +40,7 @@
       ],
       "reason": null,
       "note": "Коренита",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "a959b76fa726",
@@ -113,7 +58,7 @@
       ],
       "reason": null,
       "note": "Зајача, Горња Борина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "b03dc782a7a5",
@@ -130,15 +75,10 @@
       ],
       "reason": null,
       "note": "Лозница улица Змај Јовина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 3,
@@ -281,6 +221,11 @@
     },
     {
       "date": "2026-12-23",
+      "electricityOutages": 3,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
       "electricityOutages": 3,
       "waterOutages": 0
     }

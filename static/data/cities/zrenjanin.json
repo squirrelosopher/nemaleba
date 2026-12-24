@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "e16466576b3b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Зрењанин",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Зрењанин: део 9. Јануара, Аеродромски Пут Бб, Багљаш Асвалтна База, Вељка Петровића, Данила Киша, Др Лазе Мијатова, Ивана Тургењева, Каплара Момчила Гаврића, Лава Толстоја, Пчеларска, део Слободана Пенезића, Стевана Алексића, део Багљаш Аеродром"
-      ],
-      "reason": null,
-      "note": "Зрењанин: део 9. Јануара, Аеродромски Пут Бб, Багљаш Асвалтна База, Вељка Петровића, Данила Киша, Др Лазе Мијатова, Ивана Тургењева, Каплара Момчила Гаврића, Лава Толстоја, Пчеларска, део Слободана Пенезића, Стевана Алексића, део Багљаш Аеродром",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "51a022d765ca",
       "utility": "water",
       "kind": "planned",
@@ -40,11 +23,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 2,
-      "waterOutages": 5
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 2,
@@ -189,6 +167,11 @@
       "date": "2026-12-23",
       "electricityOutages": 1,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }

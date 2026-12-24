@@ -7,74 +7,6 @@
   },
   "outages": [
     {
-      "id": "4ad4ddda8210",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "У Жичи Жичка река и код Дугалића."
-      ],
-      "reason": null,
-      "note": "У Жичи Жичка река и код Дугалића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "5fb4b93a36b3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "09:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Жичка река."
-      ],
-      "reason": null,
-      "note": "Жичка река.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "a415ab86135e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "У Ковачима десна страна Ковачког потока према Јефтовићима."
-      ],
-      "reason": null,
-      "note": "У Ковачима десна страна Ковачког потока према Јефтовићима.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "94a1343bb264",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Краљево",
-      "time": {
-        "start": "12:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Десна страна Ковачког потока ка Јефтовићима."
-      ],
-      "reason": null,
-      "note": "Десна страна Ковачког потока ка Јефтовићима.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "09af07960d73",
       "utility": "electricity",
       "kind": "planned",
@@ -90,7 +22,7 @@
       ],
       "reason": null,
       "note": "У Грдици око Пекаре и од центра Грдице према Амиги, Радијатору и према Адранима.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "3db99a4b690d",
@@ -107,7 +39,7 @@
       ],
       "reason": null,
       "note": "Стубал испод манастира ка лозни",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "c58c02d3ef1d",
@@ -124,7 +56,7 @@
       ],
       "reason": null,
       "note": "Машински Факултет",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "f2ba3bbe3109",
@@ -141,7 +73,7 @@
       ],
       "reason": null,
       "note": "Центар Грдице.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "5166e1682113",
@@ -159,7 +91,7 @@
       ],
       "reason": null,
       "note": "У Грдици око Пекаре и од центра Грдице према Амиги, Радијатору и према Адранима.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "469868a6ec0e",
@@ -176,15 +108,10 @@
       ],
       "reason": null,
       "note": "Мариновац ТС Кастело.ТС Железничка станица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 5,
@@ -328,6 +255,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 4,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 5,
       "waterOutages": 0
     }
   ]

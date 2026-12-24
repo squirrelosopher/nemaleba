@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "aa0700de1bd5",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-22",
-      "areaLabel": "Лесковац",
-      "time": {
-        "start": null,
-        "end": "16:00"
-      },
-      "streets": [
-        "које су повезане на ову улицу"
-      ],
-      "reason": null,
-      "note": "Због извођења завршних радова на повезивању реконструисане водоводне мреже са постојећом у улици Љубе Ненадовића у Лесковцу, у оквиру инвестиције коју реализује ЈКП Водовод Лесковац, доћи ће до краткотрајног прекида у водоснабдевању у уторак, 22.12.2026. године, од 08.00 часова до завршетка радова, а најкасније до 16.00 часова.\nПрекид у водоснабдевању обухватиће: улицу Љубе Ненадовића и бочне улице које су повезане на ову улицу.\nЗа време трајања прекида, цистерна са водом биће постављена у улици",
-      "sourceUrl": "https://www.vodovodle.rs/servisne-informacije.php"
-    },
-    {
-      "id": "a8f6902156e8",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Лесковац",
-      "time": {
-        "start": "09:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Живково"
-      ],
-      "reason": null,
-      "note": "Живково",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "1ae6d6d8ccec",
       "utility": "electricity",
       "kind": "planned",
@@ -62,7 +28,7 @@
       ],
       "reason": null,
       "note": "Аце Ђорковског бр. 6, 7 и 8, Двадесет седми март од бр. 27 до бр. 62, Гаврила Принципа од бр. 15 до бр. 92, Козарачка бр. 84, 89 и 91, Ветерничка, Влајкова бр. 153 и Зејнела Ајдинија од бр. 40 до бр. 89",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "e7c1478cf592",
@@ -88,7 +54,7 @@
       ],
       "reason": null,
       "note": "Братства и јединства од бр. 1 до бр. 11, Церска бр, 1, 5 и 9, Дубочица бр. 88, 90 и 97Е, Ђорђа Андрејевића Куна од бр. 33 до бр. 89, Гојка Зечевића од бр. 1 до бр. 15, Херцеговачка од бр. 1 до бр. 311, Колубарска од бр. 1 до бр. 15 (непарна страна) и Пусторечка бр. 64",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "c5b97d64513a",
@@ -105,15 +71,10 @@
       ],
       "reason": null,
       "note": "Део Шишаве - према Доњој Ломници",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 2,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 0,
@@ -257,6 +218,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]

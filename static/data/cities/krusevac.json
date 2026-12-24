@@ -7,80 +7,6 @@
   },
   "outages": [
     {
-      "id": "00c9919463f1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Насељена места Ћелије",
-        "Суваја",
-        "Мајдево",
-        "Грабак",
-        "Мало Гркљане."
-      ],
-      "reason": null,
-      "note": "Насељена места Ћелије,Суваја,Мајдево ,Грабак,Мало Гркљане.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "777decfbd96c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Део насељеног места Велики Купци око школе."
-      ],
-      "reason": null,
-      "note": "Део насељеног места Велики Купци око школе.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9f22b4ac5a22",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "10:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Део индустријске зоне на Јасичком путу око ОМВ пумпеТС зона Д2."
-      ],
-      "reason": null,
-      "note": "Део индустријске зоне на Јасичком путу око ОМВ пумпеТС зона Д2.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "13abfff1ad04",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Део улице Багдалски венац",
-        "Владимира Ђорђевића",
-        "Иве Андрића."
-      ],
-      "reason": null,
-      "note": "Део улице Багдалски венац,Владимира Ђорђевића,Иве Андрића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "3c1d4cc81b8c",
       "utility": "electricity",
       "kind": "planned",
@@ -95,7 +21,7 @@
       ],
       "reason": null,
       "note": "Део насељеног места Рибаре и Бољевац.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "8d4153cd17ea",
@@ -112,7 +38,7 @@
       ],
       "reason": null,
       "note": "Насељено место Капиџија и део насељеног места Паруновац и Гаглово.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "75551ec56d03",
@@ -132,7 +58,7 @@
       ],
       "reason": null,
       "note": "Град Крушевац део улице Душанова,Хајдук Вељкова,Светозара Мијатовића,Ђакона Авакума са околиним улицама",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "72f6c821503f",
@@ -150,15 +76,10 @@
       ],
       "reason": null,
       "note": "Улице Војника Стојадина Мирковића, Бошка Југовића и Михајла Пупина у насељу Липовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-25",
       "electricityOutages": 5,
@@ -302,6 +223,11 @@
     {
       "date": "2026-12-23",
       "electricityOutages": 4,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-24",
+      "electricityOutages": 3,
       "waterOutages": 0
     }
   ]
