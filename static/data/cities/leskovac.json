@@ -72,27 +72,6 @@
       "reason": null,
       "note": "Део Шишаве - према Доњој Ломници",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "c9410039bca9",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Лесковац",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Задарској",
-        "Лазе Латаревића",
-        "Прибој",
-        "Залужње"
-      ],
-      "reason": null,
-      "note": "Због квара на водоводној цеви дошло је до прекида у водоснабдевању: -у улици Задарској и Лазе Латаревића, тј. западном делу насељу \"Стара сточна пијаца\". -у насељу Прибој и Залужње Нормализација водоснабдевања се очекује до 15h. Водоснабдевање у осталим деловима града и околине је уредно.",
-      "sourceUrl": "https://www.vodovodle.rs/servisne-informacije.php",
-      "date": "2026-12-24",
-      "dateNotStated": true
     }
   ],
   "history": [
@@ -244,7 +223,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 3,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }

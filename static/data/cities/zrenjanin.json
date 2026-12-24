@@ -5,7 +5,38 @@
     "nameLatin": "Zrenjanin",
     "branchCyrillic": "Зрењанин"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "928362ce99bd",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Зрењанин",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "За четвртак су планирани радови у оквиру друге фазе аутоматизације изворишта на повезивању целе линије бунара на систем за даљинску контролу и управљање, због чега ће доћи до прекида водоснабдевања у граду. Планирано је да радови трају од 9 до 12 часова , када ће уследити и прекид водоснабдевања у целом граду.",
+      "sourceUrl": "https://vikzr.rs/zbog-radova-na-izvoristu-prekid-vodosnabdevanja-u-gradu/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "51a022d765ca",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Лазарево",
+      "time": {
+        "start": null,
+        "end": "15:15"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ЛАЗАРЕВО – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 15:15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-23-12-2026-godine/",
+      "date": "2026-12-23"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -120,7 +151,7 @@
     {
       "date": "2026-12-17",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     },
     {
       "date": "2026-12-18",
