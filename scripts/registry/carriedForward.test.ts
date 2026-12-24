@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import type { City, CityDataset, DailyTotals, SourceGap } from '../../src/lib/domain/city';
-import type { Outage } from '../../src/lib/domain/outage';
+import type { Outage, RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { uniqueById } from '../emit/datasetWriter';
 import { carriedForward } from './carriedForward';
-import { mergeHistory } from './dailyHistory';
+import { mergeHistory, raisedByLateNews, totalsOn } from './dailyHistory';
 
 const TODAY = '2026-12-24';
 const NOTHING = new Set<string>();
@@ -104,5 +104,45 @@ describe('today in the history, with a source missing', () => {
 
   it('is replaced when everything was read', () => {
     expect(mergeHistory(morning, night)).toEqual([night]);
+  });
+});
+
+describe('the days already recorded', () => {
+  const raw = (date: string, utility = Utility.Water): RawOutage => {
+    const { id, ...row } = outage('Капиџија', { date, utility });
+    return { ...row, cityNameCyrillic: 'Крушевац', branchCyrillic: 'Крушевац' };
+  };
+
+  it('are raised by outages that were read only after the day had ended', () => {
+    const recorded = [
+      { date: '2026-12-22', electricityOutages: 3, waterOutages: 0 },
+      { date: '2026-12-23', electricityOutages: 1, waterOutages: 0 }
+    ];
+    const read = [raw('2026-12-22'), raw('2026-12-22'), raw(TODAY)];
+
+    expect(mergeHistory(raisedByLateNews(recorded, read), totalsOn(read, TODAY))).toEqual([
+      { date: '2026-12-22', electricityOutages: 3, waterOutages: 2 },
+      { date: '2026-12-23', electricityOutages: 1, waterOutages: 0 },
+      { date: TODAY, electricityOutages: 0, waterOutages: 1 }
+    ]);
+  });
+
+  it('are not lowered by a notice the utility has taken down', () => {
+    const recorded = [{ date: '2026-12-22', electricityOutages: 3, waterOutages: 5 }];
+
+    expect(raisedByLateNews(recorded, [raw('2026-12-22')])).toEqual(recorded);
+  });
+
+  it('do not gain a day nobody recorded', () => {
+    expect(raisedByLateNews([], [raw('2026-12-22')])).toEqual([]);
+  });
+
+  it('leave today to the run that is reading it', () => {
+    const recorded = [{ date: TODAY, electricityOutages: 0, waterOutages: 4 }];
+    const read = [raw(TODAY)];
+
+    expect(mergeHistory(raisedByLateNews(recorded, read), totalsOn(read, TODAY))).toEqual([
+      { date: TODAY, electricityOutages: 0, waterOutages: 1 }
+    ]);
   });
 });

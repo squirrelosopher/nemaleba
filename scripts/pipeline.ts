@@ -28,7 +28,7 @@ import {
   type Coverage
 } from './registry/addressCoverage';
 import { carriedForward } from './registry/carriedForward';
-import { mergeHistory, totalsOn } from './registry/dailyHistory';
+import { mergeHistory, raisedByLateNews, totalsOn } from './registry/dailyHistory';
 import { gapsFor, type UnreadSource } from './registry/sourceGaps';
 import { normaliseWindow } from './parsing/clock';
 import {
@@ -259,7 +259,7 @@ async function run(): Promise<void> {
   }
 
   const history = mergeHistory(
-    previous?.history ?? [],
+    raisedByLateNews(previous?.history ?? [], relevant),
     totalsOn(relevant, today),
     new Set(unavailable.map((gap) => gap.utility))
   );
@@ -274,7 +274,7 @@ async function run(): Promise<void> {
   for (const city of cities) {
     const matching = relevant.filter((outage) => registry.matches(city, outage));
     const cityHistory = mergeHistory(
-      await readCityHistory(city.id),
+      raisedByLateNews(await readCityHistory(city.id), matching),
       totalsOn(matching, today),
       new Set(unavailable.filter((gap) => gap.cityIds.includes(city.id)).map((gap) => gap.utility))
     );

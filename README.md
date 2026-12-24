@@ -651,10 +651,10 @@ comment early means `wrangler d1 execute`.
 ## Outage history
 
 `registry.json` carries the national daily totals and each city file carries its own. The
-hourly run rewrites the entry for today and leaves earlier days alone, so a day freezes
-once the date rolls over. Thirty days are kept and seven are drawn. Sources publish only
-what is current and announced, so nothing about a past day can be recovered later — the
-record starts the first time the pipeline runs with this code.
+hourly run rewrites the entry for today. An earlier day can only be raised, when a utility
+still lists more outages for it than were counted while it lasted: a notice published late,
+or a utility the site has only just begun to read. It is never lowered, because most of them
+take a notice down once the water is back. Thirty days are kept and seven are drawn.
 
 ## Sitemap and robots
 
