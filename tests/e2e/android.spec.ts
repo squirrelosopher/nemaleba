@@ -247,8 +247,10 @@ test('reads the registry again when a tab left open navigates', async ({ page })
   await page.getByRole('option', { name: 'Niš', exact: true }).tap();
 
   await expect(page).toHaveURL(/\/nis\/$/);
+  // Waited for, and first: when the committed dataset already had Niš unconfirmed, the words
+  // below stood there before the registry was read again.
+  await expect.poll(() => reads).toBe(1);
   await expect(page.getByRole('button', { name: /^Voda/i })).toContainText('Podaci nisu potvrđeni');
-  expect(reads).toBe(1);
 });
 
 const kragujevac: CityDataset['city'] = {
