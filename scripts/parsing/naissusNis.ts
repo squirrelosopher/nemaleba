@@ -1,16 +1,21 @@
-import type { RawOutage, TimeWindow } from '../../src/lib/domain/outage';
+import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
-import { announcedDayAndMonth, clock, onEachDay, postingDay } from './dates';
+import { announcedYearlessDays, onEachDay, postingDay } from './dates';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
+import { streetsWithNumbers } from './sentences';
+import { timeWindowIn } from './timeWindow';
 import { municipalitiesOf } from '../registry/cityRollup';
 
 const CITY = 'Ниш';
-const OWN_MUNICIPALITIES = new Set(municipalitiesOf(CITY));
+// Headings are in capitals, so "ОПШТИНИ ЦРВЕНИ КРСТ" has to find Црвени крст whatever the
+// case of its second word; compared as written, its outages stayed on Niš's page only.
+const OWN_MUNICIPALITIES = new Map(
+  municipalitiesOf(CITY).map((name) => [name.toLocaleLowerCase('sr'), name])
+);
 const MAX_STREET_LENGTH = 90;
 
 function municipalityOf(place: string | undefined): string {
-  const named = place ? titleCase(place) : CITY;
-  return OWN_MUNICIPALITIES.has(named) ? named : CITY;
+  return OWN_MUNICIPALITIES.get(place?.toLocaleLowerCase('sr') ?? '') ?? CITY;
 }
 
 // Each item in a post opens with an all-caps heading such as
@@ -24,8 +29,6 @@ const PLACE_IN_HEADING = /(?:НАСЕЉУ|СЕЛУ|ОПШТИНИ)\s+(.+)$/u;
 const PLANNED = /ПЛАНИРАН|НАЈАВ/u;
 const DANGLING_CAPITAL = /\s+(\p{Lu})$/u;
 
-const FROM_UNTIL = /од\s+(\d{1,2})(?:[:.](\d{2}))?\s+до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати|ч)/i;
-const UNTIL = /до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати|ч)/i;
 const SINGLE_STREET = /у\s+улици\s+([^,.]+)/i;
 const MANY_STREETS = /у\s+улицама\s+(.+?)(?=,\s*(?:као|али|уз|при)\s|\.|$)/i;
 
@@ -37,22 +40,11 @@ function titleCase(text: string): string {
     .join(' ');
 }
 
-function timeOf(text: string): TimeWindow | null {
-  const range = text.match(FROM_UNTIL);
-
-  if (range) {
-    const start = clock(range[1], range[2]);
-    const end = clock(range[3], range[4]);
-    return start && end ? { start, end } : null;
-  }
-
-  const until = text.match(UNTIL);
-  const untilClock = until && clock(until[1], until[2]);
-
-  return untilClock ? { start: null, end: untilClock } : null;
+function streetsOf(text: string): string[] {
+  return streetsWithNumbers(text, listedStreets);
 }
 
-function streetsOf(text: string): string[] {
+function listedStreets(text: string): string[] {
   const many = text.match(MANY_STREETS)?.[1];
 
   if (many) {
@@ -113,8 +105,8 @@ export function parseNisAnnouncement(
     // Only a phrase that reads as a date: the first "N. месеца" in a section is as often a
     // street ("25. Маја број 72", "8.марта 16") as the day of the works.
     // The drop cap is read as the word "У" here, the one reading in which it can matter.
-    const stated = announcedDayAndMonth(`${section.lead} ${section.body}`, published);
-    const days = stated ? { dates: [stated] } : postingDay(published, section.body);
+    const stated = announcedYearlessDays(`${section.lead} ${section.body}`, published);
+    const days = stated ? { dates: stated } : postingDay(published, section.body);
 
     return onEachDay(days, {
       utility: Utility.Water,
@@ -122,7 +114,7 @@ export function parseNisAnnouncement(
       cityNameCyrillic: municipalityOf(place),
       branchCyrillic: CITY,
       areaLabel: place && place.length <= MAX_STREET_LENGTH ? titleCase(place) : CITY,
-      time: timeOf(section.body),
+      time: timeWindowIn(section.body),
       streets: streetsOf(section.body),
       reason: null,
       note: text || null,

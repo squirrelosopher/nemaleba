@@ -4,7 +4,7 @@ import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { NOMINATIVE } from '../parsing/serbianPlaces';
 import { parseWaterProse } from '../parsing/waterProse';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://www.vodovodsm.rs/wp-json/wp/v2/posts';
 const OUTAGES_CATEGORY = 17;
@@ -27,7 +27,7 @@ export class VodovodSremskaMitrovicaSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, OUTAGES_CATEGORY, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Сремска Митровица', (post) =>
       parseWaterProse(post.content.rendered, post.date, post.link, {
         city: 'Сремска Митровица',
         nominative: NOMINATIVE

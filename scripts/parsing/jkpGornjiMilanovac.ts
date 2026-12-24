@@ -2,13 +2,14 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { splitStreetList, timeWindowIn } from './waterInterruption';
+import { sentencesOf } from './sentences';
+import { timeWindowIn } from './timeWindow';
+import { splitStreetList } from './waterInterruption';
 
 const CITY = 'Горњи Милановац';
 const SERVICE_TITLE = /Сервисне\s+информације\s+за/i;
 const WATER_HEADING = /ВОДОСНА[БД]{2}ЕВАЊЕ/;
 const NEXT_HEADING = /[КK]ОМУНАЛНА|ГРОБЉЕ|ЗЕЛЕНИЛО|ПИЈАЦА|ПАРКИНГ/;
-const SENTENCE_BREAK = /(?<!\d)\.\s+/;
 const INTERRUPTED = /прекид|без\s+воде|нема\s+воде/i;
 const UNCHANGED = /остаје\s+непромењен|нормализован/i;
 const AFFECTED_CONSUMERS = /(?:корисник|потрошач)\S*\s+у\s+(.+)$/i;
@@ -43,9 +44,7 @@ export function parseGornjiMilanovacReport(
   const section = waterSection(collapseWhitespace(stripTags(content).replace(/\s+/g, ' ')));
   const days = announcedDays([heading], postedAt);
 
-  return section
-    .split(SENTENCE_BREAK)
-    .map((sentence) => sentence.trim())
+  return sentencesOf(section)
     .filter((sentence) => INTERRUPTED.test(sentence) && !UNCHANGED.test(sentence))
     .map((sentence) => {
       const listed =

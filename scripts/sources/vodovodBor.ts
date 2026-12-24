@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseBorWorkPlan } from '../parsing/vodovodBor';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://vodovodbor.com/wp-json/wp/v2/posts';
 const DAILY_WORKS_CATEGORY = 22;
@@ -13,6 +13,7 @@ export class VodovodBorSource implements OutageSource {
   readonly id = 'jkp-vodovod-bor';
   readonly utility = Utility.Water;
   readonly label = 'ЈКП Водовод Бор';
+  readonly newestWithinDays = 14;
 
   readonly provider: Provider = {
     id: 'jkp-vodovod-bor',
@@ -26,7 +27,7 @@ export class VodovodBorSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, DAILY_WORKS_CATEGORY, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Бор', (post) =>
       parseBorWorkPlan(post.title.rendered, post.content.rendered, post.date, post.link)
     );
   }

@@ -1,19 +1,18 @@
-import type { RawOutage, TimeWindow } from '../../src/lib/domain/outage';
+import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
-import { announcedDays, clock, onEachDay } from './dates';
+import { announcedDays, onEachDay } from './dates';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
+import { deniesInterruption } from './interruption';
+import { sentencesOf } from './sentences';
+import { timeWindowIn } from './timeWindow';
 
 const CITY = 'Нови Сад';
 const MAX_STREET_LENGTH = 90;
+// Supplied from Novi Sad and announced by it, but a municipality with a page of its own.
+const NEIGHBOURING_MUNICIPALITIES = new Set(['Сремски Карловци']);
 
-// Split on a full stop that is not part of a date or numbered street ("23. октобра").
-const SENTENCE_BREAK = /(?<!\d)\.\s+/;
 const WITHOUT_WATER = /без\s+воде/i;
-const UNTIL = /до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:сати|часова|ч)/i;
-// "од 12 до 30" is as likely a run of house numbers as a time, so a range counts only when
-// it carries minutes or an hour word.
-const FROM_UNTIL =
-  /од\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:до)\s*(\d{1,2})(?:[:.](\d{2}))?(\s*(?:сати|часова|часа|ч)(?!\p{L}))?/iu;
+const PLANNED = /планиран/i;
 const AFTER_VERB = /бити\s+(.+?)\s*$/i;
 const IN_AREA = /\s+у\s+([\p{Lu}][\p{L}\s]+)$/u;
 
@@ -34,23 +33,9 @@ const NOMINATIVE: Record<string, string> = {
   Степановићеву: 'Степановићево',
   'Новом Лединцима': 'Нови Лединци',
   'Старим Лединцима': 'Стари Лединци',
+  'Сремским Карловцима': 'Сремски Карловци',
   Сремској: 'Сремска Каменица'
 };
-
-function timeOf(sentence: string): TimeWindow | null {
-  const range = sentence.match(FROM_UNTIL);
-
-  if (range && (range[2] ?? range[4] ?? range[5]) !== undefined) {
-    const start = clock(range[1], range[2]);
-    const end = clock(range[3], range[4]);
-    return start && end ? { start, end } : null;
-  }
-
-  const until = sentence.match(UNTIL);
-  const untilClock = until && clock(until[1], until[2]);
-
-  return untilClock ? { start: null, end: untilClock } : null;
-}
 
 export function parseNoviSadAnnouncement(
   title: string,
@@ -61,15 +46,13 @@ export function parseNoviSadAnnouncement(
   const heading = collapseWhitespace(decodeEntities(stripTags(title)));
   const body = collapseWhitespace(decodeEntities(stripTags(content)));
 
-  // The title carries the day ("Сервисне информације за 8. 9. 2026."); a post titled
-  // otherwise usually names it in the body.
-  const days = announcedDays([heading, body], published);
-
-  return body
-    .split(SENTENCE_BREAK)
-    .filter((sentence) => WITHOUT_WATER.test(sentence))
+  return sentencesOf(body)
+    .filter((sentence) => WITHOUT_WATER.test(sentence) && !deniesInterruption(sentence))
     .flatMap((raw) => {
-    const sentence = `${raw.trim().replace(/\.$/, '')}.`;
+    const sentence = `${raw.replace(/\.$/, '')}.`;
+    // The title carries the day ("Сервисне информације за 8. 9. 2026."); a post titled
+    // otherwise names it in the body, or says "сутра" in the sentence itself.
+    const days = announcedDays([heading, sentence, body], published, `${heading} ${sentence}`);
     const tail = sentence.match(AFTER_VERB)?.[1]?.replace(/\.$/, '').trim() ?? '';
     const inflected = tail.match(IN_AREA)?.[1]?.trim();
     const area = inflected ? NOMINATIVE[inflected] ?? inflected : undefined;
@@ -77,11 +60,11 @@ export function parseNoviSadAnnouncement(
 
     return onEachDay(days, {
       utility: Utility.Water,
-      kind: OutageKind.Emergency,
-      cityNameCyrillic: CITY,
+      kind: PLANNED.test(sentence) ? OutageKind.Planned : OutageKind.Emergency,
+      cityNameCyrillic: area && NEIGHBOURING_MUNICIPALITIES.has(area) ? area : CITY,
       branchCyrillic: CITY,
       areaLabel: area && area.length <= MAX_STREET_LENGTH ? area : CITY,
-      time: timeOf(sentence),
+      time: timeWindowIn(sentence),
       streets: street && street.length <= MAX_STREET_LENGTH ? [street] : [],
       reason: null,
       note: sentence,

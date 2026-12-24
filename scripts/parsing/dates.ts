@@ -1,5 +1,5 @@
 import type { RawOutage } from '../../src/lib/domain/outage';
-import { MONTH_NAME, monthFromGenitive } from './serbianMonths';
+import { MONTH_NAME, monthNamed } from './serbianMonths';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -19,7 +19,13 @@ const ISO_DATE = /(\d{4})-(\d{2})-(\d{2})/;
 const DOTTED_DATE = /(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/;
 // Čačak writes the day first and gives the month and year only on the second date:
 // "у периоду 15.-16.08.2026. године".
-const DOTTED_DAY_RANGE = /(\d{1,2})\.\s*[-–—]\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/;
+const DOTTED_DAY_RANGE = /(\d{1,2})\.\s*(?:[-–—]|до)\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/;
+// Ruma: "Дана 24. и 25.11.2026. године".
+const DOTTED_PAIR = /(\d{1,2})\.\s*и\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/i;
+// "25.12. и 26.12.2026": without this the pair above was found from the first month on, and
+// the notice read as the 12th and the 26th.
+const DOTTED_TWO_DATES =
+  /(\d{1,2})\.\s*(\d{1,2})\.\s*(?:(\d{4})\.?\s*)?и\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/i;
 // "од 01.12. до 03.12.2026", with the year sometimes repeated on the first date.
 const DOTTED_RANGE =
   /(\d{1,2})\.\s*(\d{1,2})\.\s*(?:(\d{4})\.?\s*)?(?:године\s*)?(?:[-–—]|до)\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/i;
@@ -44,6 +50,11 @@ const DAY_AND_MONTH = new RegExp(`(\\d{1,2})\\.?\\s*(${MONTH_NAME})`, 'i');
 const ANNOUNCED_DAY_AND_MONTH = new RegExp(
   `(?<!\\p{L})(?:у|дана|за)\\s+(?:(?:${WEEKDAY})\\s*,?\\s*)?(\\d{1,2})\\.?\\s*(${MONTH_NAME})(?!\\p{L})` +
     `(?!\\s*(?:број|бр\\.)?\\s*\\d{1,3}(?!\\d))`,
+  'iu'
+);
+// "од 25. до 27. децембра", "25. и 26. децембра": two days of one month and no year.
+const YEARLESS_SPAN = new RegExp(
+  `(?<![\\p{L}\\d])(\\d{1,2})\\.\\s*(и|[-–—]|до)\\s*(?:(?:${WEEKDAY}),?\\s*)?(\\d{1,2})\\.\\s*(${MONTH_NAME})(?!\\p{L})`,
   'iu'
 );
 const TODAY = /(?<!\p{L})данас(?!\p{L})/iu;
@@ -84,7 +95,8 @@ function addDays(isoDate: string, days: number): string {
   return new Date(Date.parse(isoDate) + days * DAY_MS).toISOString().slice(0, 10);
 }
 
-function daysFrom(first: string | null, last: string | null): string[] | null {
+/** Every day from the first to the last, a fortnight at most; null when they are no range. */
+export function daysFrom(first: string | null, last: string | null): string[] | null {
   if (!first || !last || last < first) {
     return null;
   }
@@ -115,7 +127,7 @@ export function isoDateIn(text: string): string | null {
  */
 export function dateFromPhrase(phrase: string, postedAt: string): string | null {
   const match = phrase.match(DAY_AND_MONTH);
-  const month = match ? monthFromGenitive(match[2]) : null;
+  const month = match ? monthNamed(match[2]) : null;
 
   if (!match || month === null) {
     return null;
@@ -142,7 +154,7 @@ export function dateFromPhrase(phrase: string, postedAt: string): string | null 
  * posting day, and only within MAX_DAYS_FROM_POSTING of it. A phrase further off is logged
  * and ignored, so the caller falls back to the posting day and flags it as not stated.
  */
-export function announcedDayAndMonth(text: string, postedAt: string): string | null {
+function announcedDay(text: string, postedAt: string): string | null {
   const phrase = text.match(ANNOUNCED_DAY_AND_MONTH)?.[0];
   const date = phrase ? dateFromPhrase(phrase, postedAt) : null;
 
@@ -150,7 +162,7 @@ export function announcedDayAndMonth(text: string, postedAt: string): string | n
     return null;
   }
 
-  const distance = Math.abs(Date.parse(date) - Date.parse(postedDay(postedAt))) / DAY_MS;
+  const distance = daysApart(date, postedDay(postedAt));
 
   if (distance > MAX_DAYS_FROM_POSTING) {
     console.warn(
@@ -161,6 +173,30 @@ export function announcedDayAndMonth(text: string, postedAt: string): string | n
   }
 
   return date;
+}
+
+/** The days a text names without a year: one, a pair, or every day of a span. */
+export function announcedYearlessDays(text: string, postedAt: string): string[] | null {
+  const span = text.match(YEARLESS_SPAN);
+
+  if (span) {
+    const [, firstDay, joint, lastDay, month] = span;
+    const first = dateFromPhrase(`${firstDay}. ${month}`, postedAt);
+    const last = dateFromPhrase(`${lastDay}. ${month}`, postedAt);
+    const near = last !== null && daysApart(last, postedDay(postedAt)) <= MAX_ANNOUNCED_DAYS;
+
+    if (first && last && first < last && near) {
+      return joint.toLowerCase() === 'и' ? [first, last] : daysFrom(first, last);
+    }
+  }
+
+  const day = announcedDay(text, postedAt);
+
+  return day ? [day] : null;
+}
+
+function daysApart(left: string, right: string): number {
+  return Math.abs(Date.parse(left) - Date.parse(right)) / DAY_MS;
 }
 
 interface DateReading {
@@ -193,6 +229,25 @@ const READINGS: DateReading[] = [
     }
   },
   {
+    pattern: DOTTED_TWO_DATES,
+    days: (match) => {
+      const [, firstDay, firstMonth, firstYear, lastDay, lastMonth, lastYear] = match.map(Number);
+      const startYear = match[3] ? firstYear : firstMonth > lastMonth ? lastYear - 1 : lastYear;
+      const first = calendarDate(startYear, firstMonth, firstDay);
+      const second = calendarDate(lastYear, lastMonth, lastDay);
+      return first && second && first < second ? [first, second] : null;
+    }
+  },
+  {
+    pattern: DOTTED_PAIR,
+    days: (match) => {
+      const [, firstDay, secondDay, month, year] = match.map(Number);
+      const first = calendarDate(year, month, firstDay);
+      const second = calendarDate(year, month, secondDay);
+      return first && second && first < second ? [first, second] : null;
+    }
+  },
+  {
     pattern: DOTTED_DATE,
     days: (match) => single(calendarDate(Number(match[3]), Number(match[2]), Number(match[1])))
   },
@@ -203,7 +258,7 @@ const READINGS: DateReading[] = [
   {
     pattern: WORDED_SPAN,
     days: (match) => {
-      const month = monthFromGenitive(match[4]);
+      const month = monthNamed(match[4]);
       const year = Number(match[5]);
 
       if (month === null) {
@@ -223,7 +278,7 @@ const READINGS: DateReading[] = [
   {
     pattern: WORDED_DATE,
     days: (match) => {
-      const month = monthFromGenitive(match[2]);
+      const month = monthNamed(match[2]);
       return month === null ? null : single(calendarDate(Number(match[3]), month, Number(match[1])));
     }
   }
@@ -292,11 +347,15 @@ export function postingDay(postedAt: string, passage: string): AnnouncedDays {
 
 /**
  * The days a notice announces, from the first passage that names any, most specific
- * passage first. Relative words are read from the first passage only, because the same
- * post often says "данас" about something else entirely (Gornji Milanovac's daily report
- * mentions refuse collection "данас" under the water section).
+ * passage first. "Данас" and "сутра" are read from `about` alone, which has to be the part
+ * that speaks of the water: the same post often says "данас" about something else entirely
+ * (Gornji Milanovac's daily report mentions refuse collection "данас" beside it).
  */
-export function announcedDays(passages: string[], postedAt: string): AnnouncedDays {
+export function announcedDays(
+  passages: string[],
+  postedAt: string,
+  about = passages[0] ?? ''
+): AnnouncedDays {
   for (const passage of passages) {
     const stated = statedDaysIn(passage);
 
@@ -305,14 +364,14 @@ export function announcedDays(passages: string[], postedAt: string): AnnouncedDa
     }
 
     // A passage with no dated day may still name one without a year ("у петак, 12. јуна").
-    const yearless = announcedDayAndMonth(passage, postedAt);
+    const yearless = announcedYearlessDays(passage, postedAt);
 
     if (yearless) {
-      return { dates: [yearless] };
+      return { dates: yearless };
     }
   }
 
-  return postingDay(postedAt, passages[0] ?? '');
+  return postingDay(postedAt, about);
 }
 
 export function onEachDay(

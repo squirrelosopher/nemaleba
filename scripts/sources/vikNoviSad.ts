@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseNoviSadAnnouncement } from '../parsing/vikNoviSad';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://www.vikns.rs/wp-json/wp/v2/posts';
 const ANNOUNCEMENTS_CATEGORY = 43;
@@ -13,6 +13,7 @@ export class VikNoviSadSource implements OutageSource {
   readonly id = 'jkp-vik-novi-sad';
   readonly utility = Utility.Water;
   readonly label = 'ЈКП Водовод и канализација Нови Сад';
+  readonly newestWithinDays = 10;
 
   readonly provider: Provider = {
     id: 'jkp-vik-novi-sad',
@@ -20,13 +21,13 @@ export class VikNoviSadSource implements OutageSource {
     nameCyrillic: 'Водовод Нови Сад',
     phone: '0800 333 021',
     url: 'https://www.vikns.rs/najava-radova/',
-    coverage: ['novi-sad']
+    coverage: ['novi-sad', 'sremski-karlovci']
   };
 
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, ANNOUNCEMENTS_CATEGORY, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Нови Сад', (post) =>
       parseNoviSadAnnouncement(post.title.rendered, post.content.rendered, post.date, post.link)
     );
   }

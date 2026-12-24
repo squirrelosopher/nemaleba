@@ -2,7 +2,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { timeWindowIn } from './waterInterruption';
+import { timeWindowIn } from './timeWindow';
 
 const CITY = 'Зрењанин';
 const WORKS_HEADING = /РАДОВИ\s+НА\s+МРЕЖИ/;

@@ -1,4 +1,7 @@
+import type { RawOutage } from '../../src/lib/domain/outage';
+import { announcementAsText } from '../parsing/unparsedAnnouncement';
 import { fetchJson } from './httpClient';
+import { warn } from './sourceLog';
 
 export interface WordPressPost {
   link: string;
@@ -21,4 +24,37 @@ export async function fetchPosts(
   const url = `${endpoint}?categories=${category}&per_page=${perPage}&_fields=${FIELDS}`;
 
   return await fetchJson<WordPressPost[]>(url);
+}
+
+/**
+ * Reads each post with the source's own parser and falls back to the announcement's own
+ * words when that yields nothing from a post that says somebody has no water. The fallback
+ * is logged, because it means there is a wording the parser should learn.
+ */
+export function readAnnouncements(
+  posts: WordPressPost[],
+  city: string,
+  parse: (post: WordPressPost) => RawOutage[]
+): RawOutage[] {
+  return posts.flatMap((post) => {
+    const rows = parse(post);
+
+    if (rows.length > 0) {
+      return rows;
+    }
+
+    const asText = announcementAsText({
+      city,
+      title: post.title.rendered,
+      content: post.content.rendered,
+      postedAt: post.date,
+      sourceUrl: post.link
+    });
+
+    if (asText.length > 0) {
+      warn(`  shown as text, parser found nothing in ${post.link}`);
+    }
+
+    return asText;
+  });
 }

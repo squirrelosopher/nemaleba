@@ -1,14 +1,20 @@
 import { readFileSync } from 'node:fs';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { NATIONAL_COVERAGE } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
+import { toSlug } from '../../src/lib/text/serbianScript';
 import { CAPTURES } from '../dev/sourceFixtures';
-import type { SourceHealth } from '../registry/sourceHealth';
+import { canonicalMunicipality } from '../registry/cityRollup';
+import { Fault, type SourceHealth } from '../registry/sourceHealth';
+import { isoDate } from '../time/serbianDate';
 import { BvkBeogradSource } from './bvkBeograd';
+import { EpsDistribucijaSource } from './epsDistribucija';
 import { checkSource } from './checkSource';
 import { collectFrom } from './collectSource';
 import { JkpGornjiMilanovacSource } from './jkpGornjiMilanovac';
 import { NaissusNisSource } from './naissusNis';
 import { SOURCES } from './outageSources';
+import type { OutageSource } from './OutageSource';
 import { VodovodCacakSource } from './vodovodCacak';
 import { VodovodLeskovacSource } from './vodovodLeskovac';
 import { VodovodPozarevacSource } from './vodovodPozarevac';
@@ -17,6 +23,14 @@ const bodies = new Map(CAPTURES.map(({ url, name }) => [
   url, readFileSync(`data/fixtures/${name}`, 'utf-8')
 ]));
 const quietEps = readFileSync('data/fixtures/eps-nis.html', 'utf-8');
+// The page for day N carries the date of today plus N, whatever is on it.
+function quietEpsFor(url: string): string {
+  const day = Number(url.match(/Dan_(\d)/)?.[1] ?? 0);
+  const [year, month, date] = isoDate(day).split('-');
+
+  return quietEps.replace(/\d{1,2}\.\d{1,2}\.\d{4}/g, `${date}.${month}.${year}`);
+}
+
 const EPS_FEED = /^https:\/\/elektrodistribucija\.rs\/planirana-iskljucenja-(?:beograd\/|srbija\/(?:Kragujevac|Kraljevo|Nis|NoviSad)_)Dan_[0-3]_Iskljucenja\.htm$/;
 const adapterCases = SOURCES.map((source) => ({ id: source.id, source }));
 
@@ -25,9 +39,33 @@ function host(url: string): string {
 }
 
 function useFetch(reply: (url: string) => Response) {
-  const fetcher = vi.fn(async (url: string) => reply(url));
+  // BVK is asked at an address its cache has not seen; the captures know the plain one.
+  const fetcher = vi.fn(async (url: string) => reply(url.replace(/\?fresh=\d+$/, '')));
   vi.stubGlobal('fetch', fetcher);
   return fetcher;
+}
+
+// The captures are from this day, and a source is judged by how old its newest
+// announcement is, so the clock has to stand where they were taken.
+const CAPTURED_AT = new Date('2026-09-09T08:00:00Z');
+
+beforeEach(() => {
+  vi.useFakeTimers({ now: CAPTURED_AT, toFake: ['setTimeout', 'clearTimeout', 'Date'] });
+});
+
+// Lets the pauses between attempts pass at once, while real responses are still read.
+async function check(source: OutageSource, previous: SourceHealth = {}) {
+  let settled = false;
+  const work = checkSource(source, previous).finally(() => {
+    settled = true;
+  });
+
+  while (!settled) {
+    await vi.advanceTimersByTimeAsync(5_000);
+    await new Promise((resolve) => setImmediate(resolve));
+  }
+
+  return work;
 }
 
 afterEach(() => {
@@ -42,13 +80,13 @@ describe('source adapters with captured HTTP responses', () => {
       if (body !== undefined) return new Response(body);
       // Only Belgrade and one quiet Niš feed were captured. Exercise the request
       // pattern for the remaining region/day pairs with the known empty response.
-      if (EPS_FEED.test(url)) return new Response(quietEps);
+      if (EPS_FEED.test(url)) return new Response(quietEpsFor(url));
       return new Response(null, { status: 404, statusText: 'No fixture for this URL' });
     });
 
     const { outages, unreadable } = await collectFrom(source);
     const expected = CAPTURES.filter(({ url }) => host(url) === host(source.provider.url));
-    const requested = fetcher.mock.calls.map(([url]) => url);
+    const requested = fetcher.mock.calls.map(([url]) => url.replace(/\?fresh=\d+$/, ''));
 
     expect(unreadable).toEqual([]);
     expect(expected.length).toBeGreaterThan(0);
@@ -56,6 +94,10 @@ describe('source adapters with captured HTTP responses', () => {
     expect(new Set(requested).size).toBe(source.utility === Utility.Electricity ? 20 : expected.length);
     expect(outages.length).toBeGreaterThan(0);
     for (const row of outages) {
+      // A city a source writes for and does not claim is never told when it goes dark.
+      const { coverage } = source.provider;
+      const municipality = canonicalMunicipality(row.branchCyrillic, row.cityNameCyrillic);
+      if (coverage !== NATIONAL_COVERAGE) expect(coverage).toContain(toSlug(municipality));
       expect(row.utility).toBe(source.utility);
       expect(row.sourceUrl).toMatch(/^https?:\/\//);
     }
@@ -69,12 +111,12 @@ describe('live diagnostics with simulated upstream responses', () => {
       throw new TypeError('fetch failed', { cause });
     });
 
-    await expect(checkSource(new NaissusNisSource(), {})).resolves.toMatchObject({
+    await expect(check(new NaissusNisSource())).resolves.toMatchObject({
       status: 'unreadable feed',
       entries: 0,
       details: [expect.stringContaining('fetch failed (ECONNRESET)')]
     });
-    expect(fetcher).toHaveBeenCalledTimes(1);
+    expect(fetcher).toHaveBeenCalledTimes(3);
   });
 
   it.each([new JkpGornjiMilanovacSource(), new VodovodCacakSource()])(
@@ -85,7 +127,7 @@ describe('live diagnostics with simulated upstream responses', () => {
         cause: { code: 'UND_ERR_CONNECT_TIMEOUT' }
       }));
 
-      const result = await checkSource(source, {});
+      const result = await check(source);
 
       expect(result.status).toBe('readable');
       expect(result.entries).toBeGreaterThan(0);
@@ -94,20 +136,19 @@ describe('live diagnostics with simulated upstream responses', () => {
     }
   );
 
-  it('reports an unreadable feed after two connection timeouts', async () => {
+  it('reports an unreadable feed after three connection timeouts', async () => {
     const fetcher = useFetch(() => {
       throw new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } });
     });
 
-    await expect(checkSource(new JkpGornjiMilanovacSource(), {})).resolves.toMatchObject({
+    await expect(check(new JkpGornjiMilanovacSource())).resolves.toMatchObject({
       status: 'unreadable feed',
       details: [expect.stringContaining('fetch failed (UND_ERR_CONNECT_TIMEOUT)')]
     });
-    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(fetcher).toHaveBeenCalledTimes(3);
   });
 
   it('gives the retry a fresh deadline after the first attempt is aborted', async () => {
-    vi.useFakeTimers();
     const fetcher = vi.fn<typeof fetch>()
       .mockImplementationOnce(async (_url, options) => new Promise<Response>((_, reject) => {
         const signal = options?.signal;
@@ -116,10 +157,7 @@ describe('live diagnostics with simulated upstream responses', () => {
       .mockResolvedValueOnce(Response.json([]));
     vi.stubGlobal('fetch', fetcher);
 
-    const result = checkSource(new JkpGornjiMilanovacSource(), {});
-    await vi.advanceTimersByTimeAsync(30_000);
-
-    await expect(result).resolves.toMatchObject({ status: 'readable, no rows' });
+    await expect(check(new JkpGornjiMilanovacSource())).resolves.toMatchObject({ status: 'readable, no rows' });
     expect(fetcher).toHaveBeenCalledTimes(2);
     expect(fetcher.mock.calls[0][1]?.signal?.aborted).toBe(true);
     expect(fetcher.mock.calls[1][1]?.signal?.aborted).toBe(false);
@@ -129,18 +167,70 @@ describe('live diagnostics with simulated upstream responses', () => {
     '$id reports an HTTP failure instead of a quiet day',
     async (source) => {
       const fetcher = useFetch(() => new Response(null, { status: 503 }));
-      await expect(checkSource(source, {})).resolves.toMatchObject({
+      await expect(check(source)).resolves.toMatchObject({
         status: 'unreadable feed', entries: 0
       });
-      expect(fetcher).toHaveBeenCalledTimes(1);
+      expect(fetcher).toHaveBeenCalledTimes(3);
     }
   );
+
+  it('does not ask again for a page that is gone', async () => {
+    const fetcher = useFetch(() => new Response(null, { status: 404, statusText: 'Not Found' }));
+
+    await expect(check(new JkpGornjiMilanovacSource())).resolves.toMatchObject({
+      status: 'unreadable feed'
+    });
+    expect(fetcher).toHaveBeenCalledTimes(1);
+  });
+
+  // The page Belgrade was read from until 24 December: it answered, it parsed, and it was
+  // three months old.
+  it('does not take a copy that stopped being updated at its word', async () => {
+    vi.setSystemTime(new Date('2026-12-24T08:00:00Z'));
+    useFetch((url) => new Response(bodies.get(url)));
+
+    await expect(collectFrom(new BvkBeogradSource())).resolves.toMatchObject({
+      fault: Fault.Frozen,
+      unreadable: [expect.stringContaining('newest announcement is from 2026-09')]
+    });
+  });
+
+  // One fresh page used to vouch for a frozen one beside it.
+  it('judges the age of each page of a source by itself', async () => {
+    vi.setSystemTime(new Date('2026-12-24T08:00:00Z'));
+    const tomorrow =
+      `<h1>Планирани радови</h1><p data-title="25.12.2026. Радови у општини Врачар"></p><div class='toggle_content'>` +
+      `<p>Без воде ће остати потрошачи у улици Главној.</p></div></div>`;
+    useFetch((url) => new Response(url.includes('/planirani-radovi/') ? tomorrow : bodies.get(url)));
+
+    await expect(collectFrom(new BvkBeogradSource())).resolves.toMatchObject({ fault: Fault.Frozen });
+  });
+
+  it('names the cities behind the one EPS region that serves an old page', async () => {
+    useFetch((url) =>
+      new Response(url.includes('/Nis_') ? quietEps.replace(/2026/g, '2025') : quietEpsFor(url))
+    );
+    const result = await collectFrom(new EpsDistribucijaSource());
+
+    expect(result.fault).toBe(Fault.Frozen);
+    expect(result.branches).toContain('Лесковац');
+    expect(result.branches).not.toContain('Београд');
+  });
+
+  it('reports a parser failure as that source\'s fault, and not by throwing', async () => {
+    useFetch(() => new Response('<h3>Kvar na mreži - bez datuma</h3><p>Busije</p>'));
+
+    await expect(collectFrom(new VodovodPozarevacSource())).resolves.toMatchObject({
+      fault: Fault.Parser,
+      outages: []
+    });
+  });
 
   it('reports a broken feed while preserving the count from a readable feed', async () => {
     useFetch((url) => url.includes('/planirani-radovi/')
       ? new Response(null, { status: 503 })
       : new Response(bodies.get(url)));
-    const result = await checkSource(new BvkBeogradSource(), {});
+    const result = await check(new BvkBeogradSource());
 
     expect(result.status).toBe('unreadable feed');
     expect(result.entries).toBeGreaterThan(0);
@@ -154,7 +244,7 @@ describe('live diagnostics with simulated upstream responses', () => {
     useFetch((url) =>
       new Response(url.includes('/planirani-radovi/') ? changedToggle : bodies.get(url))
     );
-    const result = await checkSource(new BvkBeogradSource(), {});
+    const result = await check(new BvkBeogradSource());
 
     expect(result.status).toBe('unreadable feed');
     expect(result.entries).toBeGreaterThan(0);
@@ -164,7 +254,7 @@ describe('live diagnostics with simulated upstream responses', () => {
   it('reports an upstream HTML response to a JSON request as unreadable', async () => {
     useFetch(() => new Response('<html>Temporarily unavailable</html>'));
 
-    await expect(checkSource(new NaissusNisSource(), {})).resolves.toMatchObject({
+    await expect(check(new NaissusNisSource())).resolves.toMatchObject({
       status: 'unreadable feed', entries: 0,
       details: [expect.stringContaining('response was not JSON')]
     });
@@ -173,9 +263,9 @@ describe('live diagnostics with simulated upstream responses', () => {
   it('reports a collection exception without passing it off as a transport error', async () => {
     useFetch(() => Response.json({}));
 
-    await expect(checkSource(new NaissusNisSource(), {})).resolves.toMatchObject({
+    await expect(check(new NaissusNisSource())).resolves.toMatchObject({
       status: 'collection error', entries: null,
-      details: [expect.stringContaining('jkp-naissus-nis')]
+      details: [expect.stringContaining('parser failed')]
     });
   });
 
@@ -186,10 +276,10 @@ describe('live diagnostics with simulated upstream responses', () => {
       [source.id]: { entries: 3, lastNonEmpty: '2026-11-28' }
     };
 
-    await expect(checkSource(source, {})).resolves.toMatchObject({
+    await expect(check(source)).resolves.toMatchObject({
       status: 'readable, no rows', entries: 0
     });
-    await expect(checkSource(source, previous)).resolves.toMatchObject({
+    await expect(check(source, previous)).resolves.toMatchObject({
       status: 'unexpected zero', entries: 0,
       details: [expect.stringContaining('previously 3')]
     });

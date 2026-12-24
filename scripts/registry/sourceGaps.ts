@@ -7,6 +7,16 @@ export interface UnreadSource {
   lastReadAt: string | null;
 }
 
+// A feed names the branches it carries, and by name the few municipalities it carries from
+// a branch that is otherwise another feed's.
+function isBehind(branches: string[] | null, city: City): boolean {
+  return (
+    branches === null ||
+    branches.includes(city.branchCyrillic) ||
+    branches.includes(city.nameCyrillic)
+  );
+}
+
 export function gapsFor(
   unread: UnreadSource[],
   cities: City[],
@@ -22,7 +32,7 @@ export function gapsFor(
     const groups = new Map<string, SourceGap>();
 
     for (const city of cities) {
-      if (!coversCity(provider, city.id) || (branches !== null && !branches.includes(city.branchCyrillic))) {
+      if (!coversCity(provider, city.id) || !isBehind(branches, city)) {
         continue;
       }
 

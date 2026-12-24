@@ -2,8 +2,10 @@ import type { OutageSource } from './OutageSource';
 import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
+import { Fault } from '../registry/sourceHealth';
 import { parseVikAnnouncement } from '../parsing/vikAnnouncement';
 import { fetchPosts } from './wordPressPosts';
+import { FeedProblems } from './feedProblems';
 import { SourceUnreachable } from './httpClient';
 
 const ENDPOINT = 'https://jkpvik-kg.com/wp-json/wp/v2/posts';
@@ -18,6 +20,7 @@ export class VikKragujevacSource implements OutageSource {
   readonly id = 'jkp-vik-kragujevac';
   readonly utility = Utility.Water;
   readonly label = 'ЈКП Водовод и канализација Крагујевац';
+  readonly newestWithinDays = 10;
 
   readonly provider: Provider = {
     id: 'jkp-vik-kragujevac',
@@ -31,20 +34,16 @@ export class VikKragujevacSource implements OutageSource {
   // Two categories, planned and emergency, and one of them refusing says nothing about
   // the other. This is the largest water source on the site, so what can be read is kept
   // and what cannot is reported, rather than the pair being abandoned together.
-  private unreadable: string[] = [];
+  readonly problems = new FeedProblems();
 
   async collect(): Promise<RawOutage[]> {
-    this.unreadable = [];
+    this.problems.start();
 
     const batches = await Promise.all(
       CATEGORY_KINDS.map(({ category, kind }) => this.collectCategory(category, kind))
     );
 
     return batches.flat();
-  }
-
-  unreadableFeeds(): string[] {
-    return this.unreadable;
   }
 
   private async collectCategory(category: number, kind: OutageKind): Promise<RawOutage[]> {
@@ -56,7 +55,7 @@ export class VikKragujevacSource implements OutageSource {
       );
     } catch (error) {
       if (!(error instanceof SourceUnreachable)) throw error;
-      this.unreadable.push(`category ${category}: ${error.message}`);
+      this.problems.note(Fault.Unreachable, `category ${category}: ${error.message}`);
       return [];
     }
   }

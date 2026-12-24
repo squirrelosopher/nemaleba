@@ -3,10 +3,10 @@ import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { toCyrillic } from '../../src/lib/text/serbianScript';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { timeWindowIn } from './waterInterruption';
+import { mentionsInterruption } from './interruption';
+import { timeWindowIn } from './timeWindow';
 
 const CITY = 'Ваљево';
-const INTERRUPTED = /без\s+водоснабдевањ|прекид\s+водоснабдевањ|без\s+воде/i;
 const EMERGENCY = /квар|хавариј|оштећењ/i;
 const MAX_NOTE_LENGTH = 500;
 
@@ -22,7 +22,7 @@ export function parseValjevoAnnouncement(
 ): RawOutage[] {
   const body = inCyrillic(content);
 
-  if (!INTERRUPTED.test(body)) {
+  if (!mentionsInterruption(body)) {
     return [];
   }
 

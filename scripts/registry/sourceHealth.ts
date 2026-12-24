@@ -5,10 +5,26 @@ import { isoDate } from '../time/serbianDate';
 const HEALTH_PATH = 'static/data/sources.json';
 const OVERRIDE = 'ALLOW_EMPTY_SOURCES';
 
+// Why a source could not be taken at its word. A host that will not answer usually comes
+// back on its own; the other three do not, and need somebody to look.
+export const Fault = {
+  Unreachable: 'unreachable',
+  /** Answers with a copy that stopped being updated. */
+  Frozen: 'frozen',
+  /** The parser threw: the page changed shape. */
+  Parser: 'parser',
+  /** Read without trouble and yielded nothing, where it always yielded something. */
+  Silent: 'silent'
+} as const;
+
+export type Fault = (typeof Fault)[keyof typeof Fault];
+
 export interface SourceRun {
   entries: number;
   lastNonEmpty: string | null;
   unreadable?: string[];
+  fault?: Fault;
+  unreadableSince?: string;
   lastComplete?: string | null;
   lastReadAt?: string | null;
   readableEntries?: number | null;
@@ -42,7 +58,8 @@ export function record(
   sourceId: string,
   entries: number,
   unreadable: string[] = [],
-  readAt: Date = new Date()
+  readAt: Date = new Date(),
+  fault: Fault = Fault.Unreachable
 ): SourceRun {
   const now = isoDate(0);
   const before = previous[sourceId];
@@ -62,6 +79,8 @@ export function record(
     entries,
     lastNonEmpty,
     unreadable,
+    fault,
+    unreadableSince: before?.unreadableSince ?? readAt.toISOString(),
     lastComplete: before?.lastComplete ?? null,
     lastReadAt: before?.lastReadAt ?? null,
     readableEntries: lastReadableCount(before)
@@ -82,29 +101,26 @@ function lastReadableCount(run: SourceRun | undefined): number | null {
 }
 
 /**
- * A source that has produced entries before and now produces none is far more likely
- * to be a broken parser than a genuinely quiet day. Publishing that would tell every
- * visitor their power is fine, which is the worst way for this site to be wrong.
+ * A source that has produced entries before and now produces none is far more likely to be
+ * a broken parser than a genuinely quiet day. Taking it at its word would tell its readers
+ * their water is on, which is the worst way for this site to be wrong.
  *
- * Sources that only speak up when something happens are exempt: for them a silent run
- * is the ordinary case, and failing on it would let one quiet town stop the country.
+ * Compared with the last run that *read* the source: an unreadable run records nothing, and
+ * measured against that a parser broken in the meantime passed unchallenged.
  *
- * So is a source nothing could be read from, which is a different fault with a different
- * answer. Niš refused the collector's user agent with 403, produced no rows for it, and
- * stopped the whole country publishing for a day and a half over a parser that was fine.
- * A page that cannot be fetched says nothing about the code that reads it, and the gap it
- * leaves is already recorded in `unreadable` and `lastComplete`.
+ * Sources that only speak up when something happens are exempt: for them a silent run is
+ * the ordinary case.
  */
-export function findRegressions(
-  previous: SourceHealth,
-  current: SourceHealth,
-  allowedToFallSilent: ReadonlySet<string>
-): string[] {
-  return Object.entries(current)
-    .filter(([id]) => !allowedToFallSilent.has(id))
-    .filter(([, run]) => !run.unreadable?.length)
-    .filter(([id, run]) => run.entries === 0 && (lastReadableCount(previous[id]) ?? 0) > 0)
-    .map(([id]) => `${id} returned 0 entries, previously ${lastReadableCount(previous[id])}`);
+export function regressionOf(
+  before: SourceRun | undefined,
+  entries: number,
+  silenceIsExpected = false
+): string | null {
+  const last = lastReadableCount(before) ?? 0;
+
+  return entries === 0 && last > 0 && !silenceIsExpected
+    ? `returned 0 entries, previously ${last}`
+    : null;
 }
 
 export function isOverridden(): boolean {

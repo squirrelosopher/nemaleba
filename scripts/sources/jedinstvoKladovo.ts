@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseKladovoNotice } from '../parsing/jedinstvoKladovo';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://jedinstvojp.rs/wp-json/wp/v2/posts';
 const SERVICE_INFORMATION = 14;
@@ -27,7 +27,7 @@ export class JedinstvoKladovoSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, SERVICE_INFORMATION, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Кладово', (post) =>
       parseKladovoNotice(post.title.rendered, post.content.rendered, post.date, post.link)
     );
   }

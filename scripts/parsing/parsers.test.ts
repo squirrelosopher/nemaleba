@@ -18,7 +18,6 @@ import { parseRumaAnnouncement } from './vodovodRuma';
 import { parseValjevoAnnouncement } from './vodovodValjevo';
 import { parseVikAnnouncement } from './vikAnnouncement';
 import { parseVranjeAnnouncement } from './vodovodVranje';
-import { dateFromPhrase } from './dates';
 import { NOMINATIVE } from './serbianPlaces';
 import { dateFromPhrase } from './dates';
 import { parseWaterProse } from './waterProse';
@@ -207,7 +206,9 @@ const CASES: Case[] = [
   {
     name: 'Водовод Чачак',
     parse: () =>
-      eachPost('cacak.json', (post) => parseCacakNotice(post.title.rendered, post.date, post.link))
+      eachPost('cacak.json', (post) =>
+        parseCacakNotice(post.title.rendered, post.content.rendered, post.date, post.link)
+      )
   },
   {
     name: 'Водовод Лесковац',
@@ -500,6 +501,7 @@ describe('works over several days', () => {
   it('gives Čačak\'s "15.-17.08.2026." a row for each day', () => {
     const rows = parseCacakNotice(
       'Извођење радова на раскрсници улица Немањине и Кнеза Милоша у периоду 15.-17.08.2026. године',
+      '',
       '2026-08-14T09:00:00',
       SOURCE
     );
@@ -567,6 +569,7 @@ describe('BVK planned works', () => {
 
 describe('BVK faults', () => {
   const SOURCE = 'https://www.bvk.rs/kvarovi-na-mrezi/';
+  const HEADING = '<h1>Кварови на мрежи</h1>';
   const CONTENT =
     '<h1></h1><blockquote><h1 style="text-align: left;"></h1></blockquote>' +
     '<h1><span>ДО 15.00</span></h1><ul><li><strong>Врачар:</strong> Мачванска 4</li></ul>' +
@@ -575,7 +578,7 @@ describe('BVK faults', () => {
     '<h1>ДО ЗАВРШЕТКА РАДОВА</h1><ul><li><strong>Гроцка:</strong> Моше Пијаде 5</li></ul>';
 
   it('keeps every section, whatever its heading says', () => {
-    const feed = parseBvkFaults(bvkToggle('08.09.2026.', CONTENT), SOURCE);
+    const feed = parseBvkFaults(HEADING + bvkToggle('08.09.2026.', CONTENT), SOURCE);
 
     expect(feed.outages.map((row) => [row.cityNameCyrillic, row.time])).toEqual([
       ['Врачар', { start: null, end: '15:00' }],
@@ -587,7 +590,7 @@ describe('BVK faults', () => {
 
   it('reports a dated toggle whose list yields no row as unreadable', () => {
     const feed = parseBvkFaults(
-      bvkToggle('08.09.2026.', '<h1>ДО 15:00</h1><ul><li>Мачванска 4</li></ul>'),
+      HEADING + bvkToggle('08.09.2026.', '<h1>ДО 15:00</h1><ul><li>Мачванска 4</li></ul>'),
       SOURCE
     );
 

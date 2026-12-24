@@ -1,4 +1,4 @@
-import { findRegressions, record, type SourceHealth } from '../registry/sourceHealth';
+import { Fault, regressionOf, type SourceHealth } from '../registry/sourceHealth';
 import { collectFrom } from './collectSource';
 import type { OutageSource } from './OutageSource';
 
@@ -11,25 +11,21 @@ interface SourceCheck {
 }
 
 export async function checkSource(source: OutageSource, previous: SourceHealth): Promise<SourceCheck> {
-  let result;
-  try {
-    result = await collectFrom(source);
-  } catch (error) {
-    return { status: 'collection error', entries: null, details: [String(error)] };
-  }
-
-  const { outages, unreadable, lines } = result;
+  const { outages, unreadable, fault, lines } = await collectFrom(source);
   const entries = outages.length;
+
+  if (fault === Fault.Parser && entries === 0) {
+    return { status: 'collection error', entries: null, details: unreadable };
+  }
 
   if (unreadable.length > 0) {
     return { status: 'unreadable feed', entries, details: unreadable };
   }
 
-  const current = { [source.id]: record(previous, source.id, entries) };
-  const expectedSilence = new Set(source.silenceIsExpected ? [source.id] : []);
-  const regressions = findRegressions(previous, current, expectedSilence);
-  if (regressions.length > 0) {
-    return { status: 'unexpected zero', entries, details: [...regressions, ...lines] };
+  const regression = regressionOf(previous[source.id], entries, source.silenceIsExpected);
+
+  if (regression) {
+    return { status: 'unexpected zero', entries, details: [`${source.id} ${regression}`, ...lines] };
   }
 
   return { status: entries === 0 ? 'readable, no rows' : 'readable', entries, details: lines };

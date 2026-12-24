@@ -2,14 +2,14 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { timeWindowIn } from './waterInterruption';
+import { mentionsInterruption } from './interruption';
+import { timeWindowIn } from './timeWindow';
 
 // Kladovo writes one sentence per notice and writes it the same way every time:
 //   Дана 07.08.2026. године доћи ће до привременог затварања воде
 //   у насељу Сип у периоду од 10 до 11 часова.
 const CITY = 'Кладово';
 const BLOCK_END = /<\/(?:p|li|h[1-6]|div)>|<br\s*\/?>/gi;
-const INTERRUPTED = /затварањ[аеу]\s+воде|без\s+воде|прекид[ау]?\s+(?:у\s+)?водоснабдевањ/i;
 const AREA = /у\s+(?:насељу|селу|месту|улици)\s+(.+?)(?=\s+у\s+периоду|\s+од\s+\d|,|\.|$)/iu;
 const EMERGENCY = /квар|хавариј|оштећењ|пуцањ/i;
 const MAX_NOTE_LENGTH = 400;
@@ -31,7 +31,7 @@ export function parseKladovoNotice(
   sourceUrl: string
 ): RawOutage[] {
   return blocks(content)
-    .filter((block) => INTERRUPTED.test(block) && block.length >= MIN_NOTICE_LENGTH)
+    .filter((block) => mentionsInterruption(block) && block.length >= MIN_NOTICE_LENGTH)
     .flatMap((block) => {
       const area = block.match(AREA)?.[1]?.trim();
 

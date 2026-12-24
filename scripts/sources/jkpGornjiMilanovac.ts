@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseGornjiMilanovacReport } from '../parsing/jkpGornjiMilanovac';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://jkpgm.rs/wp-json/wp/v2/posts';
 const SERVICE_CATEGORY = 23;
@@ -27,7 +27,7 @@ export class JkpGornjiMilanovacSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, SERVICE_CATEGORY, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Горњи Милановац', (post) =>
       parseGornjiMilanovacReport(post.title.rendered, post.content.rendered, post.date, post.link)
     );
   }

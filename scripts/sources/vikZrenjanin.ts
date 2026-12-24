@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseZrenjaninWorks } from '../parsing/vikZrenjanin';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://vikzr.rs/wp-json/wp/v2/posts';
 const LATEST_NEWS_CATEGORY = 113;
@@ -26,7 +26,7 @@ export class VikZrenjaninSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, LATEST_NEWS_CATEGORY, POSTS);
 
-    return posts.flatMap((post) =>
+    return readAnnouncements(posts, 'Зрењанин', (post) =>
       parseZrenjaninWorks(post.title.rendered, post.content.rendered, post.date, post.link)
     );
   }

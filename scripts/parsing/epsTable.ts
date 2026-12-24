@@ -38,6 +38,8 @@ export const FeedReading = {
 export type FeedReading = (typeof FeedReading)[keyof typeof FeedReading];
 
 export interface EpsFeed {
+  /** The day the page says it is about, or null when it says none. */
+  date: string | null;
   reading: FeedReading;
   outages: RawOutage[];
 }
@@ -51,7 +53,7 @@ export function parseEpsFeed(html: string, defaultBranch: string, sourceUrl: str
   const date = isoDateIn(heading);
 
   if (!date) {
-    return { reading: FeedReading.Unreadable, outages: [] };
+    return { date, reading: FeedReading.Unreadable, outages: [] };
   }
 
   const outages: RawOutage[] = [];
@@ -76,6 +78,7 @@ export function parseEpsFeed(html: string, defaultBranch: string, sourceUrl: str
   }
 
   return {
+    date,
     reading: outages.length > 0 ? FeedReading.Rows : FeedReading.Empty,
     outages
   };

@@ -1,59 +1,59 @@
-import type { RawOutage, TimeWindow } from '../../src/lib/domain/outage';
+import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
-import { announcedDays, clock, onEachDay } from './dates';
+import { announcedDays, onEachDay } from './dates';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
+import { deniesInterruption, mentionsInterruption } from './interruption';
+import { sentencesOf } from './sentences';
+import { timeWindowIn } from './timeWindow';
 
 const MAX_STREET_LENGTH = 95;
 
-// A full stop inside a street name ("Улица 23. октобра") must not end the sentence.
-const SENTENCE_BREAK = /(?<!\d)\.\s+/;
-const WITHOUT_WATER = /без\s+воде/i;
+// The sentence that names who is cut off, in the two ways these utilities write it. Others
+// in the same post ("Воде неће бити до завршетка радова") say it again without a place.
+const NAMES_THE_AFFECTED =
+  /без\s+воде|дошло\s+(?:је\s+)?до\s+прекида|прекид\s+(?:у\s+)?водоснабдевањ\p{L}*\s+је/iu;
+// "... и у Улици Милоша Обилића, а недостатак воде и нижи притисак осетиће и станари".
+const ANOTHER_CLAUSE = /,\s+(?:а|али|док|јер|па)\s.*$/iu;
 const RESOLVED = /нормализовано|нормализован/i;
 
-// "од 12 до 30" is as likely a run of house numbers as a time, so a range counts only when
-// it carries minutes or an hour word.
-const FROM_UNTIL =
-  /(?:од|у времену од)\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:до|-)\s*(\d{1,2})(?:[:.](\d{2}))?(\s*(?:часова|часа|сати|ч)(?!\p{L}))?/iu;
-const FROM = /(?:^|\s)од\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати)/i;
-const UNTIL = /(?:^|\s)до\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часова|сати)/i;
-const AT = /(?:^|\s)у\s+(\d{1,2})(?:[:.](\d{2}))?\s*(?:часа|часова|сати)/i;
-
 // The location follows the verb that says people are left without water.
+// "дошло до прекида у водоснабдевању у Улици Јове Максина, на потезу од ..."
+const AFTER_INTERRUPTION = /прекид\p{L}*\s+(?:у\s+)?водоснабдевањ\p{L}*\s+(?:је\s+)?(?:и\s+)?у\s+(.+)$/iu;
 const AFTER_VERB = /(?:бити|остала|остало|остали|остати|остаје)\s+(.+)$/i;
 const LEAD_NOUNS = /^(?:потрошачи|корисници|станари)\s*/i;
-const STREET_LEAD = /^(?:у\s+)?(?:следећим\s+)?(?:улицама|улици|улица|делу\s+улице|делу\s+Улице|Улици|Улица)\s*:?\s*/i;
+const STREET_LEAD = /^(?:у\s+)?(?:следећим\s+)?(?:улицама\s+у\s+граду|граду|улицама|улици|улице|улица|део\s+улице|делу\s+улице)\s*:?\s*/i;
 const IN_AREA = /\s+у\s+(\p{Lu}[\p{L}\s]{2,})$/u;
 // "без воде су потрошачи у следећим улицама: X и Y" carries no verb from the list above.
 const STREET_LIST = /улицама\s*:\s*(.+)$/i;
 // Fragments that are never a street name.
 const NOT_A_STREET = /без\s+воде|водоснабдев|напајањ|електрич|потрошач|корисни/i;
 
-function timeOf(sentence: string): TimeWindow | null {
-  const range = sentence.match(FROM_UNTIL);
-
-  if (range && (range[2] ?? range[4] ?? range[5]) !== undefined) {
-    const start = clock(range[1], range[2]);
-    const end = clock(range[3], range[4]);
-    return start && end ? { start, end } : null;
-  }
-
-  const until = sentence.match(UNTIL);
-  const untilClock = until && clock(until[1], until[2]);
-
-  if (untilClock) {
-    return { start: null, end: untilClock };
-  }
-
-  const from = sentence.match(FROM) ?? sentence.match(AT);
-  const fromClock = from && clock(from[1], from[2]);
-
-  return fromClock ? { start: fromClock, end: null } : null;
-}
+// "Светог Саве, на потезу од Књићанинове до Јове Максина" is one street and the part of it
+// that is cut off. Split at the comma, the stretch stood in the list as a street.
+const STRETCH = /^(?:на\s+(?:потезу|делу)|од|између)\s/i;
+const BETWEEN_TWO = /(?:^|,\s*)између\s(?!.*\sи\s)/i;
+const CONNECTIVE = /^(?:као|и)\s+/i;
 
 function splitStreets(text: string): string[] {
-  return text
-    .split(/,|\sи\s/)
-    .map((street) => street.replace(STREET_LEAD, '').trim().replace(/[.,;]$/, ''))
+  const parts: string[] = [];
+
+  for (const [, separator, piece] of text.matchAll(/(^|,|\sи\s)\s*((?:(?!,|\sи\s).)*)/giu)) {
+    const part = piece.trim();
+    const last = parts.at(-1);
+
+    if (last !== undefined && separator.trim() === 'и' && BETWEEN_TWO.test(last)) {
+      parts[parts.length - 1] = `${last} и ${part}`;
+    } else if (last !== undefined && STRETCH.test(part)) {
+      parts[parts.length - 1] = `${last}, ${part}`;
+    } else if (!/^као$/i.test(part)) {
+      parts.push(part);
+    }
+  }
+
+  return parts
+    .map((street) =>
+      street.replace(CONNECTIVE, '').replace(STREET_LEAD, '').trim().replace(/[.,;]$/, '')
+    )
     .filter(
       (street) =>
         street.length > 2 && street.length <= MAX_STREET_LENGTH && !NOT_A_STREET.test(street)
@@ -77,23 +77,23 @@ export function parseWaterProse(
 ): RawOutage[] {
   const body = collapseWhitespace(decodeEntities(stripTags(content)));
 
-  if (RESOLVED.test(body) && !WITHOUT_WATER.test(body)) {
+  if (RESOLVED.test(body) && !mentionsInterruption(body)) {
     return [];
   }
 
-  return body
-    .split(SENTENCE_BREAK)
-    .filter((sentence) => WITHOUT_WATER.test(sentence))
+  return sentencesOf(body)
+    .filter((sentence) => NAMES_THE_AFFECTED.test(sentence) && !deniesInterruption(sentence))
     .flatMap((raw) => {
-      const sentence = `${raw.trim().replace(/\.$/, '')}.`;
+      const sentence = `${raw.replace(/\.$/, '')}.`;
       const tail = (
         sentence.match(STREET_LIST)?.[1] ??
         sentence.match(AFTER_VERB)?.[1] ??
+        sentence.match(AFTER_INTERRUPTION)?.[1] ??
         ''
       )
         .replace(/\.$/, '')
         .trim();
-      const located = tail.replace(LEAD_NOUNS, '').trim();
+      const located = tail.replace(LEAD_NOUNS, '').replace(ANOTHER_CLAUSE, '').trim();
 
       const inflected = located.match(IN_AREA)?.[1]?.trim();
       const area = inflected ? options.nominative?.[inflected] ?? inflected : undefined;
@@ -112,7 +112,7 @@ export function parseWaterProse(
         cityNameCyrillic: options.city,
         branchCyrillic: options.city,
         areaLabel: area && area.length <= MAX_STREET_LENGTH ? area : options.city,
-        time: timeOf(sentence),
+        time: timeWindowIn(sentence),
         streets: splitStreets(streets),
         reason: null,
         note: sentence,

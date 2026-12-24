@@ -5,7 +5,7 @@ import { Utility } from '../../src/lib/domain/utility';
 import { calendarDate } from '../parsing/dates';
 import { NOMINATIVE } from '../parsing/serbianPlaces';
 import { parseWaterProse } from '../parsing/waterProse';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://www.vodovodpa.rs/wp-json/wp/v2/posts';
 const OUTAGES_CATEGORY = 7;
@@ -29,7 +29,7 @@ export class VodovodPancevoSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, OUTAGES_CATEGORY, POSTS);
 
-    return posts.flatMap((post) => {
+    return readAnnouncements(posts, 'Панчево', (post) => {
       const match = post.title.rendered.match(TITLE_DATE);
       const statedDate = match
         ? calendarDate(Number(match[3]), Number(match[2]), Number(match[1])) ?? undefined

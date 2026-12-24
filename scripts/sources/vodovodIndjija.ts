@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { parseIndjijaAnnouncement } from '../parsing/vodovodIndjija';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://vodovodindjija.co.rs/wp-json/wp/v2/posts';
 const FAULTS_CATEGORY = 1;
@@ -31,10 +31,10 @@ export class VodovodIndjijaSource implements OutageSource {
     ]);
 
     return [
-      ...faults.flatMap((post) =>
+      ...readAnnouncements(faults, 'Инђија', (post) =>
         parseIndjijaAnnouncement(post.content.rendered, post.date, post.link, OutageKind.Emergency)
       ),
-      ...works.flatMap((post) =>
+      ...readAnnouncements(works, 'Инђија', (post) =>
         parseIndjijaAnnouncement(post.content.rendered, post.date, post.link, OutageKind.Planned)
       )
     ];

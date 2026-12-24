@@ -3,12 +3,10 @@ import type { OutageKind } from '../../src/lib/domain/utility';
 import { Utility } from '../../src/lib/domain/utility';
 import { announcedDays, clock, onEachDay } from './dates';
 import { collapseWhitespace, stripTags } from './html';
+import { timeWindowIn } from './timeWindow';
 
 const SHORTCODE = /\[[^\]]*\]/g;
 const TIME_SEGMENT = /\(\s*од\s*(\d{1,2}[:.]\d{2})\s*(?:до|–|-)\s*(\d{1,2}[:.]\d{2})[^)]*\)/g;
-// A planned announcement states its window in prose rather than in brackets: "у временском
-// периоду од 10:00 до 19:00 сати". Read without it, the whole day was shown as affected.
-const PROSE_TIME = /од\s*(\d{1,2}[:.]\d{2})\s*(?:до|–|-)\s*(\d{1,2}[:.]\d{2})/;
 const AREA_LIST = /(?:насељима|потрошачи у|улицама)\s*:?\s*([^.]+)\./i;
 // What introduces the list rather than belonging to it: "потрошачи у следећим улицама:"
 // otherwise left "следећим улицама: Таковској" standing as the first street.
@@ -88,11 +86,6 @@ function extractAreaList(body: string): string[] {
     .filter((area) => area.length > 1 && area.length <= MAX_STREET_LENGTH);
 }
 
-function proseTimeWindow(body: string): TimeWindow | null {
-  const match = body.match(PROSE_TIME);
-  return match ? toTimeWindow(match[1], match[2]) : null;
-}
-
 export function parseVikAnnouncement(
   title: string,
   content: string,
@@ -101,7 +94,7 @@ export function parseVikAnnouncement(
   sourceUrl: string
 ): RawOutage[] {
   const body = plainTextOf(content);
-  const days = announcedDays([plainTextOf(title)], published);
+  const days = announcedDays([plainTextOf(title), body], published, body);
   const base = {
     utility: Utility.Water,
     kind,
@@ -116,7 +109,7 @@ export function parseVikAnnouncement(
     return onEachDay(days, {
       ...base,
       areaLabel: CITY,
-      time: proseTimeWindow(body),
+      time: timeWindowIn(body),
       streets: extractAreaList(body),
       reason: null,
       note: body || null

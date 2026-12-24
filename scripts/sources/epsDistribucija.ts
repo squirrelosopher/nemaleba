@@ -2,7 +2,10 @@ import type { OutageSource } from './OutageSource';
 import type { RawOutage } from '../../src/lib/domain/outage';
 import { NATIONAL_COVERAGE, type Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
-import { FeedReading, parseEpsFeed } from '../parsing/epsTable';
+import { parseEpsFeed } from '../parsing/epsTable';
+import { Fault } from '../registry/sourceHealth';
+import { isoDate } from '../time/serbianDate';
+import { FeedProblems } from './feedProblems';
 import { fetchText, SourceUnreachable } from './httpClient';
 import { warn } from './sourceLog';
 
@@ -42,7 +45,10 @@ const FEEDS: FeedDefinition[] = [
         'Јагодина',
         'Лозница',
         'Ваљево',
-        'Нови Пазар'
+        'Нови Пазар',
+        // Registered under the Крагујевац branch and published in Kraljevo's feed.
+        'Аранђеловац',
+        'Топола'
       ]
     },
     {
@@ -89,11 +95,11 @@ export class EpsDistribucijaSource implements OutageSource {
   // rest. A region that cannot be read is reported rather than counted as quiet: no rows
   // from Belgrade is a day with no works planned, or the page moving under us, and the
   // two look identical from the outage count alone.
-  private unreadable: string[] = [];
+  readonly problems = new FeedProblems();
   private missingBranches = new Set<string>();
 
   async collect(): Promise<RawOutage[]> {
-    this.unreadable = [];
+    this.problems.start();
     this.missingBranches.clear();
 
     const requests = FEEDS.flatMap((feed) =>
@@ -103,10 +109,6 @@ export class EpsDistribucijaSource implements OutageSource {
     const results = await Promise.all(requests);
 
     return results.flat();
-  }
-
-  unreadableFeeds(): string[] {
-    return this.unreadable;
   }
 
   unreadableBranches(): string[] | null {
@@ -119,22 +121,25 @@ export class EpsDistribucijaSource implements OutageSource {
     try {
       const parsed = parseEpsFeed(await fetchText(url), feed.defaultBranch, url);
 
-      if (parsed.reading === FeedReading.Unreadable) {
-        this.note(url, 'no date in the heading');
-        feed.branches.forEach((branch) => this.missingBranches.add(branch));
+      if (parsed.date === null) {
+        this.lose(feed, Fault.Parser, `${url}: no date in the heading`);
+      } else if (parsed.date < isoDate(day - 1)) {
+        // Every page is dated, works or none, and the page for day N is about today plus N.
+        // A day's grace, since the site turns its pages over some time after midnight.
+        this.lose(feed, Fault.Frozen, `${url}: still the page of ${parsed.date}`);
       }
 
       return parsed.outages;
     } catch (error) {
       if (!(error instanceof SourceUnreachable)) throw error;
-      this.note(url, error.message);
-      feed.branches.forEach((branch) => this.missingBranches.add(branch));
+      this.lose(feed, Fault.Unreachable, error.message);
       return [];
     }
   }
 
-  private note(url: string, reason: string): void {
-    warn(`  unreadable ${url}: ${reason}`);
-    this.unreadable.push(url);
+  private lose(feed: FeedDefinition, fault: Fault, reason: string): void {
+    warn(`  ${fault}: ${reason}`);
+    this.problems.note(fault, reason);
+    feed.branches.forEach((branch) => this.missingBranches.add(branch));
   }
 }

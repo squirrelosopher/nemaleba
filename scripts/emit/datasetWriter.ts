@@ -64,6 +64,21 @@ export async function readCityHistory(cityId: string): Promise<DailyTotals[]> {
   }
 }
 
+/** Every city's page as the previous run left it; a city new to this run has none. */
+export async function readCityDatasets(cities: City[]): Promise<CityDataset[]> {
+  const datasets = await Promise.all(
+    cities.map(async ({ id }) => {
+      try {
+        return JSON.parse(await readFile(join(CITIES_DIRECTORY, `${id}.json`), 'utf-8')) as CityDataset;
+      } catch {
+        return null;
+      }
+    })
+  );
+
+  return datasets.filter((dataset) => dataset !== null);
+}
+
 export async function writeCityDataset(
   city: City,
   outages: RawOutage[],

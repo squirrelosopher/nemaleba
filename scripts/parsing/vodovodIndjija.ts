@@ -3,10 +3,11 @@ import type { OutageKind } from '../../src/lib/domain/utility';
 import { Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { splitStreetList, timeWindowIn } from './waterInterruption';
+import { mentionsInterruption } from './interruption';
+import { timeWindowIn } from './timeWindow';
+import { splitStreetList } from './waterInterruption';
 
 const CITY = 'Инђија';
-const INTERRUPTED = /прекинут[оа]?\s+водоснабдевањ|прекид\s+водоснабдевањ|без\s+водоснабдевањ/i;
 const SETTLEMENT = /у\s+насељ[уи]\s+(\p{Lu}[\p{Ll}]+(?:\s+\p{Lu}[\p{Ll}]+){0,2})/u;
 const STREET_LIST = /у\s+(?:следећим\s+)?улицама\s*:?\s*(.+)$/i;
 const WHOLE_SETTLEMENT = /у\s+читавом\s+насељу/i;
@@ -20,7 +21,7 @@ export function parseIndjijaAnnouncement(
 ): RawOutage[] {
   const body = collapseWhitespace(stripTags(content).replace(/\s+/g, ' '));
 
-  if (!INTERRUPTED.test(body)) {
+  if (!mentionsInterruption(body)) {
     return [];
   }
 

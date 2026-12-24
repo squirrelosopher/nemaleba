@@ -3,9 +3,11 @@ import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { municipalitiesOf } from '../registry/cityRollup';
 import { clock, isoDateIn } from './dates';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
+import { timeWindowIn } from './timeWindow';
 
 const BRANCH = 'Београд';
 const POSTPONED = /одложен/i;
+const NO_WORKS = /нема\s/i;
 
 const TOGGLE = /data-title="([^"]+)"[\s\S]*?class='toggle_content[^']*'[^>]*>([\s\S]*?)<\/div><\/div>/g;
 const LIST_ITEM = /<li[^>]*>\s*<strong[^>]*>([^<]+?)\s*:?\s*<\/strong>\s*:?\s*([\s\S]*?)<\/li>/g;
@@ -32,12 +34,13 @@ const LABEL = /^([^:]+?)\s*:\s*([\s\S]*)$/;
 const BOLD_PARAGRAPH = /<p[^>]*>\s*<strong[^>]*>([^<]*)<\/strong>\s*<\/p>/g;
 // "у општини Звездара, у петак …": one or two words, the registry says which.
 const MUNICIPALITY_IN_TEXT = /општини\s+(\p{L}+)(?:\s+(\p{L}+))?/u;
+// "у општинама Барајево и Лазаревац", "у општинама Савски венац, Врачар и Барајево".
+const SEVERAL_MUNICIPALITIES = /општинама\s+([\p{L}\s,]+?)(?:\s*$|,\s*(?:у|од|најављ)\s|\s+(?:за|дана)\s|\.)/iu;
 // A title names a municipality the registry may not know yet; it is still the label.
 const MUNICIPALITY_IN_TITLE = /општини\s+([\p{Lu}\p{Ll}\s]+?)(?:\s*$|,)/u;
-const PERIOD = /од\s*(\d{1,2})[.:](\d{2})\s*до\s*(\d{1,2})[.:](\d{2})/;
 // "потрошачи у делу Улице …", "потрошачи у следећим улицама: …" and, without the "у",
 // "потрошачи следећим улицама: …".
-const AFFECTED = /без воде[^.]*?потрошачи\s+(?:у\s+)?(?:следећим\s+улицама\s*:?\s*)?([\s\S]*?)\./;
+const AFFECTED = /без воде[^.]*?потрошачи\s+(?:у\s+)?(?:(?:следећим\s+)?улицама\s*:?\s*)?([\s\S]*?)\./;
 
 // Belgrade's municipalities by their name in capitals, the way the section headings and
 // titles write them, to the name the registry knows.
@@ -65,6 +68,15 @@ function municipalityIn(text: string): string | null {
   return (words[2] ? municipalityNamed(`${words[1]} ${words[2]}`) : null) ?? municipalityNamed(words[1]);
 }
 
+function municipalitiesIn(title: string): string[] {
+  const listed = title.match(SEVERAL_MUNICIPALITIES)?.[1] ?? '';
+
+  return listed
+    .split(/,|\sи\s/)
+    .map(municipalityNamed)
+    .filter((name): name is string => name !== null);
+}
+
 function readable(html: string): string {
   return collapseWhitespace(decodeEntities(stripTags(html)));
 }
@@ -86,6 +98,16 @@ function toggles(html: string): Array<{ title: string; content: string }> {
   }
 
   return found;
+}
+
+const FAULTS_PAGE = /Кварови\s+на\s+мрежи/i;
+const PLANNED_PAGE = /Планирани\s+радови/i;
+
+// A maintenance notice or a new layout answers with 200 and no toggles, which used to read
+// as a day without water works. The page has to be the one this parser knows; and the fault
+// list, in a city this size, is dated and filled every day.
+function unrecognised(html: string, page: RegExp, dated: boolean): string[] {
+  return page.test(html) && dated ? [] : ['not the page this parser reads'];
 }
 
 function untilOf(heading: string): TimeWindow | null {
@@ -124,14 +146,16 @@ function unreadableToggle(title: string, content: string, rows: number): string 
     return null;
   }
 
-  return `toggle "${collapseWhitespace(title)}" lists items but yielded no rows`;
+  return `toggle "${collapseWhitespace(title)}" yielded no rows`;
 }
 
 export function parseBvkFaults(html: string, sourceUrl: string): BvkFeed {
   const outages: RawOutage[] = [];
-  const unreadable: string[] = [];
+  const found = toggles(html);
+  const dated = found.some(({ title }) => isoDateIn(title) !== null);
+  const unreadable = unrecognised(html, FAULTS_PAGE, dated);
 
-  for (const { title, content } of toggles(html)) {
+  for (const { title, content } of found) {
     const date = isoDateIn(title);
 
     if (!date) {
@@ -197,6 +221,14 @@ function plannedSections(title: string, content: string): MunicipalitySection[] 
     );
 
   if (headings.length === 0) {
+    const several = municipalitiesIn(title);
+
+    // One text for all of them, and nothing says which street is whose, so each gets the
+    // whole notice. Read as one, Lazarevac's half of a shared notice reached nobody.
+    if (several.length > 1) {
+      return several.map((municipality) => ({ municipality, html: content }));
+    }
+
     const municipality =
       municipalityIn(title) ??
       municipalityIn(readable(content)) ??
@@ -219,12 +251,6 @@ function plannedOutage(
   sourceUrl: string
 ): RawOutage {
   const text = readable(html);
-  const period = text.match(PERIOD);
-
-  const start = period && clock(period[1], period[2]);
-  const end = period && clock(period[3], period[4]);
-  const time: TimeWindow | null = start && end ? { start, end } : null;
-
   const affected = text.match(AFFECTED)?.[1] ?? '';
 
   return {
@@ -234,9 +260,12 @@ function plannedOutage(
     cityNameCyrillic: municipality,
     branchCyrillic: BRANCH,
     areaLabel: municipality,
-    time,
+    time: timeWindowIn(text),
     streets: affected
-      ? affected.split(/,|\sи\s/).map((street) => street.trim()).filter((street) => street.length > 2)
+      ? affected
+          .split(/,|\sи\s/)
+          .map((street) => collapseWhitespace(street.replace(/\s+/g, ' ')))
+          .filter((street) => street.length > 2 && street !== 'као')
       : [],
     reason: null,
     note: text || null,
@@ -246,9 +275,10 @@ function plannedOutage(
 
 export function parseBvkPlannedWorks(html: string, sourceUrl: string): BvkFeed {
   const outages: RawOutage[] = [];
-  const unreadable: string[] = [];
+  const found = toggles(html);
+  const unreadable = unrecognised(html, PLANNED_PAGE, true);
 
-  for (const { title, content } of toggles(html)) {
+  for (const { title, content } of found) {
     const date = isoDateIn(title);
 
     if (!date || POSTPONED.test(title)) {
@@ -261,10 +291,8 @@ export function parseBvkPlannedWorks(html: string, sourceUrl: string): BvkFeed {
 
     outages.push(...rows);
 
-    const problem = unreadableToggle(title, content, rows.length);
-
-    if (problem) {
-      unreadable.push(problem);
+    if (rows.length === 0 && !NO_WORKS.test(title)) {
+      unreadable.push(`toggle "${collapseWhitespace(title)}" yielded no rows`);
     }
   }
 

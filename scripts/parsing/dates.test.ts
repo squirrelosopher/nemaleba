@@ -8,7 +8,7 @@ import { parseIndjijaAnnouncement } from './vodovodIndjija';
 import { parseValjevoAnnouncement } from './vodovodValjevo';
 import { parseVikAnnouncement } from './vikAnnouncement';
 import { parseVranjeAnnouncement } from './vodovodVranje';
-import { timeWindowIn } from './waterInterruption';
+import { timeWindowIn } from './timeWindow';
 import { parseWaterProse } from './waterProse';
 
 const URL = 'https://example.org/post';
@@ -79,6 +79,7 @@ describe('works announced over several days', () => {
   it('gives one row per day of a dotted range', () => {
     const outages = parseCacakNotice(
       'Извођење радова у улици Немањиној у периоду 15.-16.08.2026. године',
+      '',
       '2026-08-14T10:00:00',
       URL
     );

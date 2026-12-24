@@ -2,12 +2,12 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import { OutageKind, Utility } from '../../src/lib/domain/utility';
 import { collapseWhitespace, decodeEntities, stripTags } from './html';
 import { announcedDays, onEachDay } from './dates';
-import { timeWindowIn } from './waterInterruption';
+import { mentionsInterruption } from './interruption';
+import { timeWindowIn } from './timeWindow';
 
 const CITY = 'Врање';
 const BLOCK_END = /<\/(?:p|li|h[1-6]|div)>|<br\s*\/?>/gi;
 const ANNOUNCEMENT = /^Због\s/u;
-const WITHOUT_WATER = /без\s+воде|прекид\s+водоснабдевањ/i;
 const AREA = /у\s+(?:улици|селу|насељу|месту)\s+(.+?)\s*(?:,|\s+без\s+воде)/iu;
 const EMERGENCY = /квар|хавариј|оштећењ/i;
 const MAX_NOTE_LENGTH = 400;
@@ -30,7 +30,7 @@ export function parseVranjeAnnouncement(
   const days = announcedDays([title, blocks.join(' ')], postedAt);
 
   return blocks
-    .filter((block) => ANNOUNCEMENT.test(block) && WITHOUT_WATER.test(block))
+    .filter((block) => ANNOUNCEMENT.test(block) && mentionsInterruption(block))
     .flatMap((block) =>
       onEachDay(days, {
         utility: Utility.Water,

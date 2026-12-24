@@ -3,7 +3,7 @@ import type { RawOutage } from '../../src/lib/domain/outage';
 import type { Provider } from '../../src/lib/domain/provider';
 import { Utility } from '../../src/lib/domain/utility';
 import { parseCacakNotice } from '../parsing/vodovodCacak';
-import { fetchPosts } from './wordPressPosts';
+import { fetchPosts, readAnnouncements } from './wordPressPosts';
 
 const ENDPOINT = 'https://vodovodca.rs/wp-json/wp/v2/posts';
 const ANNOUNCEMENTS = 3;
@@ -28,6 +28,8 @@ export class VodovodCacakSource implements OutageSource {
   async collect(): Promise<RawOutage[]> {
     const posts = await fetchPosts(ENDPOINT, ANNOUNCEMENTS, POSTS);
 
-    return posts.flatMap((post) => parseCacakNotice(post.title.rendered, post.date, post.link));
+    return readAnnouncements(posts, 'Чачак', (post) =>
+      parseCacakNotice(post.title.rendered, post.content.rendered, post.date, post.link)
+    );
   }
 }

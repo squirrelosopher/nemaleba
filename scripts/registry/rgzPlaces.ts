@@ -97,6 +97,26 @@ export function placeNamed(name: string, within?: string): RgzPlace | undefined 
   return bare ? places().get(key(bare)) : undefined;
 }
 
+/**
+ * Which of `municipalities` has a settlement of this name. The names are asked for because
+ * a village's name repeats across the country: Ruma's waterworks means the Павловци next
+ * door, not the other two.
+ */
+export function municipalityHolding(
+  settlement: string,
+  municipalities: readonly string[]
+): string | undefined {
+  const wanted = key(settlement);
+  const idToName = new Map(
+    municipalities.map((name) => [placeNamed(name)?.id, name] as const)
+  );
+
+  return load('settlements.json', PlaceKind.Settlement)
+    .filter((place) => key(place.nameCyrillic) === wanted)
+    .map((place) => idToName.get(place.municipalityId))
+    .find((name) => name !== undefined);
+}
+
 // Every name the register prints, for the checks that have to hold against all of it
 // rather than against the handful of examples somebody thought of.
 export function everyRegisteredName(): string[] {

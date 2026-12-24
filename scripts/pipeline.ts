@@ -11,10 +11,11 @@ import { Utility } from '../src/lib/domain/utility';
 import { toSlug } from '../src/lib/text/serbianScript';
 import { CityRegistry } from './registry/cityRegistry';
 import {
-  findRegressions,
+  Fault,
   isOverridden,
   readSourceHealth,
   record,
+  regressionOf,
   writeSourceHealth,
   type SourceHealth
 } from './registry/sourceHealth';
@@ -26,10 +27,12 @@ import {
   writeCoverage,
   type Coverage
 } from './registry/addressCoverage';
+import { carriedForward } from './registry/carriedForward';
 import { mergeHistory, totalsOn } from './registry/dailyHistory';
 import { gapsFor, type UnreadSource } from './registry/sourceGaps';
 import { normaliseWindow } from './parsing/clock';
 import {
+  readCityDatasets,
   readCityHistory,
   uniqueById,
   writeCityDataset,
@@ -43,7 +46,7 @@ import {
   readUnknownPlaces,
   writeUnknownPlaces
 } from './registry/unknownPlaces';
-import { collectFrom } from './sources/collectSource';
+import { collectFrom, type SourceRunResult } from './sources/collectSource';
 import { SOURCES } from './sources/outageSources';
 import { isoDate } from './time/serbianDate';
 
@@ -68,24 +71,31 @@ async function loadPreviousRegistry(): Promise<Registry | undefined> {
   }
 }
 
+// Losing this many at once is this machine's network and not theirs: on 26 and 27 November
+// ten of the eighteen "failed" in the same minute and were all back an hour later. The site
+// already being served is better than one that knows nothing.
+const MAX_SHARE_UNREACHABLE = 0.5;
+
 // Every source is a different host, so waiting for each in turn spent the run idle: the
 // eighteen of them answer in seventeen seconds one after another and in three at once.
 //
-// A source that cannot be reached no longer fails the run. Niš refused the collector's
-// user agent with 403 for a day and a half, which left it looking like a source that had
-// stopped returning data, and the publish was abandoned -- taking the other seventeen
-// sources and every city page with it. A host that will not answer is unreadable, not
-// regressed, and the rest of the country is still worth publishing.
-//
-// What it must not do is pass for a quiet day, so the failure is recorded against the
-// source, `lastComplete` stops advancing, and the check below reads it.
-//
-// Only the host is forgiven this way. A parser throwing is a bug rather than a bad
-// afternoon, and it still fails the run naming the source it came from -- otherwise this
-// would have turned every such bug into one quietly missing city.
+// No single source stops the publish, whatever is wrong with it. Niš refusing the
+// collector's user agent once held the whole country's pages back for a day and a half, and
+// one utility's redesign would have done it again. What a failed source must not do is pass
+// for a quiet day: the cities behind it are marked unverified, `lastComplete` stops
+// advancing, and `scripts/ci/reportHealth.ts` tells the maintainer.
 async function collectAll(): Promise<Collection> {
   const previous = await readSourceHealth();
-  const runs = await Promise.all(SOURCES.map(collectFrom));
+  const runs = (await Promise.all(SOURCES.map(collectFrom))).map((run) =>
+    questioned(run, previous)
+  );
+
+  const unreachable = runs.filter(({ fault, outages }) => fault === Fault.Unreachable && outages.length === 0);
+
+  if (unreachable.length > SOURCES.length * MAX_SHARE_UNREACHABLE) {
+    unreachable.forEach(({ source, unreadable }) => console.error(`  ${source.id}: ${unreadable[0]}`));
+    throw new Error(`${unreachable.length} of ${SOURCES.length} sources unreachable; publishing nothing`);
+  }
 
   const current: SourceHealth = {};
   const collected: RawOutage[] = [];
@@ -93,16 +103,24 @@ async function collectAll(): Promise<Collection> {
 
   // Reported and concatenated in the order SOURCES declares rather than the order they
   // happened to finish, so the log reads the same way every run and so does the dataset.
-  for (const { source, outages, lines, unreadable, branches } of runs) {
+  for (const { source, outages, lines, unreadable, fault, branches } of runs) {
     console.log(`fetching ${source.label}`);
     lines.forEach((line) => console.warn(line));
     console.log(`  ${outages.length} entries`);
 
-    const health = record(previous, source.id, outages.length, unreadable);
+    const health = record(
+      previous,
+      source.id,
+      outages.length,
+      unreadable,
+      new Date(),
+      fault ?? undefined
+    );
     current[source.id] = health;
     collected.push(...outages);
 
     if (unreadable.length > 0) {
+      console.warn(`  not taken at its word (${fault}): ${unreadable.join('; ')}`);
       unread.push({
         provider: source.provider,
         branches,
@@ -111,41 +129,21 @@ async function collectAll(): Promise<Collection> {
     }
   }
 
-  reportUnreadable(current);
-
-  const quietByNature = new Set(
-    SOURCES.filter((source) => source.silenceIsExpected).map((source) => source.id)
-  );
-
-  const regressions = findRegressions(previous, current, quietByNature);
-
-  if (regressions.length > 0 && !isOverridden()) {
-    console.error('\nrefusing to publish — a source stopped returning data:');
-    regressions.forEach((line) => console.error(`  ${line}`));
-    console.error('\nEach of these was read without trouble and yielded nothing, so check');
-    console.error('the parsers against the live pages. Set ALLOW_EMPTY_SOURCES=1 to');
-    console.error('publish anyway if the silence is genuine.');
-    process.exit(1);
-  }
-
   await writeSourceHealth(current);
   return { outages: collected, unread };
 }
 
-// A feed nobody can read is not a quiet feed, and the run goes on regardless: the rest
-// of the country is still worth publishing, and the places behind that feed are better
-// off with an empty page than with yesterday's outages presented as today's. The record
-// keeps the gap so a page saying nothing can be told apart from a page with nothing
-// to say.
-function reportUnreadable(current: SourceHealth): void {
-  for (const [id, run] of Object.entries(current)) {
-    if (!run.unreadable?.length) {
-      continue;
-    }
-
-    console.warn(`\n${id}: ${run.unreadable.length} feed(s) unreadable this run`);
-    console.warn(`  last complete run: ${run.lastComplete ?? 'never'}`);
+// A source read without trouble that yields nothing where it always yielded something. Set
+// ALLOW_EMPTY_SOURCES=1 for a run in which the silence is known to be genuine.
+function questioned(run: SourceRunResult, previous: SourceHealth): SourceRunResult {
+  if (run.unreadable.length > 0 || isOverridden()) {
+    return run;
   }
+
+  const { source, outages } = run;
+  const regression = regressionOf(previous[source.id], outages.length, source.silenceIsExpected);
+
+  return regression ? { ...run, unreadable: [regression], fault: Fault.Silent } : run;
 }
 
 // Counts today and everything announced after it, matching what a city page shows.
@@ -230,31 +228,49 @@ async function run(): Promise<void> {
     time: normaliseWindow(outage.time)
   }));
 
-  const relevant = uniqueById(
-    collected.filter((outage) => {
-      const earliest = isoDate(-RETAINED_PAST_DAYS[outage.utility]);
-      return outage.date >= earliest && outage.date <= latest;
-    })
-  );
+  const readNow = collected.filter((outage) => {
+    const earliest = isoDate(-RETAINED_PAST_DAYS[outage.utility]);
+    return outage.date >= earliest && outage.date <= latest;
+  });
 
-  console.log(`\n${relevant.length} entries retained through ${latest}`);
+  await reportUnknownPlaces(readNow);
 
-  await reportUnknownPlaces(relevant);
+  const now = new Date();
+  const generatedAt = now.toISOString();
+  const today = isoDate(0);
 
   const previous = await loadPreviousRegistry();
   const registry = new CityRegistry(previous);
-  const history = mergeHistory(previous?.history ?? [], totalsOn(relevant, isoDate(0)));
 
-  for (const outage of relevant) {
+  for (const outage of readNow) {
     registry.observe(outage);
   }
 
-  const generatedAt = new Date().toISOString();
   const cities = registry.all();
   const unavailable = gapsFor(unread, cities, generatedAt, previous);
-  let populated = 0;
+  const known = carriedForward(
+    await readCityDatasets(cities),
+    unavailable,
+    new Set(outages.map((outage) => outage.sourceUrl)),
+    today,
+    now
+  );
 
-  const today = isoDate(0);
+  // What was read now goes last, so where both have an announcement the fresh one stands.
+  const relevant = uniqueById([...known, ...readNow]);
+
+  console.log(`\n${relevant.length} entries retained through ${latest}`);
+
+  if (known.length > 0) {
+    console.log(`  up to ${known.length} of them known from an earlier run, their source being unreadable`);
+  }
+
+  const history = mergeHistory(
+    previous?.history ?? [],
+    totalsOn(relevant, today),
+    new Set(unavailable.map((gap) => gap.utility))
+  );
+  let populated = 0;
 
   // How precisely each city's announcements can be read is a running tally, not a verdict
   // on today: it decides whether a reader there is offered a subscription finer than the
@@ -264,7 +280,11 @@ async function run(): Promise<void> {
 
   for (const city of cities) {
     const matching = relevant.filter((outage) => registry.matches(city, outage));
-    const cityHistory = mergeHistory(await readCityHistory(city.id), totalsOn(matching, today));
+    const cityHistory = mergeHistory(
+      await readCityHistory(city.id),
+      totalsOn(matching, today),
+      new Set(unavailable.filter((gap) => gap.cityIds.includes(city.id)).map((gap) => gap.utility))
+    );
     const written = await writeCityDataset(city, matching, cityHistory);
 
     coverage[city.id] = tally(previousCoverage, city, matching);
