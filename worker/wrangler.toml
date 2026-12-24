@@ -7,7 +7,7 @@ ALLOWED_ORIGIN = "https://squirrelosopher.github.io,https://nemaleba.rs"
 GITHUB_REPOSITORY = "squirrelosopher/nemaleba"
 
 # The first sweeps expired comments. The rest are the collection slots, mirroring the
-# publishing profile documented in .github/workflows/refresh.yml -- they live here because
+# publishing profile documented in scripts/ci/schedule.ts -- they live here because
 # Cloudflare's scheduler keeps the hours it is given and GitHub's drops them.
 [triggers]
 crons = ["17 * * * *", "10 3-9 * * *", "10 10-20/2 * * *"]
