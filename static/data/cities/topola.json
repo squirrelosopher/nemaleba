@@ -5,7 +5,25 @@
     "nameLatin": "Topola",
     "branchCyrillic": "Крагујевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "b0c924c816f0",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Топола",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Без напајања ће бити Никољска улица од бр.28 према манастиру у Д.Шаторњи"
+      ],
+      "reason": null,
+      "note": "Без напајања ће бити Никољска улица од бр.28 према манастиру у Д.Шаторњи",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",

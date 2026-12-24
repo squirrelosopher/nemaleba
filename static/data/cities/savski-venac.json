@@ -5,7 +5,25 @@
     "nameLatin": "Savski venac",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "7217f39eefa0",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Косте Главинића 12 – Топчидерско брдо"
+      ],
+      "reason": null,
+      "note": "Савски венац: Косте Главинића 12 – Топчидерско брдо",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

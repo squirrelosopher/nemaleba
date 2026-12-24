@@ -5,7 +5,25 @@
     "nameLatin": "Rakovica",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "5f595335bb6d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Раковица",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Суседградска 39 п – Видиковац"
+      ],
+      "reason": null,
+      "note": "Раковица: Суседградска 39 п – Видиковац",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

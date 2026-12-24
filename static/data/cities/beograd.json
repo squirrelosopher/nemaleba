@@ -92,23 +92,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "0e45d0f40a6a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б"
-      ],
-      "reason": null,
-      "note": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "6f4bc26af13c",
       "utility": "electricity",
       "kind": "planned",
@@ -126,6 +109,199 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "39048b8b7212",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Плитвичка 33 – Бањица",
+        "Липовички пут 4.део бр.59 – Рипањ",
+        "Пут за Липар 4 – Рипањ"
+      ],
+      "reason": null,
+      "note": "Вождовац: Плитвичка 33 – Бањица, Липовички пут 4.део бр.59 – Рипањ, Пут за Липар 4 – Рипањ",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "8ab14c1bfcc8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Борислав Пекић бб (угао Макензијева)"
+      ],
+      "reason": null,
+      "note": "Врачар: Борислав Пекић бб (угао Макензијева)",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "cf855fb7eea3",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Гроцка",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Саве Ковачвића 23 – Калуђерица"
+      ],
+      "reason": null,
+      "note": "Гроцка: Саве Ковачвића 23 – Калуђерица",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "84a0316de6c7",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Сарачка бб (угао Девојачке) – Мали Мокри Луг"
+      ],
+      "reason": null,
+      "note": "Звездара:  Сарачка бб (угао Девојачке) – Мали Мокри Луг",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "2c5d434d5c39",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Земун",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Господска 21"
+      ],
+      "reason": null,
+      "note": "Земун: Господска 21",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "fc3db6c5a0ee",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Булевар Михаила Пупина 199б – Ушће"
+      ],
+      "reason": null,
+      "note": "Нови Београд: Булевар Михаила Пупина 199б – Ушће",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "b61258dd7759",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Драгослава Срејовића 1",
+        "Ратних војних инвалида 62а – Борча"
+      ],
+      "reason": null,
+      "note": "Палилула: Драгослава Срејовића 1, Ратних војних инвалида 62а – Борча",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "5f595335bb6d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Раковица",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Суседградска 39 п – Видиковац"
+      ],
+      "reason": null,
+      "note": "Раковица: Суседградска 39 п – Видиковац",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "7217f39eefa0",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Косте Главинића 12 – Топчидерско брдо"
+      ],
+      "reason": null,
+      "note": "Савски венац: Косте Главинића 12 – Топчидерско брдо",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "14b54dc1fa81",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Цара Уроша 26"
+      ],
+      "reason": null,
+      "note": "Стари град:  Цара Уроша 26",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "97906961480a",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Чукарица",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Пионирска 12",
+        "Гњионска бб – Велика Моштаница",
+        "Руцка бб – Умка",
+        "Седмог јула 60 – Велика Моштаница"
+      ],
+      "reason": null,
+      "note": "Чукарица: Пионирска 12, Гњионска бб – Велика Моштаница, Руцка бб – Умка, Седмог јула 60 – Велика Моштаница",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "9b502c654cc8",
       "utility": "electricity",
       "kind": "planned",
@@ -140,6 +316,40 @@
       ],
       "reason": null,
       "note": "Лајковац: насеље Радљево,Стубленица,Шарбане,Лисо поље,Бргуле.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "55e64801175a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5"
+      ],
+      "reason": null,
+      "note": "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "dd7515a9aa3e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-25",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": "08:30",
+        "end": "14:00"
+      },
+      "streets": [
+        "БУЛ КРАЉ.АЛЕКСАНДРА: 636-638А,642-642,650-656Б,543-561А, СПОМЕНКА ГОСТИЋА: 2-24, ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА: 2-16,28-30,34-44,1-3,13-17,31-33, Насеље М.МОКРИ ЛУГ: БЕКЕРЕЛОВА: 2-16А,20-24,28,1А-1Г,5-17, ДВАДЕСЕТСЕДМОГ МАРТА: 24-38,17Б-19, НАРОДНОГ ФРОНТА: 108А-122,134А-136,55-81Е, ПАРТИЗАНСКА: 14-54,19-31,35-37,41-55,61-63, ПИРАНДЕЛОВА: 24-24А,2А-20А,26-34,38,44-54,1-3Б,7-17, РАДЕ КОНДИЋА: 8А-10Ж,24,1,5А-5Б, СМЕДЕРЕВСКИ ПУТ: 2-4Ф,1-3А, ЖИКИНА: 2-24Б,1-23, Насеље В.МОКРИ ЛУГ: НИКОЛЕ ГРУЛОВИЋА: 72-92,100,53,69А-79"
+      ],
+      "reason": null,
+      "note": "БУЛ КРАЉ.АЛЕКСАНДРА: 636-638А,642-642,650-656Б,543-561А, СПОМЕНКА ГОСТИЋА: 2-24, ВЛАДИКЕ НИКОЛАЈА ВЕЛИМИРОВИЋА: 2-16,28-30,34-44,1-3,13-17,31-33, Насеље М.МОКРИ ЛУГ: БЕКЕРЕЛОВА: 2-16А,20-24,28,1А-1Г,5-17, ДВАДЕСЕТСЕДМОГ МАРТА: 24-38,17Б-19, НАРОДНОГ ФРОНТА: 108А-122,134А-136,55-81Е, ПАРТИЗАНСКА: 14-54,19-31,35-37,41-55,61-63, ПИРАНДЕЛОВА: 24-24А,2А-20А,26-34,38,44-54,1-3Б,7-17, РАДЕ КОНДИЋА: 8А-10Ж,24,1,5А-5Б, СМЕДЕРЕВСКИ ПУТ: 2-4Ф,1-3А, ЖИКИНА: 2-24Б,1-23, Насеље В.МОКРИ ЛУГ: НИКОЛЕ ГРУЛОВИЋА: 72-92,100,53,69А-79,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
@@ -183,20 +393,20 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "783d8df9efe7",
+      "id": "70f25bd0c28d",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-25",
       "areaLabel": "Лазаревац",
       "time": {
         "start": "09:00",
-        "end": "11:00"
+        "end": "15:00"
       },
       "streets": [
-        "Насеље Дрен: Цара Уроша, Змај Јовина, Топличин венац, Доситејева, Кумановска (засеок према Школи)."
+        "Љиг: насеље Кадина Лука засеок према Мишковића брду."
       ],
       "reason": null,
-      "note": "Насеље Дрен: Цара Уроша, Змај Јовина, Топличин венац, Доситејева, Кумановска (засеок према Школи).",
+      "note": "Љиг: насеље Кадина Лука засеок према Мишковића брду.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
@@ -217,20 +427,20 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "70f25bd0c28d",
+      "id": "783d8df9efe7",
       "utility": "electricity",
       "kind": "planned",
       "date": "2026-12-25",
       "areaLabel": "Лазаревац",
       "time": {
         "start": "09:00",
-        "end": "15:00"
+        "end": "11:00"
       },
       "streets": [
-        "Љиг: насеље Кадина Лука засеок према Мишковића брду."
+        "Насеље Дрен: Цара Уроша, Змај Јовина, Топличин венац, Доситејева, Кумановска (засеок према Школи)."
       ],
       "reason": null,
-      "note": "Љиг: насеље Кадина Лука засеок према Мишковића брду.",
+      "note": "Насеље Дрен: Цара Уроша, Змај Јовина, Топличин венац, Доситејева, Кумановска (засеок према Школи).",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
@@ -467,8 +677,8 @@
     },
     {
       "date": "2026-12-24",
-      "electricityOutages": 7,
-      "waterOutages": 0
+      "electricityOutages": 6,
+      "waterOutages": 11
     }
   ]
 }

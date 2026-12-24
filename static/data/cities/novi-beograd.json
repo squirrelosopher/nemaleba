@@ -5,7 +5,25 @@
     "nameLatin": "Novi Beograd",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "fc3db6c5a0ee",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Булевар Михаила Пупина 199б – Ушће"
+      ],
+      "reason": null,
+      "note": "Нови Београд: Булевар Михаила Пупина 199б – Ушће",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

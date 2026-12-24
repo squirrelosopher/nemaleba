@@ -5,7 +5,25 @@
     "nameLatin": "Stari grad",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "14b54dc1fa81",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Цара Уроша 26"
+      ],
+      "reason": null,
+      "note": "Стари град:  Цара Уроша 26",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

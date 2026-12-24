@@ -41,6 +41,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "8ab14c1bfcc8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Борислав Пекић бб (угао Макензијева)"
+      ],
+      "reason": null,
+      "note": "Врачар: Борислав Пекић бб (угао Макензијева)",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "4ba7ae2f31df",
       "utility": "electricity",
       "kind": "planned",
@@ -207,7 +224,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

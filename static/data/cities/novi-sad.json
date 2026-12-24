@@ -41,7 +41,7 @@
       "date": "2026-12-17"
     },
     {
-      "id": "f48d12cce8dc",
+      "id": "0e93cdbbb1b8",
       "utility": "water",
       "kind": "emergency",
       "areaLabel": "Нови Сад",
@@ -50,10 +50,10 @@
         "end": "12:00"
       },
       "streets": [
-        "Улица Ђорђа Сервицког бр"
+        "Улица Ђорђа Сервицког бр. 2 и 2а"
       ],
       "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Ђорђа Сервицког бр.",
+      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Ђорђа Сервицког бр. 2 и 2а.",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-18-12-2026/",
       "date": "2026-12-18"
     },
@@ -128,7 +128,7 @@
     {
       "id": "c7083301beb8",
       "utility": "water",
-      "kind": "emergency",
+      "kind": "planned",
       "areaLabel": "Нови Сад",
       "time": {
         "start": "07:00",
@@ -145,7 +145,7 @@
     {
       "id": "38b4949c77bd",
       "utility": "water",
-      "kind": "emergency",
+      "kind": "planned",
       "areaLabel": "Нови Сад",
       "time": {
         "start": "09:00",
@@ -213,7 +213,7 @@
     {
       "id": "ae8d84c76a44",
       "utility": "water",
-      "kind": "emergency",
+      "kind": "planned",
       "areaLabel": "Нови Сад",
       "time": {
         "start": "08:30",
@@ -350,7 +350,24 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "36f6f3631079",
+      "id": "2f2b7668b5d0",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "14:00"
+      },
+      "streets": [
+        "Улица Миливоја Живановића"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Миливоја Живановића.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-24-12-2026/",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "762852e3ea96",
       "utility": "water",
       "kind": "emergency",
       "areaLabel": "Нови Сад",
@@ -359,29 +376,12 @@
         "end": "13:00"
       },
       "streets": [
-        "Улица Петефи Шандора (бр"
+        "Улица Петефи Шандора (бр. 172 – 194) и околне улице"
       ],
       "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица Петефи Шандора (бр.",
+      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица Петефи Шандора (бр. 172 – 194) и околне улице.",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-24-12-2026/",
       "date": "2026-12-24"
-    },
-    {
-      "id": "98e9f2330ab2",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Улица Ђорђа Магарашевића (од Улице цара Душана до Улице браће Кркљуш)"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи без воде ће од 8 до 16 сати бити Улица Ђорђа Магарашевића (од Улице цара Душана до Улице браће Кркљуш).",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-petak/",
-      "date": "2026-12-25"
     },
     {
       "id": "711aa40fb167",
@@ -452,6 +452,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
+      "id": "e382321295d8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-26",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Нови Сад ; ДЕЧИЈА БОЛНИЦА"
+      ],
+      "reason": null,
+      "note": "Нови Сад ; ДЕЧИЈА БОЛНИЦА",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
       "id": "698cfadb7719",
       "utility": "electricity",
       "kind": "planned",
@@ -467,6 +484,58 @@
       "reason": null,
       "note": "Римски Шанчеви: ЗАВОД ЗА ШЕЋЕРНУ РЕПУ, ЗАВОД ЗА СОЈУ И КРМНО БИЉЕ, ЕКОНОМИЈА ФОРГАЧ.",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "86d8d06364f5",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-27",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Нови Сад ; НИНА"
+      ],
+      "reason": null,
+      "note": "Нови Сад ; НИНА",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "230da5be8757",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-27",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Каћ ; ЦТП КАЋ 1",
+        "2 и 3"
+      ],
+      "reason": null,
+      "note": "Каћ ; ЦТП КАЋ 1, 2 и 3",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "d20a8fa7a8ab",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Улица Ђорђа Магарашевића (од Улице цара Душана до Улице браће Кркљуш)"
+      ],
+      "reason": null,
+      "note": "Због планираних радова на водоводној мрежи без воде ће од 8 до 16 сати бити Улица Ђорђа Магарашевића (од Улице цара Душана до Улице браће Кркљуш).",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-petak/",
+      "date": "2026-12-28"
     }
   ],
   "history": [
@@ -618,7 +687,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 4,
-      "waterOutages": 1
+      "waterOutages": 2
     }
   ]
 }

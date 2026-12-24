@@ -5,7 +5,25 @@
     "nameLatin": "Grocka",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "cf855fb7eea3",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-24",
+      "areaLabel": "Гроцка",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Саве Ковачвића 23 – Калуђерица"
+      ],
+      "reason": null,
+      "note": "Гроцка: Саве Ковачвића 23 – Калуђерица",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-25",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-24",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
