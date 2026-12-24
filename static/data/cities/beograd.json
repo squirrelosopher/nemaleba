@@ -495,6 +495,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
+      "id": "8c4fe7419c53",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Раковица",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Миљаковачке стазе 24ђ"
+      ],
+      "reason": null,
+      "note": "Раковица: Миљаковачке стазе 24ђ",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "b6b5dc6e7f7d",
       "utility": "electricity",
       "kind": "planned",
