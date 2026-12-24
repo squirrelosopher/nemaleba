@@ -4,12 +4,9 @@ import type { ServerResponse } from 'node:http';
 import type { Connect, Plugin } from 'vite';
 
 const STORE_PATH = '.cache/subscriptions.json';
-const CONFIRMATIONS_PATH_FILE = '.cache/confirmations.json';
 const SUBSCRIBE_PATH = '/api/push/subscribe';
 const CITIES_PATH = '/api/push/cities';
 const PREFERENCES_PATH = '/api/push/preferences';
-const CONFIRM_PATH = '/api/confirm';
-const CONFIRMATIONS_PATH = '/api/confirmations';
 const COMMENTS_PATH = '/api/comments';
 const COMMENTS_STORE_PATH = '.cache/comments.json';
 const HTTP_OK = 200;
@@ -95,36 +92,6 @@ async function readBody(request: Connect.IncomingMessage): Promise<string> {
   return Buffer.concat(chunks).toString('utf-8');
 }
 
-interface ConfirmationRecord {
-  outageId: string;
-  voterId: string;
-}
-
-export async function readConfirmations(): Promise<ConfirmationRecord[]> {
-  try {
-    return JSON.parse(await readFile(CONFIRMATIONS_PATH_FILE, 'utf-8')) as ConfirmationRecord[];
-  } catch {
-    return [];
-  }
-}
-
-async function writeConfirmations(records: ConfirmationRecord[]): Promise<void> {
-  await mkdir(dirname(CONFIRMATIONS_PATH_FILE), { recursive: true });
-  await writeFile(CONFIRMATIONS_PATH_FILE, `${JSON.stringify(records, null, 2)}\n`, 'utf-8');
-}
-
-function summarise(records: ConfirmationRecord[], ids: string[], voterId: string) {
-  return ids.map((outageId) => {
-    const forOutage = records.filter((record) => record.outageId === outageId);
-
-    return {
-      outageId,
-      count: forOutage.length,
-      confirmed: forOutage.some((record) => record.voterId === voterId)
-    };
-  });
-}
-
 export function devApiServer(): Plugin {
   return {
     name: 'nemaleba-dev-api',
@@ -138,32 +105,6 @@ export function devApiServer(): Plugin {
 
       server.middlewares.use(async (request, response, next) => {
         const url = request.url ?? '';
-
-        if (url.startsWith(CONFIRMATIONS_PATH) && request.method === 'GET') {
-          const params = new URL(url, 'http://localhost').searchParams;
-          const ids = (params.get('ids') ?? '').split(',').filter(Boolean);
-          const voterId = params.get('voter') ?? '';
-          sendJson(response, summarise(await readConfirmations(), ids, voterId));
-          return;
-        }
-
-        if (url.startsWith(CONFIRM_PATH) && request.method === 'POST') {
-          const payload = JSON.parse(await readBody(request)) as ConfirmationRecord;
-          const records = await readConfirmations();
-          const isMine = (record: ConfirmationRecord) =>
-            record.outageId === payload.outageId && record.voterId === payload.voterId;
-
-          const existing = records.some(isMine);
-          const updated = existing ? records.filter((record) => !isMine(record)) : [...records, payload];
-
-          await writeConfirmations(updated);
-          sendJson(response, {
-            outageId: payload.outageId,
-            count: updated.filter((record) => record.outageId === payload.outageId).length,
-            confirmed: !existing
-          });
-          return;
-        }
 
         if (url.startsWith(PREFERENCES_PATH) && request.method === 'GET') {
           const endpoint = new URL(url, 'http://localhost').searchParams.get('endpoint') ?? '';

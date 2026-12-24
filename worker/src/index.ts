@@ -1,5 +1,6 @@
 export interface Environment {
   SUBSCRIPTIONS: D1Database;
+  WRITE_LIMITER: RateLimit;
   ALLOWED_ORIGIN: string;
   ADMIN_TOKEN: string;
   COMMENT_SALT: string;
@@ -117,8 +118,8 @@ function isSubscribeRequest(payload: unknown): payload is SubscribeRequest {
 }
 
 /**
- * ALLOWED_ORIGIN is a comma separated list so the GitLab Pages URL and the eventual
- * custom domain can both work without a redeploy between them. The request's own
+ * ALLOWED_ORIGIN is a comma separated list so the GitHub Pages URL and the custom domain
+ * can both work without a redeploy between them. The request's own
  * origin is echoed back when it is on the list, since a browser rejects a list.
  */
 function corsHeaders(allowed: string, requestOrigin: string | null): Record<string, string> {
@@ -268,84 +269,6 @@ async function handleSubscribedCities(environment: Environment, headers: Record<
   );
 }
 
-interface ConfirmRequest {
-  outageId: string;
-  voterId: string;
-}
-
-async function countsFor(
-  database: D1Database,
-  outageIds: string[],
-  voterId: string
-): Promise<Array<{ outageId: string; count: number; confirmed: boolean }>> {
-  const placeholders = outageIds.map(() => '?').join(',');
-
-  const { results } = await database
-    .prepare(
-      `SELECT outage_id, COUNT(*) AS total,
-              SUM(CASE WHEN voter_id = ? THEN 1 ELSE 0 END) AS mine
-       FROM confirmations WHERE outage_id IN (${placeholders}) GROUP BY outage_id`
-    )
-    .bind(voterId, ...outageIds)
-    .all<{ outage_id: string; total: number; mine: number }>();
-
-  const byId = new Map(results.map((row) => [row.outage_id, row]));
-
-  return outageIds.map((outageId) => ({
-    outageId,
-    count: byId.get(outageId)?.total ?? 0,
-    confirmed: (byId.get(outageId)?.mine ?? 0) > 0
-  }));
-}
-
-async function handleConfirmations(
-  url: URL,
-  environment: Environment,
-  headers: Record<string, string>
-): Promise<Response> {
-  const outageIds = (url.searchParams.get('ids') ?? '').split(',').filter(Boolean);
-  const voterId = url.searchParams.get('voter') ?? '';
-
-  if (outageIds.length === 0) {
-    return json([], headers);
-  }
-
-  return json(await countsFor(environment.SUBSCRIPTIONS, outageIds, voterId), headers);
-}
-
-async function handleConfirm(
-  request: Request,
-  environment: Environment,
-  headers: Record<string, string>
-): Promise<Response> {
-  const { outageId, voterId } = (await request.json()) as ConfirmRequest;
-
-  if (!outageId || !voterId) {
-    return new Response('bad request', { status: HTTP_BAD_REQUEST, headers });
-  }
-
-  const database = environment.SUBSCRIPTIONS;
-  const existing = await database
-    .prepare('SELECT 1 FROM confirmations WHERE outage_id = ? AND voter_id = ?')
-    .bind(outageId, voterId)
-    .first();
-
-  if (existing) {
-    await database
-      .prepare('DELETE FROM confirmations WHERE outage_id = ? AND voter_id = ?')
-      .bind(outageId, voterId)
-      .run();
-  } else {
-    await database
-      .prepare('INSERT INTO confirmations (outage_id, voter_id) VALUES (?, ?)')
-      .bind(outageId, voterId)
-      .run();
-  }
-
-  const [summary] = await countsFor(database, [outageId], voterId);
-  return json(summary, headers);
-}
-
 async function handleReadPreferences(
   url: URL,
   environment: Environment,
@@ -462,6 +385,15 @@ async function authorHash(request: Request, token: string, salt: string): Promis
 
 async function addressHash(request: Request, salt: string): Promise<string> {
   return fingerprint(`${salt}:${connectingAddress(request)}`);
+}
+
+// The free database takes a hundred thousand writes a day from everybody together, and one
+// script posting subscriptions could spend them all: nobody could subscribe or comment
+// until midnight. Per address, and loose enough for a household or an office behind one.
+async function mayWrite(request: Request, environment: Environment): Promise<boolean> {
+  const { success } = await environment.WRITE_LIMITER.limit({ key: connectingAddress(request) });
+
+  return success;
 }
 
 async function handleReadComments(
@@ -618,6 +550,10 @@ export default {
     const url = new URL(request.url);
 
     try {
+      if (request.method === 'POST' && !(await mayWrite(request, environment))) {
+        return new Response('too many requests', { status: HTTP_TOO_MANY_REQUESTS, headers });
+      }
+
       if (request.method === 'POST' && url.pathname === '/push/subscribe') {
         return await handleSubscribe(request, environment, headers);
       }
@@ -636,14 +572,6 @@ export default {
         return request.method === 'POST'
           ? await handlePostComment(request, environment, headers)
           : await handleReadComments(url, environment, headers);
-      }
-
-      if (request.method === 'GET' && url.pathname === '/confirmations') {
-        return await handleConfirmations(url, environment, headers);
-      }
-
-      if (request.method === 'POST' && url.pathname === '/confirm') {
-        return await handleConfirm(request, environment, headers);
       }
 
       if (request.method === 'GET' && url.pathname.startsWith('/subscribers')) {
@@ -665,8 +593,15 @@ export default {
       }
 
       return new Response('not found', { status: HTTP_NOT_FOUND, headers });
-    } catch {
-      return new Response('bad request', { status: HTTP_BAD_REQUEST, headers });
+    } catch (failure) {
+      // A body that is not JSON is the caller's fault; anything else is ours, and called
+      // "bad request" it hid a full or unreachable database.
+      if (failure instanceof SyntaxError) {
+        return new Response('bad request', { status: HTTP_BAD_REQUEST, headers });
+      }
+
+      console.error(`${request.method} ${url.pathname} failed`, failure);
+      return new Response('unavailable', { status: HTTP_UNAVAILABLE, headers });
     }
   },
 

@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-08-01"
 
 [vars]
-ALLOWED_ORIGIN = "https://nemaleba-6429d2.gitlab.io,https://nemaleba.rs,https://squirrelosopher.github.io"
+ALLOWED_ORIGIN = "https://squirrelosopher.github.io,https://nemaleba.rs"
 GITHUB_REPOSITORY = "squirrelosopher/nemaleba"
 
 # The first sweeps expired comments. The rest are the collection slots, mirroring the
@@ -11,6 +11,12 @@ GITHUB_REPOSITORY = "squirrelosopher/nemaleba"
 # Cloudflare's scheduler keeps the hours it is given and GitHub's drops them.
 [triggers]
 crons = ["17 * * * *", "10 3-9 * * *", "10 10-20/2 * * *"]
+
+# Writes from one address: a subscription, a preference or a comment. Free on every plan.
+[[ratelimits]]
+name = "WRITE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
 
 [[d1_databases]]
 binding = "SUBSCRIPTIONS"
