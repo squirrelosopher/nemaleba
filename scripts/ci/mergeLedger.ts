@@ -20,9 +20,7 @@ if (!committed) {
   throw new Error('usage: mergeLedger <committed-ledger.json>');
 }
 
-// A union per outage and reader, so neither side forgets someone the other told. Entries
-// carried over from the old ledger keep no date and survive here; only `notify`, which
-// reads every dataset, knows when they are past.
+// A union per outage and reader, so neither side forgets someone the other told.
 const merged = read(committed)
   .merge(read(LEDGER_PATH))
   .prune(isoDate(-RETAINED_DAYS_AFTER_OUTAGE));

@@ -1,8 +1,10 @@
 name: Check live sources
 
+# Reads every source once from GitHub's network and says what it got, for when a source
+# misbehaves there and not at home. By hand only: every collection already records the same
+# thing, and a daily red run because one of eighteen sites did not answer told nobody
+# anything.
 on:
-  schedule:
-    - cron: '37 7 * * *'
   workflow_dispatch:
 
 permissions:
@@ -13,12 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: .nvmrc
           cache: npm
       - run: npm ci
       - run: npm run check:sources

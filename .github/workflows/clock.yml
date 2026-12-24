@@ -1,0 +1,47 @@
+name: Cover for the Worker
+
+# The Worker's cron starts the collection. This starts it when the Worker did not, which it
+# will not once its GitHub token is revoked or expires: on 16 December 2026 it did, and the
+# site went from thirteen collections a day to three.
+#
+# GitHub runs only some of the schedules it is given and runs them late, so it is asked
+# three times an hour, a quarter of an hour behind the Worker, and nearly every answer is
+# that there is nothing to do. The token here is the run's own and never expires.
+on:
+  schedule:
+    - cron: '25,40,55 3-20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - id: slots
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npx tsx scripts/ci/isDue.ts
+
+      - if: steps.slots.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run refresh.yml --ref main

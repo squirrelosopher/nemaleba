@@ -1,27 +1,15 @@
 name: Refresh outages
 
-# Shaped to when the water utilities actually publish, measured over 225 announcements in
-# data/fixtures: 07:00 and 08:00 local carry a third of the day between them, 05:00 to
-# 10:00 carries half, and nothing has ever arrived between 23:00 and 05:00.
-#
-# Hourly through the morning, every second hour through the tail, nothing overnight --
-# thirteen runs a day rather than twenty-four. Electricity does not mind either way, since
-# EPS publishes planned works days ahead; it is water that is same-day.
-#
-# Cron is UTC and those hours are local, so each window is widened by an hour to hold
-# across CET and CEST rather than being shifted twice a year.
+# Started on the hours the utilities publish by the Worker's cron (worker/wrangler.toml),
+# and by clock.yml when the Worker has missed one. The hours themselves are in
+# scripts/ci/schedule.ts.
 on:
-  schedule:
-    - cron: '10 3-9 * * *'
-    - cron: '10 10-20/2 * * *'
   workflow_dispatch:
   push:
     branches: [main]
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 # One run at a time, however it was started. Two runs overlapping would each read the
 # delivery ledger before either wrote to it, and the same outage would be announced twice.
@@ -34,46 +22,39 @@ env:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      missed: ${{ steps.slots.outputs.missed }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
+      # The branch as it is now rather than as it was when the run was queued: the dataset
+      # on it is what this run compares with and continues.
+      - uses: actions/checkout@v7
         with:
-          node-version: 20
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
           cache: npm
 
       - run: npm ci
+
+      # Before the collector writes a new date over the last one.
+      - name: Count the collection slots that were missed
+        id: slots
+        run: npx tsx scripts/ci/isDue.ts
 
       # The parsers run against captured fixtures before they run against the live pages.
       # A parser that changed its mind about bytes that have not is the one failure the
       # source-health check cannot see, since it counts rows rather than reading them.
       - run: npm test
 
-      # Resolved once, in one place, because three later steps need it: the collector
-      # writes the sitemap from it, the build derives the base path from it, and notify
-      # polls it to see whether the deployment is live yet.
-      #
-      # A repository publishes to https://<owner>.github.io/<repo> unless it is told
-      # otherwise, so that is the default and SITE_ORIGIN is the override a custom domain
-      # needs. Left to a bare variable this failed as `Invalid URL` on an empty string.
       - name: Resolve where the site is served
         env:
           CONFIGURED: ${{ vars.SITE_ORIGIN }}
-        run: |
-          origin="${CONFIGURED:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}}"
-          origin="${origin%/}"
-          base="$(node -p "new URL('${origin}').pathname.replace(/\/$/, '')")"
-
-          {
-            echo "SITE_ORIGIN=${origin}"
-            echo "BASE_PATH=${base}"
-            echo "PUBLIC_BASE_PATH=${base}"
-            echo "PUBLIC_SITE_ORIGIN=${origin}"
-          } >> "$GITHUB_ENV"
-
-          echo "serving from ${origin}, base '${base}'"
+        run: bash scripts/ci/site-origin.sh
 
       # SITE_ORIGIN reaches the collector too: without it the sitemap is skipped and only
       # robots.txt is written, quietly.
@@ -86,16 +67,16 @@ jobs:
           PUBLIC_VAPID_KEY: ${{ secrets.PUBLIC_VAPID_KEY }}
         run: npm run build
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: build
-          # The free allowance is 500 MB and the site is 61 MB, so a handful of retained
+          # The free allowance is 500 MB and the site is 80 MB, so a handful of retained
           # runs would fill it. Nothing reads this after the deploy job has taken it.
           retention-days: 1
 
       # The dataset the notify job announces has to be the one that was just deployed,
       # not one collected a second time from sources that may have moved on.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dataset
           path: static/data
@@ -105,43 +86,48 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # Runs after the deployment, never before it. A notification links to the row it is
   # about, so it can only be sent once the build carrying that row is being served --
   # sending earlier pointed readers at a page saying the outage had been archived.
   #
   # Every run writes the dataset back, including a code push, because `generatedAt` in it
-  # is how the freshness check knows when outages were last collected. Skipping the whole
-  # job on pushes left that timestamp standing still through runs that had collected
-  # perfectly well, so the check reported the site as hours stale while it was serving
-  # data forty minutes old -- and no push could ever clear it.
+  # is how the next run knows when outages were last collected.
   #
-  # Only the sending is held back, which is what the skip was protecting: a push has
-  # nothing to announce, and a push-triggered run sending alongside a scheduled one would
-  # have both reading the ledger before either wrote.
+  # Only the sending is held back on a push, which has nothing to announce.
   notify:
     needs: deploy
     runs-on: ubuntu-latest
     # The deployment wait alone may take ten minutes. Without a limit a stuck send held the
     # job, and the one-at-a-time refresh queue behind it, for GitHub's default six hours.
     timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      delivery: ${{ steps.send.outcome }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
         with:
-          node-version: 20
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
           cache: npm
 
       - run: npm ci
 
-      - uses: actions/download-artifact@v4
+      - id: dataset
+        uses: actions/download-artifact@v8
         with:
           name: dataset
           path: static/data
@@ -151,35 +137,20 @@ jobs:
       - name: Adopt the committed ledger
         run: bash scripts/ci/adopt-ledger.sh
 
-      # Resolved once, in one place, because three later steps need it: the collector
-      # writes the sitemap from it, the build derives the base path from it, and notify
-      # polls it to see whether the deployment is live yet.
-      #
-      # A repository publishes to https://<owner>.github.io/<repo> unless it is told
-      # otherwise, so that is the default and SITE_ORIGIN is the override a custom domain
-      # needs. Left to a bare variable this failed as `Invalid URL` on an empty string.
       - name: Resolve where the site is served
         env:
           CONFIGURED: ${{ vars.SITE_ORIGIN }}
-        run: |
-          origin="${CONFIGURED:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}}"
-          origin="${origin%/}"
-          base="$(node -p "new URL('${origin}').pathname.replace(/\/$/, '')")"
-
-          {
-            echo "SITE_ORIGIN=${origin}"
-            echo "BASE_PATH=${base}"
-            echo "PUBLIC_BASE_PATH=${base}"
-            echo "PUBLIC_SITE_ORIGIN=${origin}"
-          } >> "$GITHUB_ENV"
-
-          echo "serving from ${origin}, base '${base}'"
+        run: bash scripts/ci/site-origin.sh
 
       - name: Wait for the deployment to serve this build
         run: npm run await:deploy
 
+      # A Worker that does not answer is for the health job to report once, not for every
+      # run to turn red over. Nothing is lost: what did not go out is still owed.
       - name: Send notifications
+        id: send
         if: github.event_name != 'push'
+        continue-on-error: true
         env:
           PUBLIC_VAPID_KEY: ${{ secrets.PUBLIC_VAPID_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
@@ -193,57 +164,51 @@ jobs:
       # `[skip ci]`, which is what lets it run on a push without the push it makes
       # starting another run.
       #
-      # A push that cannot be made fails the job rather than passing quietly.
-      #
       # It runs even when sending failed part-way: the ledger already holds what did go out,
       # and leaving it uncommitted is exactly how the next run sends the same cards again.
+      # Not without the dataset, though: what stands in static/data then is the checkout's
+      # own older copy, and committing it would undo a newer run.
       - name: Commit the dataset
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.dataset.outcome == 'success' }}
         run: bash scripts/ci/persist-dataset.sh
 
-  # Raised last, so a name nobody has mapped yet costs a red run rather than a missed
-  # deploy: the site is published and the notifications sent by the time this looks.
-  ledger:
-    needs: build
+  # Tells the maintainer what needs a look, once per problem, in one issue. It runs after a
+  # failed run as well: one started by clock.yml belongs to GitHub's bot, and its failure is
+  # mailed to nobody.
+  health:
+    needs: [build, deploy, notify]
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
         with:
-          node-version: 20
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
           cache: npm
 
       - run: npm ci
 
-      - uses: actions/download-artifact@v4
+      # Without it, after a failed build, the branch has the last run's.
+      - if: needs.build.result == 'success'
+        uses: actions/download-artifact@v8
         with:
           name: dataset
           path: static/data
 
-      - run: npx tsx scripts/ci/checkLedger.ts static/data/unknown-places.json
-
-  # How long the collector has been quiet, read off the dataset committed by the previous
-  # run. A check inside the pipeline cannot notice the pipeline not running, so this
-  # reports the gap on the next run that does happen -- which, with the worker cron
-  # dispatching, is within the hour. It is what catches the worker stopping, or its token
-  # expiring, instead of the silence lasting until somebody happens to look at the site.
-  #
-  # Deliberately not given the dataset artifact: the point of comparison is the branch's
-  # own registry.json, written by the run before this one.
-  freshness:
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-
-      - run: npm ci
-
-      - run: npx tsx scripts/ci/checkFreshness.ts
+      - run: npx tsx scripts/ci/reportHealth.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MISSED_SLOTS: ${{ needs.build.outputs.missed }}
+          DELIVERY: ${{ needs.notify.outputs.delivery }}
+          FAILED_JOBS: >-
+            ${{ needs.build.result == 'failure' && 'build' || '' }}
+            ${{ needs.deploy.result == 'failure' && 'deploy' || '' }}
+            ${{ needs.notify.result == 'failure' && 'notify' || '' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
