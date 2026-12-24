@@ -4,6 +4,8 @@ import {
   type NotificationPreferences
 } from '../../src/lib/notifications/preferences';
 
+const REQUEST_TIMEOUT_MS = 15_000;
+
 export interface Subscriber {
   endpoint: string;
   keys: { p256dh: string; auth: string };
@@ -57,15 +59,14 @@ export class RemoteSubscriberDirectory implements SubscriberDirectory {
   }
 
   async forget(endpoint: string): Promise<void> {
-    await fetch(`${this.origin}/subscribers?endpoint=${encodeURIComponent(endpoint)}`, {
-      method: 'DELETE',
-      headers: { Authorization: `Bearer ${this.token}` }
-    });
+    await this.request(`/subscribers?endpoint=${encodeURIComponent(endpoint)}`, 'DELETE');
   }
 
-  private async request<T>(path: string): Promise<T> {
+  private async request<T>(path: string, method = 'GET'): Promise<T> {
     const response = await fetch(`${this.origin}${path}`, {
-      headers: { Authorization: `Bearer ${this.token}` }
+      method,
+      headers: { Authorization: `Bearer ${this.token}` },
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
     });
 
     if (!response.ok) {
@@ -80,7 +81,15 @@ export function createDirectory(): SubscriberDirectory {
   const origin = process.env.PUSH_ADMIN_ORIGIN;
   const token = process.env.PUSH_ADMIN_TOKEN;
 
-  return origin && token
-    ? new RemoteSubscriberDirectory(origin, token)
-    : new LocalSubscriberDirectory();
+  if (origin && token) {
+    return new RemoteSubscriberDirectory(origin, token);
+  }
+
+  // The local directory is the dev server's own file. In CI it is always empty, and falling
+  // back to it sent nobody anything while the run said it had gone well.
+  if (process.env.CI) {
+    throw new Error('PUSH_ADMIN_ORIGIN and PUSH_ADMIN_TOKEN are needed to know whom to notify');
+  }
+
+  return new LocalSubscriberDirectory();
 }

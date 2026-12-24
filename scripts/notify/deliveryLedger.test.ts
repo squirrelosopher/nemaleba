@@ -104,14 +104,11 @@ describe('DeliveryLedger', () => {
     expect(pruned.wasDelivered('today', ALICE)).toBe(true);
   });
 
-  it('keeps carried-over entries through a merge, and drops them only when told', () => {
+  it('drops an entry of the old ledger that never got a date', () => {
     const ledger = DeliveryLedger.parse(['seen', 'unseen']);
 
     ledger.date('seen', TODAY);
-
-    expect(ledger.prune(YESTERDAY).size).toBe(2);
-
-    const settled = ledger.prune(YESTERDAY, { undated: true });
+    const settled = ledger.prune(YESTERDAY);
 
     expect(settled.wasDelivered('seen', ALICE)).toBe(true);
     expect(settled.wasDelivered('unseen', ALICE)).toBe(false);

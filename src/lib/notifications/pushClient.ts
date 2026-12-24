@@ -117,10 +117,24 @@ export async function subscribedCities(): Promise<string[]> {
 
   const cities = await recovered(subscription, (await response.json()) as string[]);
 
+  // Not recovered yet. The record of what the old subscription followed is all there is to
+  // recover from, so it is left alone for the next visit to try again; overwritten with
+  // this empty list, it took the reader's cities with it.
+  if (cities === null) {
+    return [];
+  }
+
   writeSubscribedCities(cities);
   await remember({ endpoint: subscription.endpoint, cities });
 
   return cities;
+}
+
+async function replacedRecord(subscription: PushSubscription): Promise<PushRecord | null> {
+  const record = await readPushRecord();
+  const replaced = record?.endpoint && record.endpoint !== subscription.endpoint;
+
+  return replaced && record.cities.length > 0 ? record : null;
 }
 
 /**
@@ -130,27 +144,35 @@ export async function subscribedCities(): Promise<string[]> {
  * Those cities are sent again under the new endpoint, so the reader is not silently cut
  * off. An endpoint that has not changed is left alone: an empty list there is the
  * reader's own doing.
+ *
+ * Answers what the Worker now has, or null when there is something to recover and it could
+ * not be done.
  */
-async function recovered(subscription: PushSubscription, cities: string[]): Promise<string[]> {
-  const record = await readPushRecord();
-  const replaced = record?.endpoint && record.endpoint !== subscription.endpoint;
+async function recovered(
+  subscription: PushSubscription,
+  cities: string[]
+): Promise<string[] | null> {
+  const record = cities.length > 0 ? null : await replacedRecord(subscription);
 
-  if (cities.length > 0 || !replaced || record.cities.length === 0) {
+  if (!record) {
     return cities;
   }
 
   try {
-    if (!(await send('/push/subscribe', { subscription, cities: record.cities }))) {
-      return cities;
-    }
-
     if (record.preferences) {
-      await send('/push/preferences', { endpoint: subscription.endpoint, ...record.preferences });
+      const kept = { endpoint: subscription.endpoint, ...record.preferences };
+
+      // First, so a reader who turned water off is not sent any in between.
+      if (!(await send('/push/preferences', kept))) {
+        return null;
+      }
     }
 
-    return record.cities;
+    return (await send('/push/subscribe', { subscription, cities: record.cities }))
+      ? record.cities
+      : null;
   } catch {
-    return cities;
+    return null;
   }
 }
 
@@ -189,6 +211,37 @@ async function send(path: string, body: unknown): Promise<boolean> {
   return response.ok;
 }
 
+/** What the Worker keeps for this reader, or null when it could not be asked. */
+async function readPreferences(
+  subscription: PushSubscription
+): Promise<NotificationPreferences | null> {
+  try {
+    // The Worker answers for an endpoint it has never seen with the defaults. Read before
+    // the subscription is recovered, those replaced the reader's own choices.
+    if (await replacedRecord(subscription)) {
+      await subscribedCities();
+
+      if (await replacedRecord(subscription)) {
+        return null;
+      }
+    }
+
+    const query = encodeURIComponent(subscription.endpoint);
+    const response = await fetch(`${endpoint()}/push/preferences?endpoint=${query}`);
+
+    if (!response.ok) {
+      return null;
+    }
+
+    const preferences = normalisePreferences(await response.json());
+
+    await remember({ preferences });
+    return preferences;
+  } catch {
+    return null;
+  }
+}
+
 export async function loadPreferences(): Promise<NotificationPreferences> {
   if (!isSupported() || !isConfigured()) {
     return DEFAULT_PREFERENCES;
@@ -200,21 +253,11 @@ export async function loadPreferences(): Promise<NotificationPreferences> {
     return DEFAULT_PREFERENCES;
   }
 
-  try {
-    const query = encodeURIComponent(subscription.endpoint);
-    const response = await fetch(`${endpoint()}/push/preferences?endpoint=${query}`);
-
-    if (!response.ok) {
-      return DEFAULT_PREFERENCES;
-    }
-
-    const preferences = normalisePreferences(await response.json());
-
-    await remember({ preferences });
-    return preferences;
-  } catch {
-    return DEFAULT_PREFERENCES;
-  }
+  return (
+    (await readPreferences(subscription)) ??
+    (await readPushRecord())?.preferences ??
+    DEFAULT_PREFERENCES
+  );
 }
 
 export async function savePreferences(preferences: NotificationPreferences): Promise<SaveOutcome> {
@@ -250,7 +293,20 @@ export async function savePreferences(preferences: NotificationPreferences): Pro
 }
 
 export async function updateLocale(locale: string): Promise<SaveOutcome> {
-  const current = await loadPreferences();
+  const subscription =
+    isSupported() && isConfigured() ? await existingSubscription() : null;
+
+  if (!subscription) {
+    return SaveOutcome.NotSubscribed;
+  }
+
+  const current = await readPreferences(subscription);
+
+  // Saving a language saves the other choices with it. Unable to read them, this used to
+  // send the defaults, and a reader who had turned water off was told about water again.
+  if (!current) {
+    return SaveOutcome.Failed;
+  }
 
   if (current.locale === locale) {
     return SaveOutcome.Saved;
@@ -284,7 +340,14 @@ export async function subscribeToCity(cityId: string, locale: string): Promise<P
   }
 
   try {
+    const existing = await existingSubscription();
     const known = await subscribedCities();
+
+    // Sending the one new city now would replace the ones still waiting to be recovered.
+    if (existing && (await replacedRecord(existing))) {
+      return PushState.Failed;
+    }
+
     const subscription = await pushSubscription();
     const cities = [...new Set([...known, cityId])];
     const accepted = await send('/push/subscribe', { subscription, cities });
@@ -325,7 +388,13 @@ export async function unsubscribeFromCity(cityId: string): Promise<PushState> {
       return PushState.Idle;
     }
 
-    const cities = (await subscribedCities()).filter((entry) => entry !== cityId);
+    const known = await subscribedCities();
+
+    if (await replacedRecord(subscription)) {
+      return PushState.Failed;
+    }
+
+    const cities = known.filter((entry) => entry !== cityId);
 
     if (!(await send('/push/subscribe', { subscription, cities }))) {
       return PushState.Failed;

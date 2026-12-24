@@ -165,20 +165,16 @@ export class DeliveryLedger {
   }
 
   /**
-   * Drops outages that ended before `cutoff`, since no run announces them again.
-   *
-   * An undated entry is one carried over from the old ledger whose outage the run did not
-   * see, so it is past too. Only `notify` knows that, having read every dataset, so only
-   * it passes `undated: true`. The merges around it keep them: one running before `notify`
-   * would otherwise drop the very entries that stop it repeating a card.
+   * Drops outages that ended before `cutoff`, since no run announces them again, and
+   * entries without a date. Those came over from the ledger of before 12 December, whose
+   * outages have all passed; the merge around `notify` put back whatever it dropped, and
+   * 579 of them were still being carried from run to run on Christmas Eve.
    */
-  prune(cutoff: string, { undated = false }: { undated?: boolean } = {}): DeliveryLedger {
+  prune(cutoff: string): DeliveryLedger {
     const kept: Entries = {};
 
     for (const [id, entry] of Object.entries(this.entries)) {
-      const expired = entry.date === null ? undated : entry.date < cutoff;
-
-      if (!expired) {
+      if (entry.date !== null && entry.date >= cutoff) {
         kept[id] = entry;
       }
     }
