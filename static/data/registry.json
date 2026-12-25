@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T16:10:50.157Z",
+  "generatedAt": "2026-12-25T18:11:26.465Z",
   "summary": {
     "date": "2026-12-25",
     "electricityOutages": 172,
-    "waterOutages": 52,
+    "waterOutages": 53,
     "affected": [
       {
         "id": "beograd",
@@ -350,6 +350,22 @@
         }
       },
       {
+        "id": "pozarevac",
+        "nameCyrillic": "Пожаревац",
+        "electricityOutages": 2,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-25": [
+            1,
+            1
+          ],
+          "2026-12-28": [
+            1,
+            0
+          ]
+        }
+      },
+      {
         "id": "prokuplje",
         "nameCyrillic": "Прокупље",
         "electricityOutages": 3,
@@ -448,22 +464,6 @@
       {
         "id": "merosina",
         "nameCyrillic": "Мерошина",
-        "electricityOutages": 2,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-25": [
-            1,
-            0
-          ],
-          "2026-12-28": [
-            1,
-            0
-          ]
-        }
-      },
-      {
-        "id": "pozarevac",
-        "nameCyrillic": "Пожаревац",
         "electricityOutages": 2,
         "waterOutages": 0,
         "days": {
@@ -908,7 +908,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 70,
-      "waterOutages": 42
+      "waterOutages": 43
     }
   ],
   "providers": [
@@ -2115,5 +2115,33 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2026-12-25T16:10:50.157Z",
+      "unavailableSince": "2026-12-25T18:11:26.465Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-25T16:10:50.157Z",
+      "unavailableSince": "2026-12-25T18:11:26.465Z"
+    },
+    {
+      "providerId": "jkp-vodovod-uzice",
+      "utility": "water",
+      "cityIds": [
+        "uzice"
+      ],
+      "lastReadAt": "2026-12-25T16:10:50.157Z",
+      "unavailableSince": "2026-12-25T18:11:26.465Z"
+    }
+  ]
 }

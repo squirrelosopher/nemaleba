@@ -69,6 +69,21 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "99089365a0a0",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Улица Немање Томића са околним улицама",
+      "time": {
+        "start": "11:00",
+        "end": "16:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "Обавештавамо Вас да ће дана 25.12.2026. године због квара на водоводној мрежи доћи до искључења воде у улици Немање Томића са околним улицама у периоду од 11 до 16 часова.",
+      "sourceUrl": "https://vodovod012.rs/vesti"
+    },
+    {
       "id": "cb06d3634f48",
       "utility": "electricity",
       "kind": "planned",
@@ -235,7 +250,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
