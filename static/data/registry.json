@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:11:04.475Z",
+  "generatedAt": "2026-12-25T04:11:03.880Z",
   "summary": {
     "date": "2026-12-25",
     "electricityOutages": 78,
@@ -27,10 +27,6 @@
         "electricityOutages": 8,
         "waterOutages": 1,
         "days": {
-          "2026-12-28": [
-            0,
-            1
-          ],
           "2026-12-25": [
             3,
             0
@@ -42,6 +38,10 @@
           "2026-12-27": [
             2,
             0
+          ],
+          "2026-12-28": [
+            0,
+            1
           ]
         }
       },
@@ -1791,111 +1791,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-vik-novi-sad",
-      "utility": "water",
-      "cityIds": [
-        "novi-sad",
-        "sremski-karlovci"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-naissus-nis",
-      "utility": "water",
-      "cityIds": [
-        "crveni-krst",
-        "medijana",
-        "nis",
-        "niska-banja",
-        "palilula-nis",
-        "pantelej"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-pancevo",
-      "utility": "water",
-      "cityIds": [
-        "pancevo"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-sremska-mitrovica",
-      "utility": "water",
-      "cityIds": [
-        "sremska-mitrovica"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-indjija",
-      "utility": "water",
-      "cityIds": [
-        "indjija"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-bor",
-      "utility": "water",
-      "cityIds": [
-        "bor"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jp-vodovod-vranje",
-      "utility": "water",
-      "cityIds": [
-        "vranje"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jp-jedinstvo-kladovo",
-      "utility": "water",
-      "cityIds": [
-        "kladovo"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    },
-    {
-      "providerId": "jkp-vodovod-uzice",
-      "utility": "water",
-      "cityIds": [
-        "uzice"
-      ],
-      "lastReadAt": "2026-12-24T21:42:28.852Z",
-      "unavailableSince": "2026-12-25T03:11:04.475Z"
-    }
-  ]
+  "unavailable": []
 }
