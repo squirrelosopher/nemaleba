@@ -330,6 +330,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "1fe149c15af4",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Ветерник",
+      "time": {
+        "start": null,
+        "end": "13:00"
+      },
+      "streets": [
+        "Улица девет Југовића и околне улице"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица девет Југовића и околне улице у Ветернику.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-25-12-2026/",
+      "date": "2026-12-25"
+    },
+    {
       "id": "51638a85e5a6",
       "utility": "electricity",
       "kind": "planned",
@@ -414,6 +431,23 @@
       "reason": null,
       "note": "Каћ ; ЦТП КАЋ 1, 2 и 3",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "a2b285c8b489",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Ветерник",
+      "time": {
+        "start": "07:00",
+        "end": "17:00"
+      },
+      "streets": [
+        "улице Сомборска рампа, Миће Поповића, Слободана Селенића, Софије Пасковић и околне улице"
+      ],
+      "reason": null,
+      "note": "Због планираних радова на водоводној мрежи без воде ће од 7 до 17 сати бити улице Сомборска рампа, Миће Поповића, Слободана Селенића, Софије Пасковић и околне улице у Ветернику.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-petak/",
+      "date": "2026-12-28"
     },
     {
       "id": "d20a8fa7a8ab",
@@ -652,7 +686,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

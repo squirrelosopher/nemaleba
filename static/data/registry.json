@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T08:10:52.524Z",
+  "generatedAt": "2026-12-25T09:11:22.374Z",
   "summary": {
     "date": "2026-12-25",
     "electricityOutages": 106,
-    "waterOutages": 42,
+    "waterOutages": 44,
     "affected": [
       {
         "id": "beograd",
@@ -41,11 +41,11 @@
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
         "electricityOutages": 12,
-        "waterOutages": 1,
+        "waterOutages": 3,
         "days": {
           "2026-12-25": [
             3,
-            0
+            1
           ],
           "2026-12-26": [
             3,
@@ -57,7 +57,7 @@
           ],
           "2026-12-28": [
             4,
-            1
+            2
           ]
         }
       },
@@ -720,7 +720,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 70,
-      "waterOutages": 40
+      "waterOutages": 41
     }
   ],
   "providers": [
@@ -1927,5 +1927,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-uzice",
+      "utility": "water",
+      "cityIds": [
+        "uzice"
+      ],
+      "lastReadAt": "2026-12-25T08:10:52.524Z",
+      "unavailableSince": "2026-12-25T09:11:22.374Z"
+    }
+  ]
 }
