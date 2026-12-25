@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T12:10:53.837Z",
+  "generatedAt": "2026-12-25T14:10:53.379Z",
   "summary": {
     "date": "2026-12-25",
     "electricityOutages": 106,
-    "waterOutages": 45,
+    "waterOutages": 49,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 22,
-        "waterOutages": 12,
+        "waterOutages": 15,
         "days": {
           "2026-12-25": [
             11,
-            12
+            13
           ],
           "2026-12-26": [
             2,
@@ -21,7 +21,7 @@
           ],
           "2026-12-28": [
             9,
-            0
+            2
           ]
         }
       },
@@ -65,11 +65,19 @@
         "id": "nis",
         "nameCyrillic": "Ниш",
         "electricityOutages": 5,
-        "waterOutages": 7,
+        "waterOutages": 9,
         "days": {
           "2026-12-25": [
             5,
             7
+          ],
+          "2026-12-26": [
+            0,
+            1
+          ],
+          "2026-12-27": [
+            0,
+            1
           ]
         }
       },
@@ -422,18 +430,6 @@
           "2026-12-28": [
             1,
             0
-          ]
-        }
-      },
-      {
-        "id": "leskovac",
-        "nameCyrillic": "Лесковац",
-        "electricityOutages": 0,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-25": [
-            0,
-            1
           ]
         }
       },

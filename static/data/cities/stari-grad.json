@@ -5,7 +5,25 @@
     "nameLatin": "Stari grad",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "17b6451e9f8a",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Симина 5"
+      ],
+      "reason": null,
+      "note": "Стари град: Симина 5",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",
@@ -155,7 +173,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
