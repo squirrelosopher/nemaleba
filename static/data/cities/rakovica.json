@@ -7,14 +7,14 @@
   },
   "outages": [
     {
-      "id": "be9efad3ff7f",
+      "id": "ca4ac32071a8",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
         "Миљаковачке стазе 24ђ"
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }
