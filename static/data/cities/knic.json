@@ -5,7 +5,26 @@
     "nameLatin": "Knić",
     "branchCyrillic": "Крагујевац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "26634b275d65",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Кнић",
+      "time": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Балосаве - Радаковићи",
+        "Масно поље; Врбета"
+      ],
+      "reason": null,
+      "note": "Балосаве - Радаковићи, Масно поље; Врбета",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

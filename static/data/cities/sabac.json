@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "80364dbebe3c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Шабац",
-      "time": {
-        "start": "09:00",
-        "end": "13:30"
-      },
-      "streets": [
-        "БЕЗ НАПОНА ОСТАЈЕ УЛ.ШАБАЧКА У ВЕЛИКОЈ ВРАЊСКОЈ"
-      ],
-      "reason": null,
-      "note": "БЕЗ НАПОНА ОСТАЈЕ УЛ.ШАБАЧКА У ВЕЛИКОЈ ВРАЊСКОЈ",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "e54809ce82ae",
       "utility": "electricity",
       "kind": "planned",
@@ -39,7 +22,7 @@
       ],
       "reason": null,
       "note": "БЕЗ НАПОНА ОСТАЈЕ УЛ.КАРАЂОРЂЕВА ОД ТС ПА ДО УЛ. БОРЕ ТИРИЋА, УЛ.БОРЕ ТИРИЋА И УЛ. МИЛАНА ОБРЕНОВИЋА",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [

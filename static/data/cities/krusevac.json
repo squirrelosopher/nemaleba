@@ -255,40 +255,6 @@
       "date": "2026-12-24"
     },
     {
-      "id": "3c1d4cc81b8c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Део насељеног места Рибаре и Бољевац."
-      ],
-      "reason": null,
-      "note": "Део насељеног места Рибаре и Бољевац.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "8d4153cd17ea",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Насељено место Капиџија и део насељеног места Паруновац и Гаглово."
-      ],
-      "reason": null,
-      "note": "Насељено место Капиџија и део насељеног места Паруновац и Гаглово.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "ccae95c6c77b",
       "utility": "water",
       "kind": "emergency",
@@ -340,24 +306,73 @@
       "date": "2026-12-24"
     },
     {
-      "id": "75551ec56d03",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
+      "id": "36b292947d89",
+      "utility": "water",
+      "kind": "emergency",
       "areaLabel": "Крушевац",
-      "time": {
-        "start": "11:00",
-        "end": "13:00"
-      },
       "streets": [
-        "Град Крушевац део улице Душанова",
-        "Хајдук Вељкова",
-        "Светозара Мијатовића",
-        "Ђакона Авакума са околиним улицама"
+        "Ћелије"
       ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
       "reason": null,
-      "note": "Град Крушевац део улице Душанова,Хајдук Вељкова,Светозара Мијатовића,Ђакона Авакума са околиним улицама",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "3bf160b7b022",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Жабаре"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "f37541a6951c",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Шогољ"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "b9aec408aa89",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Велики Купци (од дома до Штитара)",
+        "Штитаре"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-25"
     },
     {
       "id": "72f6c821503f",
@@ -375,7 +390,7 @@
       ],
       "reason": null,
       "note": "Улице Војника Стојадина Мирковића, Бошка Југовића и Михајла Пупина у насељу Липовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -527,7 +542,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 4
     }
   ]
 }

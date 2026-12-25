@@ -5,47 +5,7 @@
     "nameLatin": "Kučevo",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [
-    {
-      "id": "45fde651dc0a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Кучево",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Мустапић",
-        "Мала Бресница",
-        "Мишљеновац",
-        "Српце",
-        "Љешница и Сена"
-      ],
-      "reason": null,
-      "note": "Мустапић, Мала Бресница, Мишљеновац, Српце, Љешница и Сена",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "bef4eaa14120",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Кучево",
-      "time": {
-        "start": "13:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Вуковић",
-        "Зеленик"
-      ],
-      "reason": null,
-      "note": "Вуковић, Зеленик",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-11-26",

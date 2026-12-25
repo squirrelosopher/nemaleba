@@ -7,38 +7,40 @@
   },
   "outages": [
     {
-      "id": "b10584448859",
+      "id": "2363305dfa5b",
       "utility": "electricity",
       "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Ћуприја",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "део Сења према Стубици"
-      ],
-      "reason": null,
-      "note": "део Сења према Стубици",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "525e24b92cda",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "areaLabel": "Ћуприја",
       "time": {
         "start": "08:00",
         "end": "15:00"
       },
       "streets": [
-        "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац"
+        "насеље Баштовани - Циглана",
+        "бетоњерка",
+        "Транскоп\" и викенд насеље на Морави код ауто пута"
       ],
       "reason": null,
-      "note": "села : Јовац, Остриковац, Дворица, викенд насеље \"Баштовани\", фарма \"Ћурић\", млин Јовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "насеље Баштовани - Циглана, бетоњерка ,,Транскоп\" и викенд насеље на Морави код ауто пута",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "c98ac25373ae",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Ћуприја",
+      "time": {
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "streets": [
+        "улица Косовска"
+      ],
+      "reason": null,
+      "note": "улица Косовска",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

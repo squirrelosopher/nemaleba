@@ -5,7 +5,25 @@
     "nameLatin": "Malo Crniće",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "53c51a727f2d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Мало Црниће",
+      "time": {
+        "start": "08:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Крављи До и Шљивовац"
+      ],
+      "reason": null,
+      "note": "Крављи До и Шљивовац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

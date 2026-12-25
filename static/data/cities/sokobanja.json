@@ -7,29 +7,6 @@
   },
   "outages": [
     {
-      "id": "cf4a986a5e33",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Сокобања",
-      "time": {
-        "start": "09:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Градашница",
-        "Ресник",
-        "Поружница",
-        "Трубаревац",
-        "Врбовац",
-        "Рујевица",
-        "Јошаница"
-      ],
-      "reason": null,
-      "note": "Градашница, Ресник, Поружница,Трубаревац, Врбовац, Рујевица, Јошаница",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "273c5d02a00a",
       "utility": "electricity",
       "kind": "planned",
@@ -44,7 +21,7 @@
       ],
       "reason": null,
       "note": "Сокобања улице: Вука Караџића, Спортска, насеље Бањица , насеље Чука",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [

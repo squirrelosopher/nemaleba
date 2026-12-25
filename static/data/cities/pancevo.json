@@ -30,88 +30,6 @@
       "date": "2026-12-21"
     },
     {
-      "id": "c5371b4f100c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "08:30",
-        "end": "09:30"
-      },
-      "streets": [
-        "Црепаја: Мите Живкова од Хероја Раше до 29-ог новембра."
-      ],
-      "reason": null,
-      "note": "Црепаја: Мите Живкова од Хероја Раше до 29-ог новембра.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "542e6d9fcdf0",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Старчево: Иве Андрића."
-      ],
-      "reason": null,
-      "note": "Старчево: Иве Андрића.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "a39d4403661a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "10:30",
-        "end": "11:30"
-      },
-      "streets": [
-        "Старчево: Гробљанска од Радничке до Виноградске и Виноградска од Гробљанске до Банатске."
-      ],
-      "reason": null,
-      "note": "Старчево: Гробљанска од Радничке до Виноградске и Виноградска од Гробљанске до Банатске.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "7b3442c5d60f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-24",
-      "areaLabel": "Панчево",
-      "time": {
-        "start": "12:00",
-        "end": "13:30"
-      },
-      "streets": [
-        "М.П. Аласа 12",
-        "14",
-        "21",
-        "23",
-        "Грачаничка",
-        "Милешевска",
-        "С.Сремца 12",
-        "14",
-        "16",
-        "И.Цанкара 13-31 и 22-28",
-        "С.Мокрањца 7",
-        "9",
-        "11",
-        "11а",
-        "13."
-      ],
-      "reason": null,
-      "note": "М.П. Аласа 12, 14, 21, 23, Грачаничка, Милешевска, С.Сремца 12, 14, 16, И.Цанкара 13-31 и 22-28, С.Мокрањца 7, 9, 11, 11а, 13.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "1cc7bf42a299",
       "utility": "water",
       "kind": "emergency",
@@ -124,6 +42,57 @@
       "note": "Због хаварије на водоводној мрежи, без воде је остало цело насељено место Омољица.",
       "sourceUrl": "https://www.vodovodpa.rs/2026/12/24/24-12-2026/",
       "date": "2026-12-24"
+    },
+    {
+      "id": "1f0e0330779d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "08:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Панчево: Жарка Зрењанина од ДР.Жарка Фогараша до Хемијског чишћења, Др.Жарка Фогараша 13-23 -непарна страна."
+      ],
+      "reason": null,
+      "note": "Панчево: Жарка Зрењанина од ДР.Жарка Фогараша до Хемијског чишћења, Др.Жарка Фогараша 13-23 -непарна страна.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "4f4460fdd0a1",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "09:00",
+        "end": "10:30"
+      },
+      "streets": [
+        "Панчево: Насеље Зеленгора, М.Горког од Нушићеве до Првомајске и Жарка Зрењанина 99-111."
+      ],
+      "reason": null,
+      "note": "Панчево: Насеље Зеленгора, М.Горког од Нушићеве до Првомајске и Жарка Зрењанина 99-111.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "6b29cab452de",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "10:30",
+        "end": "12:00"
+      },
+      "streets": [
+        "Панчево: М.Горког од Нушићеве до Првомајске."
+      ],
+      "reason": null,
+      "note": "Панчево: М.Горког од Нушићеве до Првомајске.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [
