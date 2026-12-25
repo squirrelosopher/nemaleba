@@ -7,25 +7,6 @@
   },
   "outages": [
     {
-      "id": "39048b8b7212",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Плитвичка 33 – Бањица",
-        "Липовички пут 4.део бр.59 – Рипањ",
-        "Пут за Липар 4 – Рипањ"
-      ],
-      "reason": null,
-      "note": "Вождовац: Плитвичка 33 – Бањица, Липовички пут 4.део бр.59 – Рипањ, Пут за Липар 4 – Рипањ",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "55e64801175a",
       "utility": "electricity",
       "kind": "planned",
@@ -41,6 +22,25 @@
       "reason": null,
       "note": "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "f300c29eb02a",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Трише Кецлеровића 20 – Аутокоманда",
+        "Ибрахима Бабовића 2 – Душановац",
+        "Пут за Липар 4 – Рипањ"
+      ],
+      "reason": null,
+      "note": "Вождовац: Трише Кецлеровића 20 – Аутокоманда, Ибрахима Бабовића 2 – Душановац, Пут за Липар 4 – Рипањ",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
       "id": "b6b5dc6e7f7d",
@@ -226,7 +226,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

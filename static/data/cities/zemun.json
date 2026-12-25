@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "2c5d434d5c39",
+      "id": "ac1be6fd3274",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "areaLabel": "Земун",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Господска 21"
+        "Јозе Шћурлеа 27е",
+        "Ђорђа Чутуковића 10"
       ],
       "reason": null,
-      "note": "Земун: Господска 21",
+      "note": "Земун: Јозе Шћурлеа 27е, Ђорђа Чутуковића 10",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

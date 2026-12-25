@@ -7,199 +7,6 @@
   },
   "outages": [
     {
-      "id": "39048b8b7212",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Плитвичка 33 – Бањица",
-        "Липовички пут 4.део бр.59 – Рипањ",
-        "Пут за Липар 4 – Рипањ"
-      ],
-      "reason": null,
-      "note": "Вождовац: Плитвичка 33 – Бањица, Липовички пут 4.део бр.59 – Рипањ, Пут за Липар 4 – Рипањ",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "8ab14c1bfcc8",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Врачар",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Борислав Пекић бб (угао Макензијева)"
-      ],
-      "reason": null,
-      "note": "Врачар: Борислав Пекић бб (угао Макензијева)",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "cf855fb7eea3",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Гроцка",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Саве Ковачвића 23 – Калуђерица"
-      ],
-      "reason": null,
-      "note": "Гроцка: Саве Ковачвића 23 – Калуђерица",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "84a0316de6c7",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Звездара",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Сарачка бб (угао Девојачке) – Мали Мокри Луг"
-      ],
-      "reason": null,
-      "note": "Звездара:  Сарачка бб (угао Девојачке) – Мали Мокри Луг",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "2c5d434d5c39",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Земун",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Господска 21"
-      ],
-      "reason": null,
-      "note": "Земун: Господска 21",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "fc3db6c5a0ee",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Булевар Михаила Пупина 199б – Ушће"
-      ],
-      "reason": null,
-      "note": "Нови Београд: Булевар Михаила Пупина 199б – Ушће",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "b61258dd7759",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Драгослава Срејовића 1",
-        "Ратних војних инвалида 62а – Борча"
-      ],
-      "reason": null,
-      "note": "Палилула: Драгослава Срејовића 1, Ратних војних инвалида 62а – Борча",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "5f595335bb6d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Раковица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Суседградска 39 п – Видиковац"
-      ],
-      "reason": null,
-      "note": "Раковица: Суседградска 39 п – Видиковац",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "7217f39eefa0",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Косте Главинића 12 – Топчидерско брдо"
-      ],
-      "reason": null,
-      "note": "Савски венац: Косте Главинића 12 – Топчидерско брдо",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "14b54dc1fa81",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Стари град",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Цара Уроша 26"
-      ],
-      "reason": null,
-      "note": "Стари град:  Цара Уроша 26",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "97906961480a",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-24",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Пионирска 12",
-        "Гњионска бб – Велика Моштаница",
-        "Руцка бб – Умка",
-        "Седмог јула 60 – Велика Моштаница"
-      ],
-      "reason": null,
-      "note": "Чукарица: Пионирска 12, Гњионска бб – Велика Моштаница, Руцка бб – Умка, Седмог јула 60 – Велика Моштаница",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "9b502c654cc8",
       "utility": "electricity",
       "kind": "planned",
@@ -393,6 +200,167 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "e2924ce63bb6",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Барајево",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Слободана Пенезића Крцуна бб – Гунцате"
+      ],
+      "reason": null,
+      "note": "Барајево: Слободана Пенезића Крцуна бб – Гунцате",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "f300c29eb02a",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Трише Кецлеровића 20 – Аутокоманда",
+        "Ибрахима Бабовића 2 – Душановац",
+        "Пут за Липар 4 – Рипањ"
+      ],
+      "reason": null,
+      "note": "Вождовац: Трише Кецлеровића 20 – Аутокоманда, Ибрахима Бабовића 2 – Душановац, Пут за Липар 4 – Рипањ",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "66b4e7bab121",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Цара Николаја Другог 45"
+      ],
+      "reason": null,
+      "note": "Врачар: Цара Николаја Другог 45",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "13eae2f04ea3",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Гроцка",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "29. новембра 1ц – Калуђерица"
+      ],
+      "reason": null,
+      "note": "Гроцка: 29. новембра 1ц – Калуђерица",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "e7ccb2720db7",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Звездара",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Два бела голуба 4 – Миријево",
+        "Драгослава Ђорђевића Гоше  19а – Миријево"
+      ],
+      "reason": null,
+      "note": "Звездара:  Два бела голуба 4 – Миријево, Драгослава Ђорђевића Гоше  19а – Миријево",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "ac1be6fd3274",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Земун",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Јозе Шћурлеа 27е",
+        "Ђорђа Чутуковића 10"
+      ],
+      "reason": null,
+      "note": "Земун: Јозе Шћурлеа 27е, Ђорђа Чутуковића 10",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "5568d7c16f0d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Лазаревац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Магистрална 267 – Врбовно"
+      ],
+      "reason": null,
+      "note": "Лазаревац: Магистрална 267 – Врбовно",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "1948257d0b70",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Др Ивана Рибара 24",
+        "Савски насип бб"
+      ],
+      "reason": null,
+      "note": "Нови Београд: Др Ивана Рибара 24, Савски насип бб",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "5bbc1511cd94",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Дунавска бб (угао Жоржа Клемансоа)",
+        "Цвијићева 128 – Хаџипоповац",
+        "Драгослава Срејовића 1",
+        "Бруска бб – Крњача"
+      ],
+      "reason": null,
+      "note": "Палилула: Дунавска бб (угао Жоржа Клемансоа), Цвијићева 128 – Хаџипоповац, Драгослава Срејовића 1, Бруска бб – Крњача",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "8c4fe7419c53",
       "utility": "water",
       "kind": "emergency",
@@ -407,6 +375,42 @@
       ],
       "reason": null,
       "note": "Раковица: Миљаковачке стазе 24ђ",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "cf8e5886297b",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Александра Тирнанића Тиркета 9а – Дедиње"
+      ],
+      "reason": null,
+      "note": "Савски венац: Александра Тирнанића Тиркета 9а – Дедиње",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "fa359cac737b",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-25",
+      "areaLabel": "Чукарица",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Пионирска 12",
+        "Породице Живковић 7 – Сремчица",
+        "Карађорђева бб (угао Зорана Чаве Димитријевића) – Умка"
+      ],
+      "reason": null,
+      "note": "Чукарица: Пионирска 12, Породице Живковић 7 – Сремчица, Карађорђева бб (угао Зорана Чаве Димитријевића) – Умка",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -746,7 +750,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 11,
-      "waterOutages": 1
+      "waterOutages": 12
     }
   ]
 }

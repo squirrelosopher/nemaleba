@@ -5,7 +5,20 @@
     "nameLatin": "Vranje",
     "branchCyrillic": "Врање"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "57b0dd57c09d",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Краља Петра Првог Ослободиоца",
+      "time": null,
+      "streets": [],
+      "reason": null,
+      "note": "Због оштећења на водоводној мрежи у улици Краља Петра Првог Ослободиоца, (Врањска Бања) без воде биће краткотрајно потрошачи те улице и околне , до завршетка радова.",
+      "sourceUrl": "https://vodovodvranje.rs/25-12-2026-obavestenje-o-prekidu-vodosnabdevanja/",
+      "date": "2026-12-25"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",
@@ -155,7 +168,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

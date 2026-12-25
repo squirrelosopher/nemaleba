@@ -5,7 +5,22 @@
     "nameLatin": "Čačak",
     "branchCyrillic": "Чачак"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "69269d8acb4a",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Чачак",
+      "time": null,
+      "streets": [
+        "Радних Бригада"
+      ],
+      "reason": null,
+      "note": "Квар на водоводној мрежи у Пријевору ка \"Никољској воденици\" Радови на канализационој мрежи у улици Радних Бригада",
+      "sourceUrl": "https://vodovodca.rs/kvarovi-na-mrezi/",
+      "date": "2026-12-26"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

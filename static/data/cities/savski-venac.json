@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "7217f39eefa0",
+      "id": "cf8e5886297b",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "areaLabel": "Савски венац",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Косте Главинића 12 – Топчидерско брдо"
+        "Александра Тирнанића Тиркета 9а – Дедиње"
       ],
       "reason": null,
-      "note": "Савски венац: Косте Главинића 12 – Топчидерско брдо",
+      "note": "Савски венац: Александра Тирнанића Тиркета 9а – Дедиње",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -190,7 +190,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

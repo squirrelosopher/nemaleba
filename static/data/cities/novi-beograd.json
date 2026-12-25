@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "fc3db6c5a0ee",
+      "id": "1948257d0b70",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "areaLabel": "Нови Београд",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Булевар Михаила Пупина 199б – Ушће"
+        "Др Ивана Рибара 24",
+        "Савски насип бб"
       ],
       "reason": null,
-      "note": "Нови Београд: Булевар Михаила Пупина 199б – Ушће",
+      "note": "Нови Београд: Др Ивана Рибара 24, Савски насип бб",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

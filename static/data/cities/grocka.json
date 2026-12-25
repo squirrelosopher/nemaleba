@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "cf855fb7eea3",
+      "id": "13eae2f04ea3",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Саве Ковачвића 23 – Калуђерица"
+        "29. новембра 1ц – Калуђерица"
       ],
       "reason": null,
-      "note": "Гроцка: Саве Ковачвића 23 – Калуђерица",
+      "note": "Гроцка: 29. новембра 1ц – Калуђерица",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
