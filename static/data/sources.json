@@ -3,75 +3,80 @@
     "entries": 162,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.844Z",
+    "lastReadAt": "2026-12-25T05:11:16.884Z",
     "readableEntries": 162
   },
   "jkp-vik-kragujevac": {
     "entries": 214,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.884Z",
     "readableEntries": 214
   },
   "bvk-beograd": {
     "entries": 12,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.884Z",
     "readableEntries": 12
   },
   "jkp-vik-novi-sad": {
     "entries": 45,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 45
   },
   "jkp-naissus-nis": {
     "entries": 71,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 71
   },
   "jkp-vodovod-pancevo": {
     "entries": 15,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 15
   },
   "jkp-vodovod-sremska-mitrovica": {
     "entries": 15,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 15
   },
   "jkp-vodovod-ruma": {
     "entries": 23,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 23
   },
   "jkp-vodovod-indjija": {
     "entries": 19,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 19
   },
   "jkp-vodovod-bor": {
     "entries": 6,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.845Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 6
   },
   "jkp-gornji-milanovac": {
-    "entries": 1,
+    "entries": 0,
     "lastNonEmpty": "2026-12-25",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://jkpgm.rs/wp-json/wp/v2/posts?categories=23&per_page=10&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-25T05:11:16.885Z",
     "lastComplete": "2026-12-25",
     "lastReadAt": "2026-12-25T04:11:03.845Z",
     "readableEntries": 1
@@ -80,47 +85,52 @@
     "entries": 12,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.885Z",
     "readableEntries": 12
   },
   "jkp-vodovod-valjevo": {
     "entries": 14,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 14
   },
   "jp-vodovod-vranje": {
     "entries": 17,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 17
   },
   "jkp-vodovod-leskovac": {
     "entries": 0,
     "lastNonEmpty": "2026-12-24",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 0
   },
   "jkp-vodovod-pozarevac": {
     "entries": 10,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 10
   },
   "jp-jedinstvo-kladovo": {
     "entries": 6,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 6
   },
   "jkp-vodovod-cacak": {
-    "entries": 1,
+    "entries": 0,
     "lastNonEmpty": "2026-12-25",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://vodovodca.rs/wp-json/wp/v2/posts?categories=3&per_page=12&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-25T05:11:16.886Z",
     "lastComplete": "2026-12-25",
     "lastReadAt": "2026-12-25T04:11:03.846Z",
     "readableEntries": 1
@@ -129,12 +139,17 @@
     "entries": 121,
     "lastNonEmpty": "2026-12-25",
     "lastComplete": "2026-12-25",
-    "lastReadAt": "2026-12-25T04:11:03.846Z",
+    "lastReadAt": "2026-12-25T05:11:16.886Z",
     "readableEntries": 121
   },
   "jkp-vodovod-uzice": {
-    "entries": 4,
+    "entries": 0,
     "lastNonEmpty": "2026-12-25",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-25T05:11:16.886Z",
     "lastComplete": "2026-12-25",
     "lastReadAt": "2026-12-25T04:11:03.846Z",
     "readableEntries": 4
