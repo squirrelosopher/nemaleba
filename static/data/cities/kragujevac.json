@@ -976,6 +976,74 @@
       "date": "2026-12-24"
     },
     {
+      "id": "3e4663ae00d9",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Бресница",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Др.Јована Ристића 176"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Хаваријска искључења на дан 25.12.2026. \n \n Бресница, ул. Др.Јована Ристића 176 ( од 08:00 до 12:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "8db9614239b5",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Бресница 3",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Београдског батаљона"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Бресница 3, ул. Београдског батаљона ( од 08:00 до 12:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "398ad4dd5cf4",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Виногради",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Николе Савалијева 33"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Виногради, ул. Николе Савалијева 33 ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "86e8d2c66d97",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Грошница",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "угао Октобарских жртава – Рада Неимара"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Грошница, угао Октобарских жртава – Рада Неимара ( од 08:00 до 12:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
       "id": "210169d48155",
       "utility": "water",
       "kind": "planned",
@@ -1025,6 +1093,142 @@
       "reason": null,
       "note": "Горње Комарице",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "73a665d43d22",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Бресница",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Др.Јована Ристића 151"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Бресница, ул. Др.Јована Ристића 151 ( од 12:00 до 16:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "c8b3b68e9796",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Бресница 3",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Сопоћанска"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Бресница 3, ул. Сопоћанска ( од 12:00 до 16:00 часова ), поправка кућног прикључка.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "c6a26601071c",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Виногради",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Николе Савалијева 36"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Виногради, ул. Николе Савалијева 36 ( од 12:00 до 16:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "19c67f95996e",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Грошница",
+      "time": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "Данила Киша"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Грошница, ул. Данила Киша ( од 12:00 до 16:00 часова ), поправка кућног прикључка.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "1ce5ee51ffa1",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "6 Топола",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Ибарских рудара"
+      ],
+      "reason": "поправка затварача",
+      "note": "6 Топола, ул. Ибарских рудара ( од 16:00 до 19:00 часова ), поправка затварача.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "5f56b068d717",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Илина вода",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Драгослава Срејовића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Илина вода, ул. Драгослава Срејовића ( од 16:00 до 19:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "e261e6e41389",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Пивара",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Војводе Степе"
+      ],
+      "reason": "поправка кућног прикључка",
+      "note": "Пивара, ул. Војводе Степе ( од 16:00 до 19:00 часова ), поправка кућног прикључка.",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "db14247f23fe",
+      "utility": "water",
+      "kind": "emergency",
+      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-25-12-2026/",
+      "areaLabel": "Станово",
+      "time": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "streets": [
+        "Младена Милорадовића"
+      ],
+      "reason": "поправка уличне линије",
+      "note": "Станово, ул. Младена Милорадовића ( од 16:00 до 19:00 часова ), поправка уличне линије.",
+      "date": "2026-12-25"
     }
   ],
   "history": [
@@ -1176,7 +1380,7 @@
     {
       "date": "2026-12-25",
       "electricityOutages": 2,
-      "waterOutages": 1
+      "waterOutages": 13
     }
   ]
 }
