@@ -5,7 +5,25 @@
     "nameLatin": "Žitište",
     "branchCyrillic": "Зрењанин"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "63b33ed9e904",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Житиште",
+      "time": {
+        "start": "08:30",
+        "end": "09:30"
+      },
+      "streets": [
+        "Насељено место Банатски Двор"
+      ],
+      "reason": null,
+      "note": "Насељено место Банатски Двор",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

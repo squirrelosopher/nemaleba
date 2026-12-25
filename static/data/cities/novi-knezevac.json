@@ -5,7 +5,25 @@
     "nameLatin": "Novi Kneževac",
     "branchCyrillic": "Суботица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "68f43208333a",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Нови Кнежевац",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Санад: Светозара Марковића (од Ослобођења до Ђуре Јакшића), Бранка Радичевића (од Светозара Марковића према Хајдук Вељка), Хајдук Вељка (од Ослобођења до Ђуре Јакшића)."
+      ],
+      "reason": null,
+      "note": "Санад: Светозара Марковића (од Ослобођења до Ђуре Јакшића), Бранка Радичевића (од Светозара Марковића према Хајдук Вељка), Хајдук Вељка (од Ослобођења до Ђуре Јакшића).",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

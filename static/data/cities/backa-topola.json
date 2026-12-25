@@ -5,7 +5,59 @@
     "nameLatin": "Bačka Topola",
     "branchCyrillic": "Суботица"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "c079910e1541",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Бачка Топола",
+      "time": {
+        "start": "11:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске"
+      ],
+      "reason": null,
+      "note": "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "d74835d42ece",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Бачка Топола",
+      "time": {
+        "start": "13:00",
+        "end": "14:10"
+      },
+      "streets": [
+        "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске"
+      ],
+      "reason": null,
+      "note": "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    },
+    {
+      "id": "7eba6aac2265",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Бачка Топола",
+      "time": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске"
+      ],
+      "reason": null,
+      "note": "Б. Топола - део Светог СтеФана измедју Пере Сегединца и Охридске",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

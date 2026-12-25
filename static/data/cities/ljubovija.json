@@ -5,7 +5,27 @@
     "nameLatin": "Ljubovija",
     "branchCyrillic": "Лозница"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "6604a454ffd7",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-28",
+      "areaLabel": "Љубовија",
+      "time": {
+        "start": "09:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Торник",
+        "Доњи и Горњи Савковић",
+        "Оровичка Планина и Горње Кошље"
+      ],
+      "reason": null,
+      "note": "Торник, Доњи и Горњи Савковић, Оровичка Планина и Горње Кошље",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",

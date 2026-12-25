@@ -5,7 +5,25 @@
     "nameLatin": "Svrljig",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "c151d055e485",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-26",
+      "areaLabel": "Сврљиг",
+      "time": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "Села: Жељево, Ђуринац, ТС Победа, Рибаре, Белоиње, Црнољевица, Округлица, Гулијан, Лозан, Периш, Мирановачка кула, Мирановац, Гушевац, Манојлица, Влахово и Луково"
+      ],
+      "reason": null,
+      "note": "Села: Жељево, Ђуринац, ТС Победа, Рибаре, Белоиње, Црнољевица, Округлица, Гулијан, Лозан, Периш, Мирановачка кула, Мирановац, Гушевац, Манојлица, Влахово и Луково",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-26",
