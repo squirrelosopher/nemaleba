@@ -7,21 +7,6 @@
   },
   "outages": [
     {
-      "id": "3fb5404e5050",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-17",
-      "areaLabel": "Улица Тршћанска",
-      "time": {
-        "start": "10:00",
-        "end": "15:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "Обавештавамо Вас да ће дана 17.12.2026. године због радова на водоводној мрежи доћи до искључења воде у улици Тршћанској у периоду од 10 до 15 часова.",
-      "sourceUrl": "https://vodovod012.rs/vesti"
-    },
-    {
       "id": "cd230d11e618",
       "utility": "water",
       "kind": "emergency",
@@ -102,11 +87,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-26",
       "electricityOutages": 4,
@@ -249,6 +229,11 @@
     },
     {
       "date": "2026-12-24",
+      "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-25",
       "electricityOutages": 1,
       "waterOutages": 0
     }
