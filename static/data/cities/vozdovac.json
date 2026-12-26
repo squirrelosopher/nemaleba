@@ -24,7 +24,7 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "c2e322bc0aa2",
+      "id": "effbc571d7d2",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-25",
@@ -34,12 +34,12 @@
         "end": "22:00"
       },
       "streets": [
-        "Трише Кецлеровића 20 – Аутокоманда",
+        "Трише Кацлеровића 20 – Аутокоманда",
         "Ибрахима Бабовића 2 – Душановац",
         "Савеза бораца 36 – Бели Поток"
       ],
       "reason": null,
-      "note": "Вождовац: Трише Кецлеровића 20 – Аутокоманда, Ибрахима Бабовића 2 – Душановац, Савеза бораца 36 – Бели Поток",
+      "note": "Вождовац: Трише Кацлеровића 20 – Аутокоманда, Ибрахима Бабовића 2 – Душановац, Савеза бораца 36 – Бели Поток",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -95,11 +95,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-26",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-27",
       "electricityOutages": 3,
@@ -244,6 +239,11 @@
       "date": "2026-12-25",
       "electricityOutages": 1,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-26",
+      "electricityOutages": 1,
+      "waterOutages": 0
     }
   ]
 }

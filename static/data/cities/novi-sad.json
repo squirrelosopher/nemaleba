@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "0e93cdbbb1b8",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "12:00"
-      },
-      "streets": [
-        "Улица Ђорђа Сервицког бр. 2 и 2а"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Улица Ђорђа Сервицког бр. 2 и 2а.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-18-12-2026/",
-      "date": "2026-12-18"
-    },
-    {
       "id": "b07aece5a1ef",
       "utility": "water",
       "kind": "emergency",
@@ -771,11 +754,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-26",
-      "electricityOutages": 4,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-27",
       "electricityOutages": 8,
       "waterOutages": 0
@@ -919,6 +897,11 @@
       "date": "2026-12-25",
       "electricityOutages": 3,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-26",
+      "electricityOutages": 8,
+      "waterOutages": 0
     }
   ]
 }
