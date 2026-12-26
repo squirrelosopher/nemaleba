@@ -58,6 +58,23 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
+      "id": "bc32d8b1283e",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-26",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Булевар ослобођења бб ( угао Пастерове )"
+      ],
+      "reason": null,
+      "note": "Вождовац: Булевар ослобођења бб ( угао Пастерове )",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "fb0c894efb8f",
       "utility": "water",
       "kind": "emergency",
@@ -813,7 +830,7 @@
     {
       "date": "2026-12-26",
       "electricityOutages": 2,
-      "waterOutages": 7
+      "waterOutages": 8
     }
   ]
 }
