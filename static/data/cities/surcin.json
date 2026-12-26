@@ -24,23 +24,6 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "3c985ffce05b",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-26",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Манастир Фенек бб – Јаково"
-      ],
-      "reason": null,
-      "note": "Сурчин: Манастир Фенек бб – Јаково",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "d02b526fe17f",
       "utility": "electricity",
       "kind": "planned",
@@ -224,7 +207,7 @@
     {
       "date": "2026-12-26",
       "electricityOutages": 1,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }
