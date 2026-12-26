@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T08:10:56.782Z",
+  "generatedAt": "2026-12-26T09:11:49.631Z",
   "summary": {
     "date": "2026-12-26",
     "electricityOutages": 102,
-    "waterOutages": 20,
+    "waterOutages": 21,
     "affected": [
       {
         "id": "beograd",
@@ -362,6 +362,18 @@
         }
       },
       {
+        "id": "leskovac",
+        "nameCyrillic": "Лесковац",
+        "electricityOutages": 0,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-26": [
+            0,
+            1
+          ]
+        }
+      },
+      {
         "id": "loznica",
         "nameCyrillic": "Лозница",
         "electricityOutages": 1,
@@ -644,7 +656,7 @@
     {
       "date": "2026-12-26",
       "electricityOutages": 14,
-      "waterOutages": 12
+      "waterOutages": 13
     }
   ],
   "providers": [
@@ -1851,5 +1863,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-pancevo",
+      "utility": "water",
+      "cityIds": [
+        "pancevo"
+      ],
+      "lastReadAt": "2026-12-26T08:10:56.782Z",
+      "unavailableSince": "2026-12-26T09:11:49.631Z"
+    }
+  ]
 }
