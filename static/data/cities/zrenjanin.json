@@ -5,7 +5,23 @@
     "nameLatin": "Zrenjanin",
     "branchCyrillic": "Зрењанин"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "51a022d765ca",
+      "utility": "water",
+      "kind": "planned",
+      "areaLabel": "Лазарево",
+      "time": {
+        "start": null,
+        "end": "15:15"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "ЛАЗАРЕВО – радови на водоводној мрежи, прекид водоснабдевања у целом насељеном месту до 15:15 часова.",
+      "sourceUrl": "https://vikzr.rs/radovi-na-vodovodnoj-mrezi-na-dan-23-12-2026-godine/",
+      "date": "2026-12-23"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",
