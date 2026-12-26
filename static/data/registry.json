@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:11:16.640Z",
+  "generatedAt": "2026-12-26T20:11:21.246Z",
   "summary": {
     "date": "2026-12-26",
     "electricityOutages": 152,
@@ -2020,6 +2020,24 @@
       ],
       "lastReadAt": "2026-12-26T16:10:51.395Z",
       "unavailableSince": "2026-12-26T18:11:16.640Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-26T18:11:16.640Z",
+      "unavailableSince": "2026-12-26T20:11:21.246Z"
+    },
+    {
+      "providerId": "jkp-vodovod-uzice",
+      "utility": "water",
+      "cityIds": [
+        "uzice"
+      ],
+      "lastReadAt": "2026-12-26T18:11:16.640Z",
+      "unavailableSince": "2026-12-26T20:11:21.246Z"
     }
   ]
 }
