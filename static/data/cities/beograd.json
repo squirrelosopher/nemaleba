@@ -41,14 +41,14 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "7cb5c85be868",
+      "id": "01c7f30a3e63",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Барајево",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Велике Дубраве 18 – Вранић"
@@ -58,48 +58,32 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "b202b066a796",
+      "id": "fb0c894efb8f",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
-        "Ладна вода 18 – Винча"
-      ],
-      "reason": null,
-      "note": "Гроцка: Ладна вода 18 – Винча",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "d53a77bcb35a",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-26",
-      "areaLabel": "Гроцка",
-      "time": {
-        "start": null,
-        "end": "18:00"
-      },
-      "streets": [
+        "Ладна вода 18 – Винча",
         "Смедеревски пут бб (код хотела Радмиловац) – Винча"
       ],
       "reason": null,
-      "note": "Гроцка: Смедеревски пут бб (код хотела Радмиловац) – Винча",
+      "note": "Гроцка: Ладна вода 18 – Винча, Смедеревски пут бб (код хотела Радмиловац) – Винча",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "b22c6fe1f92c",
+      "id": "e8ce4c2168af",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Звездара",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Бранка Поповића 4 – Миријево"
@@ -109,14 +93,14 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "9688e3cd97d7",
+      "id": "aad29f686bbc",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Маршала Тита 42 – Вишњица"
@@ -126,14 +110,14 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "6d762282cd3a",
+      "id": "284cf355496b",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Венац Милице Вучетић Трепуше бб (испред XV гимназије)"
@@ -143,14 +127,14 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "262b72e5904a",
+      "id": "d3adb62cfe8b",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Стари град",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Змаја од Ноћаја 13"
@@ -160,14 +144,14 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "df256bba2f91",
+      "id": "9500cfc00b31",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-26",
       "areaLabel": "Чукарица",
       "time": {
         "start": null,
-        "end": "18:00"
+        "end": "22:00"
       },
       "streets": [
         "Карађорђева бб (угао Зорана Чаве Димитријевића) – Умка"
@@ -829,7 +813,7 @@
     {
       "date": "2026-12-26",
       "electricityOutages": 2,
-      "waterOutages": 8
+      "waterOutages": 7
     }
   ]
 }
