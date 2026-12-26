@@ -7,6 +7,43 @@
   },
   "outages": [
     {
+      "id": "16c1b76a6088",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "16:30",
+        "end": null
+      },
+      "streets": [
+        "Милорада Павића",
+        "Крањчевићевој",
+        "Љубице Хаџи Продановић",
+        "Панчевачких шампиона",
+        "Латица ружа",
+        "Олге Смедеревац",
+        "Козарачкој старој од Латица ружа до пруге"
+      ],
+      "reason": null,
+      "note": "Због хаварије на водоводној мрежи, данас у 16.30 часова дошло је до прекида водоснабдевања у следећим улицама: Милорада Павића, Крањчевићевој, Љубице Хаџи Продановић, Панчевачких шампиона, Латица ружа, Олге Смедеревац и Козарачкој старој од Латица ружа до пруге.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/21/21-12-2026/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "1cc7bf42a299",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": null,
+      "streets": [
+        "цело насељено место Омољица"
+      ],
+      "reason": null,
+      "note": "Због хаварије на водоводној мрежи, без воде је остало цело насељено место Омољица.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/24/24-12-2026/",
+      "date": "2026-12-24"
+    },
+    {
       "id": "1f0e0330779d",
       "utility": "electricity",
       "kind": "planned",
@@ -21,7 +58,7 @@
       ],
       "reason": null,
       "note": "Панчево: Жарка Зрењанина од ДР.Жарка Фогараша до Хемијског чишћења, Др.Жарка Фогараша 13-23 -непарна страна.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "4f4460fdd0a1",
@@ -38,7 +75,7 @@
       ],
       "reason": null,
       "note": "Панчево: Насеље Зеленгора, М.Горког од Нушићеве до Првомајске и Жарка Зрењанина 99-111.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
     },
     {
       "id": "6b29cab452de",
@@ -55,6 +92,23 @@
       ],
       "reason": null,
       "note": "Панчево: М.Горког од Нушићеве до Првомајске.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "c20ab2d8df2d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "09:00",
+        "end": "10:30"
+      },
+      "streets": [
+        "Панчево-Жарка Зрењанина непарна страна од В.Жестића до броја 97;Жарка Зрењанина парна странаа од броја 70 до броја 92;Нушићева;К.Марка од М.Горког до Рита"
+      ],
+      "reason": null,
+      "note": "Панчево-Жарка Зрењанина непарна страна од В.Жестића до броја 97;Жарка Зрењанина парна странаа од броја 70 до броја 92;Нушићева;К.Марка од М.Горког до Рита",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
     }
   ],

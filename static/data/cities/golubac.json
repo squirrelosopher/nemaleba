@@ -5,7 +5,25 @@
     "nameLatin": "Golubac",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "ec0efb2d870d",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Голубац",
+      "time": {
+        "start": "08:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Барич и Бикиње"
+      ],
+      "reason": null,
+      "note": "Барич и Бикиње",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",

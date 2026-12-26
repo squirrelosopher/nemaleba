@@ -52,23 +52,6 @@
       "sourceUrl": "https://vodovod012.rs/vesti"
     },
     {
-      "id": "df0d1b6aeb44",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Пожаревац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Моравска - код сточне пијаце"
-      ],
-      "reason": null,
-      "note": "Моравска - код сточне пијаце",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "99089365a0a0",
       "utility": "water",
       "kind": "emergency",
@@ -98,6 +81,23 @@
       ],
       "reason": null,
       "note": "Моравска - код сточне пијаце",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "028ce92f7166",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Костолац",
+      "time": {
+        "start": "08:00",
+        "end": "14:00"
+      },
+      "streets": [
+        "Савеза бораца и део Рударске"
+      ],
+      "reason": null,
+      "note": "Савеза бораца и део Рударске",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
     }
   ],

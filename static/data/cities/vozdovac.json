@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "55e64801175a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": "08:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5"
-      ],
-      "reason": null,
-      "note": "Насеље М.МОКРИ ЛУГ: БРАЋЕ МИЛИЋ: 5,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b6b5dc6e7f7d",
       "utility": "electricity",
       "kind": "planned",
@@ -38,7 +21,7 @@
       ],
       "reason": null,
       "note": "ЈОВЕ ИЛИЋА: 102, КОСТЕ ЈОВАНОВИЋА: 82,87, ПРИЛУЧКА: 4,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
       "id": "743603d90c93",
@@ -72,6 +55,23 @@
       ],
       "reason": null,
       "note": "Насеље РИПАЊ: ПАЛАНАЧКИ ПОТОК: 26,32,36,40-48,80,17,21-23,27-33,37А-39,47, ТИМОЧКИ ПУТ: 70-82,86-90,94,98-104А,21,25-25А,29-37,87,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "56526e12c86e",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": "08:30",
+        "end": "16:00"
+      },
+      "streets": [
+        "Насеље РИПАЊ: ПУТ ЗА ИВАНОВИЋЕ: 2-18,22,26-30,34-58,68-76Б,3В-17,21-27"
+      ],
+      "reason": null,
+      "note": "Насеље РИПАЊ: ПУТ ЗА ИВАНОВИЋЕ: 2-18,22,26-30,34-58,68-76Б,3В-17,21-27,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],

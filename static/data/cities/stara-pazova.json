@@ -5,7 +5,25 @@
     "nameLatin": "Stara Pazova",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "14e34023be16",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Стара Пазова",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Стара Пазова: ул.Светосавска од бр.36 до ул.Николе Момчиловића (парна страна)."
+      ],
+      "reason": null,
+      "note": "Стара Пазова: ул.Светосавска од бр.36 до ул.Николе Момчиловића (парна страна).",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",

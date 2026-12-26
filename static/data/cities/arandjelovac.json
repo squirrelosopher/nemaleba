@@ -7,41 +7,6 @@
   },
   "outages": [
     {
-      "id": "db891362c06a",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Аранђеловац",
-      "time": {
-        "start": "10:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Мариновац ТС Кастело.ТС Железничка станица"
-      ],
-      "reason": null,
-      "note": "Мариновац ТС Кастело.ТС Железничка станица",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "fbb71199fd3b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Аранђеловац",
-      "time": {
-        "start": "11:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Брезовац - Каменица",
-        "Брезовац - центар."
-      ],
-      "reason": null,
-      "note": "Брезовац - Каменица, Брезовац - центар.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "ffb8f6c8684e",
       "utility": "electricity",
       "kind": "planned",
@@ -58,6 +23,23 @@
       ],
       "reason": null,
       "note": "Брезовац Пријани,Брезовац Шумарци, Ветрило Трешњевица.",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "c929e045e49b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Аранђеловац",
+      "time": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Мариновац насеље око Аутопревоз Чачак"
+      ],
+      "reason": null,
+      "note": "Мариновац насеље око Аутопревоз Чачак",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],

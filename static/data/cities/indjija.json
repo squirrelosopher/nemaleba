@@ -5,7 +5,25 @@
     "nameLatin": "Inđija",
     "branchCyrillic": "Рума"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "8593d27e329c",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Инђија",
+      "time": {
+        "start": "08:00",
+        "end": "08:30"
+      },
+      "streets": [
+        "Инђија: ул.Сремск"
+      ],
+      "reason": null,
+      "note": "Инђија: ул.Сремск",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_3_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",

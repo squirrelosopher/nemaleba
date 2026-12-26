@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "4ba7ae2f31df",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Врачар",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "МИЛЕШЕВСКА: ББ, ТОМАША ЈЕЖА: 2-6,14"
-      ],
-      "reason": null,
-      "note": "МИЛЕШЕВСКА: ББ, ТОМАША ЈЕЖА: 2-6,14,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "7381823ea6f4",
       "utility": "water",
       "kind": "planned",
@@ -40,6 +23,23 @@
       "reason": null,
       "note": "Због планираних радова на водоводној мрежи на општини Врачар, у уторак, 29. децембра 2026. године, од 08.30 до 18 сати, без воде ће остати потрошачи у: \n \n Метохијској улици од Велимира Тодоровића до Грчића Миленка и \n Улици Николе Стефановића од Грчића Миленка до Данила Киша. \n \n За најнужније потребе за пијаћом водом обезбеђена је ауто-цистерна.\n\nМолимо потрошаче да припреме неопходну залиху воде за пиће и основне потребе.",
       "sourceUrl": "https://www.bvk.rs/planirani-radovi/"
+    },
+    {
+      "id": "14504ffe732b",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Врачар",
+      "time": {
+        "start": "09:00",
+        "end": "16:00"
+      },
+      "streets": [
+        "ХАЏИ-ЂЕРИНА: 26-28, ТРНСКА: 8,12-18Ф/8,22-24,28-30А,3,13-19,23-29"
+      ],
+      "reason": null,
+      "note": "ХАЏИ-ЂЕРИНА: 26-28, ТРНСКА: 8,12-18Ф/8,22-24,28-30А,3,13-19,23-29,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
   "history": [

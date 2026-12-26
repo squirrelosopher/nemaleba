@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "566ebf69bdd9",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Рековац",
-      "time": {
-        "start": "08:30",
-        "end": "15:30"
-      },
-      "streets": [
-        "Део села Вукмановац"
-      ],
-      "reason": null,
-      "note": "Део села Вукмановац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "81cb17834d64",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-25",
-      "areaLabel": "Рековац",
-      "time": {
-        "start": "09:00",
-        "end": "14:30"
-      },
-      "streets": [
-        "Део села Ратковић"
-      ],
-      "reason": null,
-      "note": "Део села Ратковић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "14ec214289d3",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Део села Вукмановац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "5ab9b3993c29",
@@ -72,6 +38,23 @@
       ],
       "reason": null,
       "note": "Део села Вукмановац",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "961a3788d5a8",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Рековац",
+      "time": {
+        "start": "09:00",
+        "end": "14:30"
+      },
+      "streets": [
+        "Део села Беочић"
+      ],
+      "reason": null,
+      "note": "Део села Беочић",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_3_Iskljucenja.htm"
     }
   ],
