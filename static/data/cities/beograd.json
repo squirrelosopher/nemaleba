@@ -383,6 +383,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
+      "id": "43b76e6bbda4",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-28",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Мештровићева 30"
+      ],
+      "reason": null,
+      "note": "Вождовац: Мештровићева 30",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "b5a3330c333e",
       "utility": "electricity",
       "kind": "planned",

@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T16:11:29.024Z",
+  "generatedAt": "2026-12-27T18:11:10.794Z",
   "summary": {
     "date": "2026-12-27",
     "electricityOutages": 148,
-    "waterOutages": 17,
+    "waterOutages": 18,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 34,
-        "waterOutages": 14,
+        "waterOutages": 15,
         "days": {
           "2026-12-28": [
             11,
-            2
+            3
           ],
           "2026-12-29": [
             13,
@@ -2015,16 +2015,6 @@
       "unavailableSince": "2026-12-27T16:11:29.024Z"
     },
     {
-      "providerId": "jkp-vodovod-ruma",
-      "utility": "water",
-      "cityIds": [
-        "irig",
-        "ruma"
-      ],
-      "lastReadAt": "2026-12-27T14:11:26.195Z",
-      "unavailableSince": "2026-12-27T16:11:29.024Z"
-    },
-    {
       "providerId": "jkp-vodovod-indjija",
       "utility": "water",
       "cityIds": [
@@ -2077,15 +2067,6 @@
       ],
       "lastReadAt": "2026-12-27T08:11:24.947Z",
       "unavailableSince": "2026-12-27T09:11:25.992Z"
-    },
-    {
-      "providerId": "jkp-vodovod-krusevac",
-      "utility": "water",
-      "cityIds": [
-        "krusevac"
-      ],
-      "lastReadAt": "2026-12-27T14:11:26.195Z",
-      "unavailableSince": "2026-12-27T16:11:29.024Z"
     },
     {
       "providerId": "jkp-vodovod-uzice",
