@@ -3,47 +3,67 @@
     "entries": 154,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.904Z",
+    "lastReadAt": "2026-12-27T09:11:25.964Z",
     "readableEntries": 154
   },
   "jkp-vik-kragujevac": {
     "entries": 217,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.904Z",
+    "lastReadAt": "2026-12-27T09:11:25.964Z",
     "readableEntries": 217
   },
   "bvk-beograd": {
     "entries": 14,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.905Z",
+    "lastReadAt": "2026-12-27T09:11:25.964Z",
     "readableEntries": 14
   },
   "jkp-vik-novi-sad": {
-    "entries": 45,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://www.vikns.rs/wp-json/wp/v2/posts?categories=43&per_page=20&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.905Z",
     "readableEntries": 45
   },
   "jkp-naissus-nis": {
-    "entries": 72,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://jkpnaissus.co.rs/wp-json/wp/v2/posts?categories=42&per_page=15&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.905Z",
     "readableEntries": 72
   },
   "jkp-vodovod-pancevo": {
-    "entries": 15,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://www.vodovodpa.rs/wp-json/wp/v2/posts?categories=7&per_page=15&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.905Z",
     "readableEntries": 15
   },
   "jkp-vodovod-sremska-mitrovica": {
-    "entries": 15,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://www.vodovodsm.rs/wp-json/wp/v2/posts?categories=17&per_page=15&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.905Z",
     "readableEntries": 15
@@ -52,33 +72,53 @@
     "entries": 23,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.906Z",
+    "lastReadAt": "2026-12-27T09:11:25.965Z",
     "readableEntries": 23
   },
   "jkp-vodovod-indjija": {
-    "entries": 19,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://vodovodindjija.co.rs/wp-json/wp/v2/posts?categories=1&per_page=12&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.906Z",
     "readableEntries": 19
   },
   "jkp-vodovod-bor": {
-    "entries": 6,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://vodovodbor.com/wp-json/wp/v2/posts?categories=22&per_page=6&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.906Z",
     "readableEntries": 6
   },
   "jkp-gornji-milanovac": {
-    "entries": 1,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://jkpgm.rs/wp-json/wp/v2/posts?categories=23&per_page=10&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.906Z",
     "readableEntries": 1
   },
   "jkp-vik-zrenjanin": {
-    "entries": 12,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://vikzr.rs/wp-json/wp/v2/posts?categories=113&per_page=12&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.965Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.906Z",
     "readableEntries": 12
@@ -87,12 +127,17 @@
     "entries": 14,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.906Z",
+    "lastReadAt": "2026-12-27T09:11:25.966Z",
     "readableEntries": 14
   },
   "jp-vodovod-vranje": {
-    "entries": 17,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://vodovodvranje.rs/wp-json/wp/v2/posts?categories=8&per_page=15&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.966Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.906Z",
     "readableEntries": 17
@@ -101,26 +146,36 @@
     "entries": 0,
     "lastNonEmpty": "2026-12-26",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.907Z",
+    "lastReadAt": "2026-12-27T09:11:25.966Z",
     "readableEntries": 0
   },
   "jkp-vodovod-pozarevac": {
     "entries": 10,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.907Z",
+    "lastReadAt": "2026-12-27T09:11:25.966Z",
     "readableEntries": 10
   },
   "jp-jedinstvo-kladovo": {
-    "entries": 6,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://jedinstvojp.rs/wp-json/wp/v2/posts?categories=14&per_page=12&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.966Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.907Z",
     "readableEntries": 6
   },
   "jkp-vodovod-cacak": {
-    "entries": 1,
+    "entries": 0,
     "lastNonEmpty": "2026-12-27",
+    "unreadable": [
+      "a firewall's waiting page came back for https://vodovodca.rs/wp-json/wp/v2/posts?categories=3&per_page=12&_fields=link,date,title,content"
+    ],
+    "fault": "unreachable",
+    "unreadableSince": "2026-12-27T09:11:25.966Z",
     "lastComplete": "2026-12-27",
     "lastReadAt": "2026-12-27T08:11:24.907Z",
     "readableEntries": 1
@@ -129,14 +184,14 @@
     "entries": 118,
     "lastNonEmpty": "2026-12-27",
     "lastComplete": "2026-12-27",
-    "lastReadAt": "2026-12-27T08:11:24.907Z",
+    "lastReadAt": "2026-12-27T09:11:25.966Z",
     "readableEntries": 118
   },
   "jkp-vodovod-uzice": {
     "entries": 0,
     "lastNonEmpty": "2026-12-27",
     "unreadable": [
-      "fetch failed (UND_ERR_CONNECT_TIMEOUT) for https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1"
+      "a firewall's waiting page came back for https://www.vodovod-ue.co.rs/vesti/aktuelnosti_1"
     ],
     "fault": "unreachable",
     "unreadableSince": "2026-12-27T08:11:24.907Z",
