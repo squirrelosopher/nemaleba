@@ -7,48 +7,31 @@
   },
   "outages": [
     {
-      "id": "0d1f87f6e749",
+      "id": "c4ca90ed1f8d",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Барајево",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Београдска 6 – Бељина"
+        "Слободана Пенезића Крцуна 84 – Гунцате"
       ],
       "reason": null,
-      "note": "Барајево: Београдска 6 – Бељина",
+      "note": "Барајево: Слободана Пенезића Крцуна 84 – Гунцате",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "6fde1bcf376a",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-27",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Булевар ослобођења бб (код цркве)"
-      ],
-      "reason": null,
-      "note": "Вождовац: Булевар ослобођења бб (код цркве)",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "1bfd929535b6",
+      "id": "44ceb86ab181",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
         "Живка Живковића 4г – Лештане"
@@ -58,101 +41,117 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "010b3005211f",
+      "id": "2abfdbf2f21e",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Земун",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Палићка 2д – Батајница"
+        "Бертрандла Расела 11 – Земун поље"
       ],
       "reason": null,
-      "note": "Земун: Палићка 2д – Батајница",
+      "note": "Земун: Бертрандла Расела 11 – Земун поље",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "1d08a0a078c8",
+      "id": "4c7d28ec4aa6",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-27",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Добановачка 2а – Ледине"
+      ],
+      "reason": null,
+      "note": "Нови Београд: Добановачка 2а – Ледине",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "2ce856af23cd",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Цвијићева бб (код Нис пумпе)",
         "Драгослава Срејовића 23"
       ],
       "reason": null,
-      "note": "Палилула: Цвијићева бб (код Нис пумпе), Драгослава Срејовића 23",
+      "note": "Палилула: Драгослава Срејовића 23",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "ccb359e7beb4",
+      "id": "c29c76dd35b5",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Водице 38",
         "17. октобра 104б – Кијево"
       ],
       "reason": null,
-      "note": "Раковица: Водице 38, 17. октобра 104б – Кијево",
+      "note": "Раковица: 17. октобра 104б – Кијево",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "5ad009982232",
+      "id": "b8d62a8b306c",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Стари град",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Кнеза Симе Марковића бб (испред Аустријске амбасаде)"
+        "Краљице Наталије 29",
+        "Дунавски кеј 1"
       ],
       "reason": null,
-      "note": "Стари град: Кнеза Симе Марковића бб (испред Аустријске амбасаде)",
+      "note": "Стари град: Краљице Наталије 29, Дунавски кеј 1",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "ac01937ea8d7",
+      "id": "1a46c696000d",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Сурчин",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Јна 142 – Јаково"
+        "Братства и јединства 2"
       ],
       "reason": null,
-      "note": "Сурчин: Јна 142 – Јаково",
+      "note": "Сурчин: Братства и јединства 2",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "d74118d7e99d",
+      "id": "474b390b1a52",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-27",
       "areaLabel": "Чукарица",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
         "Краљевачких жртава 47 – Жарково"
