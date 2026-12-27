@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "d3adb62cfe8b",
+      "id": "5ad009982232",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "areaLabel": "Стари град",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Змаја од Ноћаја 13"
+        "Кнеза Симе Марковића бб (испред Аустријске амбасаде)"
       ],
       "reason": null,
-      "note": "Стари град: Змаја од Ноћаја 13",
+      "note": "Стари град: Кнеза Симе Марковића бб (испред Аустријске амбасаде)",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-27",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

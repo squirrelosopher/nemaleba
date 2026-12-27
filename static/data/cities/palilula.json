@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "aad29f686bbc",
+      "id": "1d08a0a078c8",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Маршала Тита 42 – Вишњица"
+        "Цвијићева бб (код Нис пумпе)",
+        "Драгослава Срејовића 23"
       ],
       "reason": null,
-      "note": "Палилула: Маршала Тита 42 – Вишњица",
+      "note": "Палилула: Цвијићева бб (код Нис пумпе), Драгослава Срејовића 23",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -56,7 +57,7 @@
       ],
       "reason": null,
       "note": "Насеље ВИШ.БАЊА: НОВА 110: 2-12,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
     },
     {
       "id": "2405becd418d",
@@ -73,6 +74,23 @@
       ],
       "reason": null,
       "note": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: ББ,ББ,34-36Д, ЗАГЕ МАЛИВУК УЛИЦА 2: 15-17,",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_2_Iskljucenja.htm"
+    },
+    {
+      "id": "ecbaa451ba12",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б, Насеље Крњача: МЛАДЕНА МИЛОВАНОВИЋА: 10"
+      ],
+      "reason": null,
+      "note": "Насеље БГ-КРЊАЧА: ПАРТИЗАНСКИ БЛОК УЛИЦА 1: 8Б, Насеље Крњача: МЛАДЕНА МИЛОВАНОВИЋА: 10,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_3_Iskljucenja.htm"
     }
   ],
@@ -225,7 +243,7 @@
     {
       "date": "2026-12-27",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

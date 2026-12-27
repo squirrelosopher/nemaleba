@@ -7,21 +7,20 @@
   },
   "outages": [
     {
-      "id": "fb0c894efb8f",
+      "id": "1bfd929535b6",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Ладна вода 18 – Винча",
-        "Смедеревски пут бб (код хотела Радмиловац) – Винча"
+        "Живка Живковића 4г – Лештане"
       ],
       "reason": null,
-      "note": "Гроцка: Ладна вода 18 – Винча, Смедеревски пут бб (код хотела Радмиловац) – Винча",
+      "note": "Гроцка: Живка Живковића 4г – Лештане",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -174,7 +173,7 @@
     {
       "date": "2026-12-27",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

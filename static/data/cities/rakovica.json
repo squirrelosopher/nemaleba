@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "284cf355496b",
+      "id": "ccb359e7beb4",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Венац Милице Вучетић Трепуше бб (испред XV гимназије)"
+        "Водице 38",
+        "17. октобра 104б – Кијево"
       ],
       "reason": null,
-      "note": "Раковица: Венац Милице Вучетић Трепуше бб (испред XV гимназије)",
+      "note": "Раковица: Водице 38, 17. октобра 104б – Кијево",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-27",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

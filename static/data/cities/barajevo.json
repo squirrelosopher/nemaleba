@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "01c7f30a3e63",
+      "id": "0d1f87f6e749",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "areaLabel": "Барајево",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Велике Дубраве 18 – Вранић"
+        "Београдска 6 – Бељина"
       ],
       "reason": null,
-      "note": "Барајево: Велике Дубраве 18 – Вранић",
+      "note": "Барајево: Београдска 6 – Бељина",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-27",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
