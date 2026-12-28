@@ -247,7 +247,7 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "e4269ecabb53",
+      "id": "9dc4b0f2d1d1",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-28",
@@ -258,12 +258,12 @@
       },
       "streets": [
         "Мештровићева 30",
-        "Драгице Кончар бб ( угао Заплањске )",
+        "Драгице Кончар бб (угао Заплањске)",
         "Булевар ослобођења 309",
         "Војводе Степе 634"
       ],
       "reason": null,
-      "note": "Вождовац: Мештровићева 30, Драгице Кончар бб ( угао Заплањске ), Булевар ослобођења 309, Војводе Степе 634",
+      "note": "Вождовац: Мештровићева 30, Драгице Кончар бб (угао Заплањске), Булевар ослобођења 309, Војводе Степе 634",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -334,6 +334,23 @@
       ],
       "reason": null,
       "note": "Земун: Капетана Радича Петровића 43, Марка Николића 3",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "1a8986511ef8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-28",
+      "areaLabel": "Земун",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Светосавска 5"
+      ],
+      "reason": null,
+      "note": "Земун: Светосавска 5",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -1034,7 +1051,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 11,
-      "waterOutages": 13
+      "waterOutages": 14
     }
   ]
 }

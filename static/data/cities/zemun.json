@@ -25,6 +25,23 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
+      "id": "1a8986511ef8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-28",
+      "areaLabel": "Земун",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Светосавска 5"
+      ],
+      "reason": null,
+      "note": "Земун: Светосавска 5",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "86ce3befd12b",
       "utility": "electricity",
       "kind": "planned",
@@ -191,7 +208,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 0,
-      "waterOutages": 1
+      "waterOutages": 2
     }
   ]
 }
