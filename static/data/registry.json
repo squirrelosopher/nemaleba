@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T05:11:14.825Z",
+  "generatedAt": "2026-12-28T06:10:47.984Z",
   "summary": {
     "date": "2026-12-28",
     "electricityOutages": 144,
-    "waterOutages": 8,
+    "waterOutages": 14,
     "affected": [
       {
         "id": "beograd",
@@ -54,6 +54,18 @@
           "2026-12-29": [
             3,
             0
+          ]
+        }
+      },
+      {
+        "id": "kragujevac",
+        "nameCyrillic": "Крагујевац",
+        "electricityOutages": 0,
+        "waterOutages": 6,
+        "days": {
+          "2026-12-28": [
+            0,
+            6
           ]
         }
       },
@@ -744,7 +756,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 84,
-      "waterOutages": 5
+      "waterOutages": 11
     }
   ],
   "providers": [
@@ -1951,15 +1963,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-28T04:10:53.811Z",
-      "unavailableSince": "2026-12-28T05:11:14.825Z"
-    }
-  ]
+  "unavailable": []
 }
