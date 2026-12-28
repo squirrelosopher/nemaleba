@@ -41,6 +41,44 @@
       "reason": null,
       "note": "улица Косовска",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "10b430b51c20",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-29",
+      "areaLabel": "Ћуприја",
+      "time": {
+        "start": "09:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "улице:Царице Милице",
+        "Церска(од Његошеве до краја)",
+        "Пролетерских Бригада(од ул.Раваничке ка железничкој станици)",
+        "Нова Раваничка",
+        "Булевар ВЈ(од бр.50 до ул.Филипа Вишњића)"
+      ],
+      "reason": null,
+      "note": "улице:Царице Милице,Церска(од Његошеве до краја),Пролетерских Бригада(од ул.Раваничке ка железничкој станици),Нова Раваничка,Булевар ВЈ(од бр.50 до ул.Филипа Вишњића)",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "9d42eaf38098",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Ћуприја",
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "streets": [
+        "викенд насеље Латовица"
+      ],
+      "reason": null,
+      "note": "викенд насеље Латовица",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_2_Iskljucenja.htm"
     }
   ],
   "history": [

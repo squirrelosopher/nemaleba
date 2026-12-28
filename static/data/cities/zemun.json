@@ -7,24 +7,6 @@
   },
   "outages": [
     {
-      "id": "7e3f0e5d1227",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-28",
-      "areaLabel": "Земун",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Капетана Радича Петровића 43",
-        "Марка Николића 3"
-      ],
-      "reason": null,
-      "note": "Земун: Капетана Радича Петровића 43, Марка Николића 3",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "1a8986511ef8",
       "utility": "water",
       "kind": "emergency",
@@ -208,7 +190,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 0,
-      "waterOutages": 2
+      "waterOutages": 1
     }
   ]
 }

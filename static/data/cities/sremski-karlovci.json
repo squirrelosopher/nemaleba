@@ -5,7 +5,26 @@
     "nameLatin": "Sremski Karlovci",
     "branchCyrillic": "Нови Сад"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "501ceb33d257",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Сремски Карловци",
+      "time": {
+        "start": "10:30",
+        "end": "11:30"
+      },
+      "streets": [
+        "\"Сремски Карловци ; Делови Следећих улица: Петроварадинска, Симе Милутиновића Сарајлије, Јована Поповића, Ул. Дока 2",
+        "\""
+      ],
+      "reason": null,
+      "note": "\"Сремски Карловци ; Делови Следећих улица: Петроварадинска, Симе Милутиновића Сарајлије, Јована Поповића, Ул. Дока 2,\r\n\"",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-29",
