@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T09:10:52.432Z",
+  "generatedAt": "2026-12-28T10:11:27.515Z",
   "summary": {
     "date": "2026-12-28",
     "electricityOutages": 144,
-    "waterOutages": 38,
+    "waterOutages": 39,
     "affected": [
       {
         "id": "beograd",
@@ -542,6 +542,18 @@
           "2026-12-29": [
             1,
             0
+          ]
+        }
+      },
+      {
+        "id": "leskovac",
+        "nameCyrillic": "Лесковац",
+        "electricityOutages": 0,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-29": [
+            0,
+            1
           ]
         }
       },
@@ -1999,5 +2011,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-28T09:10:52.432Z",
+      "unavailableSince": "2026-12-28T10:11:27.515Z"
+    }
+  ]
 }
