@@ -338,7 +338,59 @@
       ],
       "reason": null,
       "note": "Део насељеног места Липовац.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "df6121334f18",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Велики Купци (од Шогоља до Себечевачког пута)",
+        "Шогољ"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 28.12.2026.године од 08.00 до 15.00 часова без воде ће бити Мудраковац - Жртава фашизма и пратеће улице; Велики Купци (од Шогоља до Себечевачког пута), Шогољ; Текије.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "dae99ce7de9b",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Текије"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 28.12.2026.године од 08.00 до 15.00 часова без воде ће бити Мудраковац - Жртава фашизма и пратеће улице; Велики Купци (од Шогоља до Себечевачког пута), Шогољ; Текије.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "12bdfb25a274",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Мудраковац",
+      "streets": [
+        "Жртава фашизма и пратеће улице"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 28.12.2026.године од 08.00 до 15.00 часова без воде ће бити Мудраковац - Жртава фашизма и пратеће улице; Велики Купци (од Шогоља до Себечевачког пута), Шогољ; Текије.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-28"
     }
   ],
   "history": [
@@ -490,7 +542,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 3
     }
   ]
 }

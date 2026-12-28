@@ -58,7 +58,7 @@
       ],
       "reason": null,
       "note": "Панчево: Жарка Зрењанина од ДР.Жарка Фогараша до Хемијског чишћења, Др.Жарка Фогараша 13-23 -непарна страна.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "4f4460fdd0a1",
@@ -75,7 +75,24 @@
       ],
       "reason": null,
       "note": "Панчево: Насеље Зеленгора, М.Горког од Нушићеве до Првомајске и Жарка Зрењанина 99-111.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "3e7ac1098dfb",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Панчево",
+      "time": {
+        "start": "09:00",
+        "end": null
+      },
+      "streets": [
+        "Oслобођења, на потезу од Улице Јосифа Маринковића до Улице Kнеза Михаила Обреновића"
+      ],
+      "reason": null,
+      "note": "Због радова на водоводној мрежи, данас ће од 9 часова, па до завршетка радова, без воде остати потрошачи у Улици Oслобођења, на потезу од Улице Јосифа Маринковића до Улице Kнеза Михаила Обреновића.",
+      "sourceUrl": "https://www.vodovodpa.rs/2026/12/28/28-12-2026/",
+      "date": "2026-12-28"
     },
     {
       "id": "6b29cab452de",
@@ -92,7 +109,7 @@
       ],
       "reason": null,
       "note": "Панчево: М.Горког од Нушићеве до Првомајске.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "c20ab2d8df2d",
@@ -109,7 +126,7 @@
       ],
       "reason": null,
       "note": "Панчево-Жарка Зрењанина непарна страна од В.Жестића до броја 97;Жарка Зрењанина парна странаа од броја 70 до броја 92;Нушићева;К.Марка од М.Горког до Рита",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_2_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
     }
   ],
   "history": [
@@ -261,7 +278,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

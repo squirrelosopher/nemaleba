@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T06:10:47.984Z",
+  "generatedAt": "2026-12-28T07:11:18.620Z",
   "summary": {
     "date": "2026-12-28",
     "electricityOutages": 144,
-    "waterOutages": 14,
+    "waterOutages": 18,
     "affected": [
       {
         "id": "beograd",
@@ -86,6 +86,22 @@
         }
       },
       {
+        "id": "pancevo",
+        "nameCyrillic": "Панчево",
+        "electricityOutages": 4,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-28": [
+            3,
+            1
+          ],
+          "2026-12-29": [
+            1,
+            0
+          ]
+        }
+      },
+      {
         "id": "aleksandrovac",
         "nameCyrillic": "Александровац",
         "electricityOutages": 4,
@@ -98,18 +114,14 @@
         }
       },
       {
-        "id": "pancevo",
-        "nameCyrillic": "Панчево",
-        "electricityOutages": 4,
-        "waterOutages": 0,
+        "id": "krusevac",
+        "nameCyrillic": "Крушевац",
+        "electricityOutages": 1,
+        "waterOutages": 3,
         "days": {
           "2026-12-28": [
-            3,
-            0
-          ],
-          "2026-12-29": [
             1,
-            0
+            3
           ]
         }
       },
@@ -510,18 +522,6 @@
         }
       },
       {
-        "id": "krusevac",
-        "nameCyrillic": "Крушевац",
-        "electricityOutages": 1,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-28": [
-            1,
-            0
-          ]
-        }
-      },
-      {
         "id": "loznica",
         "nameCyrillic": "Лозница",
         "electricityOutages": 1,
@@ -756,7 +756,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 84,
-      "waterOutages": 11
+      "waterOutages": 15
     }
   ],
   "providers": [
@@ -1963,5 +1963,33 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2026-12-28T06:10:47.984Z",
+      "unavailableSince": "2026-12-28T07:11:18.620Z"
+    },
+    {
+      "providerId": "jkp-vodovod-cacak",
+      "utility": "water",
+      "cityIds": [
+        "cacak"
+      ],
+      "lastReadAt": "2026-12-28T06:10:47.984Z",
+      "unavailableSince": "2026-12-28T07:11:18.620Z"
+    },
+    {
+      "providerId": "jkp-vodovod-uzice",
+      "utility": "water",
+      "cityIds": [
+        "uzice"
+      ],
+      "lastReadAt": "2026-12-28T06:10:47.984Z",
+      "unavailableSince": "2026-12-28T07:11:18.620Z"
+    }
+  ]
 }
