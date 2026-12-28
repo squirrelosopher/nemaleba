@@ -24,6 +24,23 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
+      "id": "ea71564a81a8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-28",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Владете Ковачевића 7а – Топчидерско брдо"
+      ],
+      "reason": null,
+      "note": "Савски венац: Владете Ковачевића 7а – Топчидерско брдо",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
       "id": "d3aec7652afe",
       "utility": "water",
       "kind": "planned",
@@ -207,7 +224,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

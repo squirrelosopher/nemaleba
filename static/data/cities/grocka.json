@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "44ceb86ab181",
+      "id": "d25f73a8f76f",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Живка Живковића 4г – Лештане"
+        "Авнојска 10 – Калуђерица",
+        "Забранска 23 – Лештане"
       ],
       "reason": null,
-      "note": "Гроцка: Живка Живковића 4г – Лештане",
+      "note": "Гроцка: Авнојска 10 – Калуђерица, Забранска 23 – Лештане",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

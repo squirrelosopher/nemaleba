@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "4c7d28ec4aa6",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-27",
-      "areaLabel": "Нови Београд",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Добановачка 2а – Ледине"
-      ],
-      "reason": null,
-      "note": "Нови Београд: Добановачка 2а – Ледине",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "12c8f5c03bc2",
       "utility": "electricity",
       "kind": "planned",
@@ -39,6 +22,24 @@
       "reason": null,
       "note": "ТОШИН БУНАР: 159-159А,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "6bb7941fff05",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-28",
+      "areaLabel": "Нови Београд",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Виноградска 48 – Бежанија",
+        "Исмета Мујазиновића 21 – Бежанијска коса"
+      ],
+      "reason": null,
+      "note": "Нови Београд:  Виноградска 48 – Бежанија, Исмета Мујазиновића 21 – Бежанијска коса",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
@@ -190,7 +191,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

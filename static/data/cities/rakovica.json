@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "c29c76dd35b5",
+      "id": "a5ac7f0fbe39",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "17. октобра 104б – Кијево"
+        "Српских ударних бригада 21 – Кошутњак",
+        "Миљаковачке стазе 24ђ – Миљаковац"
       ],
       "reason": null,
-      "note": "Раковица: 17. октобра 104б – Кијево",
+      "note": "Раковица: Српских ударних бригада 21 – Кошутњак, Миљаковачке стазе 24ђ – Миљаковац",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-28",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
