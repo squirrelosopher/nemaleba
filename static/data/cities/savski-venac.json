@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "926017e55a09",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-28",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "УЖИЧКА: 41Б"
-      ],
-      "reason": null,
-      "note": "УЖИЧКА: 41Б,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "6e8554f926e6",
       "utility": "water",
       "kind": "emergency",
@@ -223,7 +206,7 @@
     },
     {
       "date": "2026-12-28",
-      "electricityOutages": 1,
+      "electricityOutages": 0,
       "waterOutages": 1
     }
   ]
