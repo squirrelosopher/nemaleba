@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "c4ca90ed1f8d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-27",
-      "areaLabel": "Барајево",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Слободана Пенезића Крцуна 84 – Гунцате"
-      ],
-      "reason": null,
-      "note": "Барајево: Слободана Пенезића Крцуна 84 – Гунцате",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "44ceb86ab181",
       "utility": "water",
       "kind": "emergency",
@@ -124,23 +107,6 @@
       ],
       "reason": null,
       "note": "Стари град: Краљице Наталије 29, Дунавски кеј 1",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "1a46c696000d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-27",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Братства и јединства 2"
-      ],
-      "reason": null,
-      "note": "Сурчин: Братства и јединства 2",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -383,7 +349,7 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
     },
     {
-      "id": "43b76e6bbda4",
+      "id": "76896fe2c6a3",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-28",
@@ -393,10 +359,11 @@
         "end": "15:00"
       },
       "streets": [
-        "Мештровићева 30"
+        "Мештровићева 30",
+        "Драгице Кончар бб ( угао Заплањске )"
       ],
       "reason": null,
-      "note": "Вождовац: Мештровићева 30",
+      "note": "Вождовац: Мештровићева 30, Драгице Кончар бб ( угао Заплањске )",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -861,11 +828,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-28",
-      "electricityOutages": 3,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-29",
       "electricityOutages": 3,
       "waterOutages": 0
@@ -1009,6 +971,11 @@
       "date": "2026-12-27",
       "electricityOutages": 0,
       "waterOutages": 9
+    },
+    {
+      "date": "2026-12-28",
+      "electricityOutages": 11,
+      "waterOutages": 3
     }
   ]
 }

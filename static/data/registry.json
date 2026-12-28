@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T20:11:26.516Z",
+  "generatedAt": "2026-12-28T03:11:21.349Z",
   "summary": {
-    "date": "2026-12-27",
-    "electricityOutages": 148,
-    "waterOutages": 18,
+    "date": "2026-12-28",
+    "electricityOutages": 144,
+    "waterOutages": 8,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 34,
-        "waterOutages": 15,
+        "waterOutages": 6,
         "days": {
           "2026-12-28": [
             11,
@@ -22,23 +22,15 @@
           "2026-12-30": [
             10,
             0
-          ],
-          "2026-12-27": [
-            0,
-            9
           ]
         }
       },
       {
         "id": "novi-sad",
         "nameCyrillic": "Нови Сад",
-        "electricityOutages": 18,
+        "electricityOutages": 14,
         "waterOutages": 2,
         "days": {
-          "2026-12-27": [
-            4,
-            0
-          ],
           "2026-12-28": [
             9,
             2
@@ -542,18 +534,6 @@
         }
       },
       {
-        "id": "nis",
-        "nameCyrillic": "Ниш",
-        "electricityOutages": 0,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-27": [
-            0,
-            1
-          ]
-        }
-      },
-      {
         "id": "osecina",
         "nameCyrillic": "Осечина",
         "electricityOutages": 1,
@@ -616,11 +596,6 @@
     ]
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "electricityOutages": 12,
-      "waterOutages": 2
-    },
     {
       "date": "2026-11-29",
       "electricityOutages": 10,
@@ -765,6 +740,11 @@
       "date": "2026-12-27",
       "electricityOutages": 4,
       "waterOutages": 10
+    },
+    {
+      "date": "2026-12-28",
+      "electricityOutages": 84,
+      "waterOutages": 5
     }
   ],
   "providers": [
@@ -1980,24 +1960,6 @@
       ],
       "lastReadAt": "2026-12-27T08:11:24.947Z",
       "unavailableSince": "2026-12-27T09:11:25.992Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-27T08:11:24.947Z",
-      "unavailableSince": "2026-12-27T09:11:25.992Z"
-    },
-    {
-      "providerId": "jkp-vodovod-uzice",
-      "utility": "water",
-      "cityIds": [
-        "uzice"
-      ],
-      "lastReadAt": "2026-12-27T07:11:22.609Z",
-      "unavailableSince": "2026-12-27T08:11:24.947Z"
     }
   ]
 }

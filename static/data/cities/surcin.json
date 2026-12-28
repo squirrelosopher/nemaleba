@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "1a46c696000d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-27",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Братства и јединства 2"
-      ],
-      "reason": null,
-      "note": "Сурчин: Братства и јединства 2",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "d02b526fe17f",
       "utility": "electricity",
       "kind": "planned",
@@ -76,11 +59,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-28",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-11-29",
       "electricityOutages": 0,
@@ -225,6 +203,11 @@
       "date": "2026-12-27",
       "electricityOutages": 0,
       "waterOutages": 1
+    },
+    {
+      "date": "2026-12-28",
+      "electricityOutages": 1,
+      "waterOutages": 0
     }
   ]
 }
