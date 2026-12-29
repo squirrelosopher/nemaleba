@@ -5,7 +5,27 @@
     "nameLatin": "Kikinda",
     "branchCyrillic": "Зрењанин"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "5e3e53ff9828",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Кикинда",
+      "time": {
+        "start": "09:00",
+        "end": "10:00"
+      },
+      "streets": [
+        "Башаид",
+        "ул.Бранислава Нушића од ул.Раше Лазаревића до ул.Војвођанске",
+        "ул.Бранка Радичевића од ул.Жарка Зрењанина до ул.Јове Јуришина"
+      ],
+      "reason": null,
+      "note": "Башаид, ул.Бранислава Нушића од ул.Раше Лазаревића до ул.Војвођанске, ул.Бранка Радичевића од ул.Жарка Зрењанина до ул.Јове Јуришина",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-30",

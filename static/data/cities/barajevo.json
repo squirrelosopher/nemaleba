@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "cabecf194da0",
+      "id": "41354674df21",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-29",
       "areaLabel": "Барајево",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Лоле Рибара 60 – Мељак"
+        "7.јула 8 – Мељак",
+        "Маршала Тита 47 – Мељак"
       ],
       "reason": null,
-      "note": "Барајево: Лоле Рибара 60 – Мељак",
+      "note": "Барајево: 7.јула 8 – Мељак, Маршала Тита 47 – Мељак",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],

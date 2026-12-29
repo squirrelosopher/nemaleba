@@ -22,24 +22,6 @@
       "reason": null,
       "note": "Насеље ЗЕМУН: ДЕСНА ОБАЛА ДУНАВА: бб,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "737fc28cc105",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-29",
-      "areaLabel": "Земун",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Јована Стојсављевића 39 – Нова Галеника",
-        "Браће Михаиловић-Трипић 35 – Батајница"
-      ],
-      "reason": null,
-      "note": "Земун: Јована Стојсављевића 39 – Нова Галеника, Браће Михаиловић-Трипић 35 – Батајница",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
@@ -191,7 +173,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 1,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }

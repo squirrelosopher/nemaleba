@@ -992,6 +992,32 @@
       "dateNotStated": true
     },
     {
+      "id": "b57ed29f7cc1",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "делови улица Звечанске",
+        "Штросмајерове",
+        "Симе Матавуља",
+        "Косовске",
+        "Каменичког виса",
+        "Драинчеве",
+        "Драгољуба Станковића – Турјанца и Генерала Милојка Лешјанина (57",
+        "58",
+        "60",
+        "72);"
+      ],
+      "reason": null,
+      "note": "делови улица Звечанске, Штросмајерове, Симе Матавуља, Косовске, Каменичког виса, Драинчеве, Драгољуба Станковића – Турјанца и Генерала Милојка Лешјанина (57,58,60,72);",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
       "id": "74146097e8a2",
       "utility": "electricity",
       "kind": "planned",
@@ -1006,6 +1032,26 @@
       ],
       "reason": null,
       "note": "Део улице Станоја Главаша",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "7a8765dda033",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Медијана",
+      "time": {
+        "start": "10:00",
+        "end": "13:00"
+      },
+      "streets": [
+        "делови улица Страхинића Бана (2",
+        "4) и Вожда Карађорђа (11",
+        "66",
+        "бб);"
+      ],
+      "reason": null,
+      "note": "делови улица Страхинића Бана (2,4) и Вожда Карађорђа (11,66, бб);",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
     }
   ],
