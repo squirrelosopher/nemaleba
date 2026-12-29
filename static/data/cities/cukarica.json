@@ -7,27 +7,6 @@
   },
   "outages": [
     {
-      "id": "70bd416aac3d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-28",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Лазара Кујунџића бб (код ОМВ пумпе) – Баново брдо",
-        "Јана Колара 7 – Баново брдо",
-        "Карађорђева бб – Умка",
-        "Аце Николића бб – Остружница",
-        "Породице Недељковић бб – Сремчица"
-      ],
-      "reason": null,
-      "note": "Чукарица: Лазара Кујунџића бб (код ОМВ пумпе) – Баново брдо, Јана Колара 7 – Баново брдо, Карађорђева бб – Умка, Аце Николића бб – Остружница, Породице Недељковић бб – Сремчица",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "c51e92be5d5e",
       "utility": "electricity",
       "kind": "planned",
@@ -77,6 +56,24 @@
       "reason": null,
       "note": "Насеље ЖЕЛЕЗНИК: БРАЋЕ ЛУКИЋА: 66-66А,74,78-86А,63-67Д,71-83А,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "3eb311ff8dc5",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-29",
+      "areaLabel": "Чукарица",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Димитрија Аврамовића 34 – Церак",
+        "Добривоја Јовановића 5.део бр.5б – Велика Моштаница"
+      ],
+      "reason": null,
+      "note": "Чукарица: Димитрија Аврамовића 34 – Церак, Добривоја Јовановића 5.део бр.5б – Велика Моштаница",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
@@ -228,7 +225,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 3,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

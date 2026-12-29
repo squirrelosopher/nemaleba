@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "19575324f21d",
+      "id": "1977e8c946d7",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "areaLabel": "Стари град",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Генерала Лешјанина 12"
+        "Џорџа Вашингтона 26"
       ],
       "reason": null,
-      "note": "Стари град: Генерала Лешјанина 12",
+      "note": "Стари град: Џорџа Вашингтона 26",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

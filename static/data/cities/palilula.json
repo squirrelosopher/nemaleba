@@ -25,24 +25,6 @@
       "sourceUrl": "https://www.bvk.rs/planirani-radovi/"
     },
     {
-      "id": "a5e246493487",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-28",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Вишњичка 91а – Роспи ћуприја",
-        "Лоле Рибара 35 – Борча"
-      ],
-      "reason": null,
-      "note": "Палилула: Вишњичка 91а – Роспи ћуприја, Лоле Рибара 35 – Борча",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "706e9a66bff0",
       "utility": "electricity",
       "kind": "planned",
@@ -75,6 +57,25 @@
       "reason": null,
       "note": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: ББ,ББ,34-36Д, ЗАГЕ МАЛИВУК УЛИЦА 2: 15-17,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "bc76ff0d00af",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-29",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Здравка Челара 6",
+        "Дунавска бб (угао Жоржа Клемансоа)",
+        "Братства и јединства 127 – Борча"
+      ],
+      "reason": null,
+      "note": "Палилула: Здравка Челара 6, Дунавска бб (угао Жоржа Клемансоа), Братства и јединства 127 – Борча",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
       "id": "ecbaa451ba12",
@@ -260,7 +261,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

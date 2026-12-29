@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "6c08b2566b77",
+      "id": "cabecf194da0",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "areaLabel": "Барајево",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Обршинска 7а – Гунцате"
+        "Лоле Рибара 60 – Мељак"
       ],
       "reason": null,
-      "note": "Барајево: Обршинска 7а – Гунцате",
+      "note": "Барајево: Лоле Рибара 60 – Мељак",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

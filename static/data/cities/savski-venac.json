@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "6e8554f926e6",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-28",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Ресавска 38"
-      ],
-      "reason": null,
-      "note": "Савски венац: Ресавска 38",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "d3aec7652afe",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Савски венац",
-      "time": {
-        "start": "08:30",
-        "end": "18:00"
-      },
-      "streets": [
-        "Улици др Војислава Стојановића"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи на општини Савски венац, у уторак, 29. децембра 2026. године, од 08.30 до 18 сати, без воде ће остати потрошачи у Улици др Војислава Стојановића. \n За најнужније потребе за пијаћом водом обезбеђена је ауто-цистерна.\n\nМолимо потрошаче да припреме неопходну залиху воде за пиће и основне потребе.",
-      "sourceUrl": "https://www.bvk.rs/planirani-radovi/"
-    },
-    {
       "id": "99f8f223b4cd",
       "utility": "electricity",
       "kind": "planned",
@@ -56,6 +22,23 @@
       "reason": null,
       "note": "БАЛКАНСКА: 52, НЕМАЊИНА: 3-5,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "2bd316775ded",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-29",
+      "areaLabel": "Савски венац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Косте Главинића 33"
+      ],
+      "reason": null,
+      "note": "Савски венац: Косте Главинића 33",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [

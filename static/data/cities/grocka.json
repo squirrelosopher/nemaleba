@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "929a9897a992",
+      "id": "8cc32e572cbc",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Цара Лазара 2б – Калуђерица"
+        "Саве Ковачевића 98 – Лештане",
+        "Душана Петровића Шанета 12 – Лештане"
       ],
       "reason": null,
-      "note": "Гроцка: Цара Лазара 2б – Калуђерица",
+      "note": "Гроцка: Саве Ковачевића 98 – Лештане, Душана Петровића Шанета 12 – Лештане",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
