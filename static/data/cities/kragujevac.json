@@ -7,210 +7,6 @@
   },
   "outages": [
     {
-      "id": "bc4e66dfba6b",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Аеродром",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Атинска"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Аеродром, ул. Атинска ( од 08:00 до 12:00 часова ), поправка уличне линије.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "b1e4752edcb8",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Вашариште",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Краља Милана четвртог"
-      ],
-      "reason": "поправка затварача",
-      "note": "Вашариште, ул. Краља Милана четвртог ( од 08:00 до 12:00 часова ), поправка затварача.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "16fc670bdb41",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Лепеница",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Саве Немањића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Лепеница, ул. Саве Немањића ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "ec9add540221",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "08:00",
-        "end": "12:00"
-      },
-      "streets": [
-        "Нате Радуловић"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Хаваријска искључења на дан 21.12.2026. \n \n Станово, ул. Нате Радуловић ( од 08:00 до 12:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "2b50cbd0dad9",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Денино брдо",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "угао Симе Марковића – Симе Лозанића"
-      ],
-      "reason": "поправка затварача",
-      "note": "Денино брдо, угао Симе Марковића – Симе Лозанића ( од 12:00 до 16:00 часова ), поправка затварача.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "39117b684bbd",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Лепеница",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Шумадијска"
-      ],
-      "reason": "поправка хидранта",
-      "note": "Лепеница, ул. Шумадијска ( од 12:00 до 16:00 часова ), поправка хидранта.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "758e4c26bc18",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Пивара",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Драгослава Стефановића"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Пивара, ул. Драгослава Стефановића ( од 12:00 до 16:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "ffcbcc869add",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "12:00",
-        "end": "16:00"
-      },
-      "streets": [
-        "Бранка Ћопића 6"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Станово, ул. Бранка Ћопића 6 ( од 12:00 до 16:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "4d918bb46f41",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Бресница",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Београдског батаљона"
-      ],
-      "reason": "поправка кућног прикључка",
-      "note": "Бресница, ул. Београдског батаљона ( од 16:00 до 19:00 часова ), поправка кућног прикључка.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "b6c1d13524cd",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Пивара",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "угао Капетана Лукића – Хаџи Проданова"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Пивара, угао Капетана Лукића – Хаџи Проданова ( од 16:00 до 19:00 часова ), поправка уличне линије.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "45ac8464e925",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Станово",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Бранка Ћопића код гробља"
-      ],
-      "reason": "поправка уличне линије",
-      "note": "Станово, ул. Бранка Ћопића код гробља ( од 16:00 до 19:00 часова ), поправка уличне линије.",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "ae85e18cf298",
-      "utility": "water",
-      "kind": "emergency",
-      "sourceUrl": "https://jkpvik-kg.com/havarijska-iskljucenja-21-12-2026/",
-      "areaLabel": "Центар",
-      "time": {
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "streets": [
-        "Карађорђева"
-      ],
-      "reason": "квар у шахти",
-      "note": "Центар, ул. Карађорђева ( од 16:00 до 19:00 часова ), квар у шахти.",
-      "date": "2026-12-21"
-    },
-    {
       "id": "6896256fc433",
       "utility": "water",
       "kind": "emergency",
@@ -1097,11 +893,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-29",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-30",
       "electricityOutages": 4,
       "waterOutages": 9
@@ -1245,6 +1036,11 @@
       "date": "2026-12-28",
       "electricityOutages": 0,
       "waterOutages": 6
+    },
+    {
+      "date": "2026-12-29",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }

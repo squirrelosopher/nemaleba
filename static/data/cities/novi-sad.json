@@ -7,74 +7,6 @@
   },
   "outages": [
     {
-      "id": "b07aece5a1ef",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "17:00"
-      },
-      "streets": [
-        "Ковиљска улица"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Ковиљска улица.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "7bc19cbbdc34",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "13:00"
-      },
-      "streets": [
-        "Улица Сомборска рампа и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица Сомборска рампа и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "9504b5445efa",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Живојина Ћулума и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Живојина Ћулума и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "47c662f71150",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Руменка",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Фејеш Кларе Мире и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Фејеш Кларе Мире и околне улице у Руменки.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-21-12-2026/",
-      "date": "2026-12-21"
-    },
-    {
       "id": "c7083301beb8",
       "utility": "water",
       "kind": "planned",
@@ -813,11 +745,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-29",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-11-30",
       "electricityOutages": 11,
       "waterOutages": 2
@@ -961,6 +888,11 @@
       "date": "2026-12-28",
       "electricityOutages": 9,
       "waterOutages": 5
+    },
+    {
+      "date": "2026-12-29",
+      "electricityOutages": 6,
+      "waterOutages": 0
     }
   ]
 }
