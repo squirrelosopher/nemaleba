@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:11:22.306Z",
+  "generatedAt": "2026-12-29T20:10:58.053Z",
   "summary": {
     "date": "2026-12-29",
     "electricityOutages": 151,
@@ -9,7 +9,7 @@
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 29,
-        "waterOutages": 13,
+        "waterOutages": 14,
         "days": {
           "2026-12-29": [
             16,
@@ -17,7 +17,7 @@
           ],
           "2026-12-30": [
             13,
-            0
+            1
           ]
         }
       },
@@ -630,18 +630,6 @@
         }
       },
       {
-        "id": "leskovac",
-        "nameCyrillic": "Лесковац",
-        "electricityOutages": 0,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-29": [
-            0,
-            1
-          ]
-        }
-      },
-      {
         "id": "lucani",
         "nameCyrillic": "Лучани",
         "electricityOutages": 1,
@@ -924,7 +912,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 89,
-      "waterOutages": 35
+      "waterOutages": 34
     }
   ],
   "providers": [
@@ -2131,15 +2119,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-gornji-milanovac",
-      "utility": "water",
-      "cityIds": [
-        "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-29T16:10:49.058Z",
-      "unavailableSince": "2026-12-29T18:11:22.306Z"
-    }
-  ]
+  "unavailable": []
 }

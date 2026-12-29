@@ -375,7 +375,7 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "6e55972dc968",
+      "id": "e8f8049ca884",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-29",
@@ -385,11 +385,10 @@
         "end": "22:00"
       },
       "streets": [
-        "Војводе Влаховића 18",
-        "Војводе Степе 634 – Кумодраж"
+        "Војводе Влаховића 18"
       ],
       "reason": null,
-      "note": "Вождовац: Војводе Влаховића 18, Војводе Степе 634 – Кумодраж",
+      "note": "Вождовац: Војводе Влаховића 18",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
@@ -784,6 +783,23 @@
       "reason": null,
       "note": "Насеље Рудовци засеок Колонија",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_1_Iskljucenja.htm"
+    },
+    {
+      "id": "c19723e8fb07",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-30",
+      "areaLabel": "Вождовац",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Војводе Степе 634 – Кумодраж"
+      ],
+      "reason": null,
+      "note": "Вождовац: Војводе Степе 634 – Кумодраж",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
