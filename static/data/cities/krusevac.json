@@ -356,6 +356,41 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
     },
     {
+      "id": "e271a7bf2bfe",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Крушевац",
+      "streets": [
+        "Колонија 14. октобра"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 29.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Колонија 14. октобра; Читлук - Цара Лазара (од стоваришта „Пламен“ до школе), Јустина Поповића.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "67530a3bdf9f",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Читлук",
+      "streets": [
+        "Цара Лазара (од стоваришта „Пламен“ до школе)",
+        "Јустина Поповића"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 29.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Колонија 14. октобра; Читлук - Цара Лазара (од стоваришта „Пламен“ до школе), Јустина Поповића.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-29"
+    },
+    {
       "id": "40d190f7bbb6",
       "utility": "electricity",
       "kind": "planned",
@@ -542,7 +577,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 4,
-      "waterOutages": 0
+      "waterOutages": 2
     }
   ]
 }
