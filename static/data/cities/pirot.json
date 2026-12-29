@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "38a62fcf58c3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-28",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "08:30",
-        "end": "10:00"
-      },
-      "streets": [
-        "Бела"
-      ],
-      "reason": null,
-      "note": "Бела",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9039f2c4a267",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-28",
-      "areaLabel": "Пирот",
-      "time": {
-        "start": "10:30",
-        "end": "14:00"
-      },
-      "streets": [
-        "Улазна Грађевина"
-      ],
-      "reason": null,
-      "note": "Улазна Грађевина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "a5c313dd4e3f",
       "utility": "electricity",
       "kind": "planned",
@@ -55,7 +21,7 @@
       ],
       "reason": null,
       "note": "Петровац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "8874d096eea4",
@@ -72,7 +38,7 @@
       ],
       "reason": null,
       "note": "Део улице Танаско Рајић",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_0_Iskljucenja.htm"
     }
   ],
   "history": [
