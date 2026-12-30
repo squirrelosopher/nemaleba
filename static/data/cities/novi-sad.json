@@ -7,91 +7,6 @@
   },
   "outages": [
     {
-      "id": "c7083301beb8",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "07:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "насеље Ветерник"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи без воде ће од 7 до 17 сати бити насеље Ветерник.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "38b4949c77bd",
-      "utility": "water",
-      "kind": "planned",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": "09:00",
-        "end": "10:00"
-      },
-      "streets": [
-        "Поповица и Парагово"
-      ],
-      "reason": null,
-      "note": "Због планираних радова Електродистрибуције Нови Сад, без воде ће од 9 до 10 сати бити Поповица и Парагово.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "d0b150672faf",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Горње ливаде"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 15 сати бити Горње ливаде.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "021d3a893c04",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "17:00"
-      },
-      "streets": [
-        "Пејићеви салаши и Ченеј"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 17 сати бити Пејићеви салаши и Ченеј.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "5b3d08051fd3",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Нови Сад",
-      "time": {
-        "start": null,
-        "end": "14:00"
-      },
-      "streets": [
-        "Улица Коче Васиљевића и околне улице"
-      ],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 14 сати бити Улица Коче Васиљевића и околне улице.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/na%d1%98ava-radova-za-utorak-22-12-2026/",
-      "date": "2026-12-22"
-    },
-    {
       "id": "ae8d84c76a44",
       "utility": "water",
       "kind": "planned",
@@ -580,11 +495,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-30",
-      "electricityOutages": 11,
-      "waterOutages": 2
-    },
-    {
       "date": "2026-12-01",
       "electricityOutages": 1,
       "waterOutages": 4
@@ -727,6 +637,11 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 6,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-30",
+      "electricityOutages": 7,
       "waterOutages": 0
     }
   ]
