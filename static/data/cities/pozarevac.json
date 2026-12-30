@@ -37,23 +37,6 @@
       "sourceUrl": "https://vodovod012.rs/vesti"
     },
     {
-      "id": "028ce92f7166",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Костолац",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Савеза бораца и део Рударске"
-      ],
-      "reason": null,
-      "note": "Савеза бораца и део Рударске",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "4d53ffdce1cf",
       "utility": "water",
       "kind": "planned",
@@ -83,7 +66,7 @@
       ],
       "reason": null,
       "note": "Стари Костолац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "ace7c1b838f1",
@@ -100,7 +83,7 @@
       ],
       "reason": null,
       "note": "Дрмно",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "4883770462c3",
@@ -117,7 +100,7 @@
       ],
       "reason": null,
       "note": "Моравска - код сточне пијаце",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "6d0c907aba2e",
@@ -134,7 +117,22 @@
       ],
       "reason": null,
       "note": "Моравска 83-101 и 58-88 са бочним улицама",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_1_Iskljucenja.htm"
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "4c24f9de01af",
+      "utility": "water",
+      "kind": "planned",
+      "date": "2026-12-30",
+      "areaLabel": "Улица Боже Димитријевића, Улица Немање Томића са околним улицама, Улица Радмиле Трифуновић",
+      "time": {
+        "start": "11:00",
+        "end": "16:00"
+      },
+      "streets": [],
+      "reason": null,
+      "note": "Обавештавамо Вас да ће дана 30.12.2026. године због радова на мрежи доћи до искључења воде у улицама Боже Димитријевића, Немање Томића са околним улицама и Радмиле Трифуновић у периоду од 11 до 16 часова.",
+      "sourceUrl": "https://vodovod012.rs/vesti"
     }
   ],
   "history": [
@@ -286,7 +284,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 4,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

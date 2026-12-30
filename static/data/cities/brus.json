@@ -5,42 +5,7 @@
     "nameLatin": "Brus",
     "branchCyrillic": "Крушевац"
   },
-  "outages": [
-    {
-      "id": "97a2a1f4e393",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Брус",
-      "time": {
-        "start": "08:30",
-        "end": "14:30"
-      },
-      "streets": [
-        "Део насељеног места Боранци (Ковизле)"
-      ],
-      "reason": null,
-      "note": "Део насељеног места Боранци (Ковизле)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "111860fc93df",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Брус",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Део Рендаре - Циганска Река"
-      ],
-      "reason": null,
-      "note": "Део Рендаре - Циганска Река",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-12-01",

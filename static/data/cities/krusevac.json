@@ -266,42 +266,6 @@
       "date": "2026-12-28"
     },
     {
-      "id": "c9db3394900f",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Део насељеног места Паруновац",
-        "улица Димитрија Туцовића са попречним улицама."
-      ],
-      "reason": null,
-      "note": "Део насељеног места Паруновац, улица Димитрија Туцовића са попречним улицама.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "9dd34f16a838",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Насељена места Мајево",
-        "Суваја и Ћелије."
-      ],
-      "reason": null,
-      "note": "Насељена места Мајево, Суваја и Ћелије.",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "e271a7bf2bfe",
       "utility": "water",
       "kind": "emergency",
@@ -337,41 +301,57 @@
       "date": "2026-12-29"
     },
     {
-      "id": "40d190f7bbb6",
-      "utility": "electricity",
+      "id": "03179d458e05",
+      "utility": "water",
       "kind": "planned",
-      "date": "2026-12-29",
-      "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:30",
-        "end": "14:30"
-      },
+      "areaLabel": "Јасички пут",
       "streets": [
-        "Улице Војника Стојадина Мирковића",
-        "Бошка Југовића",
-        "Хероја Милана Тепића",
-        "Мике Аласа и Михајла Пупина у насељу Липовац"
+        "улица поред \"Бип\" пиваре"
       ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
       "reason": null,
-      "note": "Улице Војника Стојадина Мирковића, Бошка Југовића, Хероја Милана Тепића, Мике Аласа и Михајла Пупина у насељу Липовац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Због израде водоводног прикључка дана 30.12.2026.године од 08.00 до 15.00 часова без воде ће бити Јасички пут – улица поред \"Бип\" пиваре.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-30"
     },
     {
-      "id": "98533390c928",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-29",
+      "id": "5ece278e2481",
+      "utility": "water",
+      "kind": "emergency",
       "areaLabel": "Крушевац",
-      "time": {
-        "start": "08:30",
-        "end": "13:00"
-      },
       "streets": [
-        "Део насељеног места Петина (према манастиру и викенд насеље)"
+        "Вучак",
+        "старо село"
       ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
       "reason": null,
-      "note": "Део насељеног места Петина (према манастиру и викенд насеље)",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
+      "note": "Због санације квара на водоводној мрежи дана 30.12.2026.године од 08.00 до 15.00 часова без воде ће бити Читлук - Цара Лазара (од стоваришта „Пламен“ до школе), Јустина Поповића; Вучак, старо село.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "422d9bfe1218",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Читлук",
+      "streets": [
+        "Цара Лазара (од стоваришта „Пламен“ до школе)",
+        "Јустина Поповића"
+      ],
+      "time": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи дана 30.12.2026.године од 08.00 до 15.00 часова без воде ће бити Читлук - Цара Лазара (од стоваришта „Пламен“ до школе), Јустина Поповића; Вучак, старо село.",
+      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
+      "date": "2026-12-30"
     }
   ],
   "history": [
@@ -523,7 +503,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 3
     }
   ]
 }
