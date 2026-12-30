@@ -7,23 +7,6 @@
   },
   "outages": [
     {
-      "id": "33aef8ce5369",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": "08:30",
-        "end": "16:00"
-      },
-      "streets": [
-        "Насеље РИПАЊ: БРЂАНСКА: 140-144А,148-150,154,158-160А,164-166,121-137"
-      ],
-      "reason": null,
-      "note": "Насеље РИПАЊ: БРЂАНСКА: 140-144А,148-150,154,158-160А,164-166,121-137,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
       "id": "b79d2feefb61",
       "utility": "electricity",
       "kind": "planned",
@@ -224,7 +207,7 @@
     },
     {
       "date": "2026-12-30",
-      "electricityOutages": 3,
+      "electricityOutages": 2,
       "waterOutages": 1
     }
   ]
