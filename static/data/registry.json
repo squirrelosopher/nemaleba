@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:11:18.592Z",
+  "generatedAt": "2026-12-30T04:11:23.499Z",
   "summary": {
     "date": "2026-12-30",
     "electricityOutages": 62,
@@ -479,7 +479,7 @@
     {
       "date": "2026-12-29",
       "electricityOutages": 89,
-      "waterOutages": 34
+      "waterOutages": 35
     },
     {
       "date": "2026-12-30",
@@ -1697,24 +1697,6 @@
       "utility": "water",
       "cityIds": [
         "gornji-milanovac"
-      ],
-      "lastReadAt": "2026-12-29T20:10:58.053Z",
-      "unavailableSince": "2026-12-30T03:11:18.592Z"
-    },
-    {
-      "providerId": "jkp-vodovod-cacak",
-      "utility": "water",
-      "cityIds": [
-        "cacak"
-      ],
-      "lastReadAt": "2026-12-29T20:10:58.053Z",
-      "unavailableSince": "2026-12-30T03:11:18.592Z"
-    },
-    {
-      "providerId": "jkp-vodovod-uzice",
-      "utility": "water",
-      "cityIds": [
-        "uzice"
       ],
       "lastReadAt": "2026-12-29T20:10:58.053Z",
       "unavailableSince": "2026-12-30T03:11:18.592Z"
