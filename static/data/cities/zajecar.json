@@ -5,7 +5,25 @@
     "nameLatin": "Zaječar",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "61a51f4eb713",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-31",
+      "areaLabel": "Зајечар",
+      "time": {
+        "start": "09:00",
+        "end": "11:00"
+      },
+      "streets": [
+        "Замена бројила код потрошача у Вражогрнцу"
+      ],
+      "reason": null,
+      "note": "Замена бројила код потрошача у Вражогрнцу",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-01",

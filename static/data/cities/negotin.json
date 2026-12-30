@@ -5,7 +5,25 @@
     "nameLatin": "Negotin",
     "branchCyrillic": "Зајечар"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "7ce957cdb251",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2026-12-31",
+      "areaLabel": "Неготин",
+      "time": {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      "streets": [
+        "Село Чубра и викенд насеље Буково"
+      ],
+      "reason": null,
+      "note": "Село Чубра и викенд насеље Буково",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Nis_Dan_1_Iskljucenja.htm"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-01",

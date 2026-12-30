@@ -39,23 +39,6 @@
       "reason": null,
       "note": "Насеље СУРЧИН: БРАЋЕ НИКОЛИЋ: 2-12,18-22Б,46-46а,19б-21а, ЦИГИНЕ ЧЕТЕ: 55-57,61, ЂУРЂЕВДАНСКА: 5В,11, КОВАЧКА: 3, КРУШЕДОЛСКА: 4-28,1-35, ВОЈВОЂАНСКА: 2-4,10-14,18-26А,30-46,1-15,19-23,27-33, ЖАРКА САМАРЏИЋА: 2-18,22-42,46,50-58,1-5,11-41,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "b36944a66542",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-30",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Вожда Карађорђа 195 – Јаково"
-      ],
-      "reason": null,
-      "note": "Сурчин: Вожда Карађорђа 195 – Јаково",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
@@ -207,7 +190,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 2,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }

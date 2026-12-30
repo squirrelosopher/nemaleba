@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T12:11:25.220Z",
+  "generatedAt": "2026-12-30T14:11:29.023Z",
   "summary": {
     "date": "2026-12-30",
-    "electricityOutages": 62,
+    "electricityOutages": 65,
     "waterOutages": 40,
     "affected": [
       {
@@ -190,6 +190,22 @@
         }
       },
       {
+        "id": "ruma",
+        "nameCyrillic": "Рума",
+        "electricityOutages": 1,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-31": [
+            1,
+            0
+          ],
+          "2026-12-30": [
+            0,
+            1
+          ]
+        }
+      },
+      {
         "id": "babusnica",
         "nameCyrillic": "Бабушница",
         "electricityOutages": 1,
@@ -220,6 +236,18 @@
         "waterOutages": 0,
         "days": {
           "2026-12-30": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "id": "zajecar",
+        "nameCyrillic": "Зајечар",
+        "electricityOutages": 1,
+        "waterOutages": 0,
+        "days": {
+          "2026-12-31": [
             1,
             0
           ]
@@ -298,6 +326,18 @@
         }
       },
       {
+        "id": "negotin",
+        "nameCyrillic": "Неготин",
+        "electricityOutages": 1,
+        "waterOutages": 0,
+        "days": {
+          "2026-12-31": [
+            1,
+            0
+          ]
+        }
+      },
+      {
         "id": "rekovac",
         "nameCyrillic": "Рековац",
         "electricityOutages": 1,
@@ -306,18 +346,6 @@
           "2026-12-30": [
             1,
             0
-          ]
-        }
-      },
-      {
-        "id": "ruma",
-        "nameCyrillic": "Рума",
-        "electricityOutages": 0,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-30": [
-            0,
-            1
           ]
         }
       },
@@ -1741,13 +1769,13 @@
   ],
   "unavailable": [
     {
-      "providerId": "jkp-gornji-milanovac",
+      "providerId": "jkp-vodovod-cacak",
       "utility": "water",
       "cityIds": [
-        "gornji-milanovac"
+        "cacak"
       ],
-      "lastReadAt": "2026-12-30T09:10:55.380Z",
-      "unavailableSince": "2026-12-30T10:11:32.677Z"
+      "lastReadAt": "2026-12-30T12:11:25.220Z",
+      "unavailableSince": "2026-12-30T14:11:29.023Z"
     }
   ]
 }
