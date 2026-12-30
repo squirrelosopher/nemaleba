@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T08:11:54.306Z",
+  "generatedAt": "2026-12-30T09:10:55.380Z",
   "summary": {
     "date": "2026-12-30",
     "electricityOutages": 62,
-    "waterOutages": 36,
+    "waterOutages": 37,
     "affected": [
       {
         "id": "beograd",
@@ -30,6 +30,18 @@
         }
       },
       {
+        "id": "novi-sad",
+        "nameCyrillic": "Нови Сад",
+        "electricityOutages": 7,
+        "waterOutages": 2,
+        "days": {
+          "2026-12-30": [
+            7,
+            2
+          ]
+        }
+      },
+      {
         "id": "kragujevac",
         "nameCyrillic": "Крагујевац",
         "electricityOutages": 0,
@@ -38,18 +50,6 @@
           "2026-12-30": [
             0,
             8
-          ]
-        }
-      },
-      {
-        "id": "novi-sad",
-        "nameCyrillic": "Нови Сад",
-        "electricityOutages": 7,
-        "waterOutages": 1,
-        "days": {
-          "2026-12-30": [
-            7,
-            1
           ]
         }
       },
@@ -532,7 +532,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 61,
-      "waterOutages": 36
+      "waterOutages": 37
     }
   ],
   "providers": [
@@ -1739,24 +1739,5 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": [
-    {
-      "providerId": "jkp-vodovod-pancevo",
-      "utility": "water",
-      "cityIds": [
-        "pancevo"
-      ],
-      "lastReadAt": "2026-12-30T06:10:53.685Z",
-      "unavailableSince": "2026-12-30T07:11:40.177Z"
-    },
-    {
-      "providerId": "jkp-vodovod-uzice",
-      "utility": "water",
-      "cityIds": [
-        "uzice"
-      ],
-      "lastReadAt": "2026-12-30T06:10:53.685Z",
-      "unavailableSince": "2026-12-30T07:11:40.177Z"
-    }
-  ]
+  "unavailable": []
 }
