@@ -5,7 +5,27 @@
     "nameLatin": "Zemun",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "58f0670e01d5",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-30",
+      "areaLabel": "Земун",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Капетана Радича Петровића 43",
+        "Белегишка 20 – Батајница",
+        "Крњешевачка 105 – Угриновци"
+      ],
+      "reason": null,
+      "note": "Земун: Капетана Радича Петровића 43, Белегишка 20 – Батајница, Крњешевачка 105 – Угриновци",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-01",
@@ -155,7 +175,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

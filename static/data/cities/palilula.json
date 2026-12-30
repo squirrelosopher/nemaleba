@@ -7,42 +7,6 @@
   },
   "outages": [
     {
-      "id": "507b6996bad8",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-28",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": "08:00",
-        "end": "22:00"
-      },
-      "streets": [
-        "у: Вишњичкој улици од Сланачког пута до Дунавског брега",
-        "Насеље Вишњица"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи на општини Палилула, у понедељак, 28. децембра 2026. године, од 8 до 22 сата, без воде ће остати потрошачи у: \n \n Вишњичкој улици од Сланачког пута до Дунавског брега и \n Насеље Вишњица. \n \n За најнужније потребе за пијаћом водом обезбеђене су ауто-цистерне.\n\nМолимо потрошаче да припреме неопходну залиху воде за пиће и основне потребе.",
-      "sourceUrl": "https://www.bvk.rs/planirani-radovi/"
-    },
-    {
-      "id": "e1c5ffa36277",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-29",
-      "areaLabel": "Палилула",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Војводе Добрњца 28",
-        "Панчевачки пут бб – Крњача"
-      ],
-      "reason": null,
-      "note": "Палилула:  Војводе Добрњца 28, Панчевачки пут бб – Крњача",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "ecbaa451ba12",
       "utility": "electricity",
       "kind": "planned",
@@ -75,6 +39,25 @@
       "reason": null,
       "note": "Насеље БГ-КРЊАЧА: ПАНЧЕВАЧКИ ПУТ: 148А-150,121-127А,131-137,",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "a97af00b59b8",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2026-12-30",
+      "areaLabel": "Палилула",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Дунавска бб (угао Жоржа Клемансоа)",
+        "Пера Ћетковића 37а – Карабурма",
+        "Куманичка бб – Борча"
+      ],
+      "reason": null,
+      "note": "Палилула:  Дунавска бб (угао Жоржа Клемансоа), Пера Ћетковића 37а – Карабурма, Куманичка бб – Борча",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
@@ -226,7 +209,7 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 2,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

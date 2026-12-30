@@ -7,40 +7,6 @@
   },
   "outages": [
     {
-      "id": "743603d90c93",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-28",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": "08:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "Улици Јове Илића од Прилучке до Улице Димитрија Стаменковића"
-      ],
-      "reason": null,
-      "note": "Због планираних радова на водоводној мрежи на општини Вождовац, у понедељак, 28. децембра 2026. године, од 8 до 17 сати, без воде ће остати потрошачи у Улици Јове Илића од Прилучке до Улице Димитрија Стаменковића. \n За најнужније потребе за пијаћом водом обезбеђена је ауто-цистерна.\n\nМолимо потрошаче да припреме неопходну залиху воде за пиће и основне потребе.",
-      "sourceUrl": "https://www.bvk.rs/planirani-radovi/"
-    },
-    {
-      "id": "e8f8049ca884",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-29",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Војводе Влаховића 18"
-      ],
-      "reason": null,
-      "note": "Вождовац: Војводе Влаховића 18",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "33aef8ce5369",
       "utility": "electricity",
       "kind": "planned",
@@ -92,7 +58,7 @@
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
     },
     {
-      "id": "c19723e8fb07",
+      "id": "47246d756578",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-30",
@@ -102,10 +68,11 @@
         "end": "15:00"
       },
       "streets": [
+        "Устаничка 85",
         "Војводе Степе 634 – Кумодраж"
       ],
       "reason": null,
-      "note": "Вождовац: Војводе Степе 634 – Кумодраж",
+      "note": "Вождовац: Устаничка 85, Војводе Степе 634 – Кумодраж",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
