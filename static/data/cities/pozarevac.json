@@ -7,21 +7,6 @@
   },
   "outages": [
     {
-      "id": "b79e19afa8ec",
-      "utility": "water",
-      "kind": "planned",
-      "date": "2026-12-23",
-      "areaLabel": "Улица Боже Димитријевића (горњи део од продавнице Тина ка новом гробљу)",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "Обавештавамо Вас да ће дана 23.12.2026. године због превезивања цевовода доћи до искључења воде у улици Боже Димитријевића (горњи део, од продавнице Тина ка новом гробљу) у периоду од 08 до 15 часова.",
-      "sourceUrl": "https://vodovod012.rs/vesti"
-    },
-    {
       "id": "99089365a0a0",
       "utility": "water",
       "kind": "emergency",
@@ -50,74 +35,6 @@
       "reason": null,
       "note": "Обавештавамо Вас да ће дана 29.12.2026. године због радова на водоводној мрежи доћи до искључења воде у улицама Шумадијска и Владе Гандија у периоду од 08 до 12 часова.",
       "sourceUrl": "https://vodovod012.rs/vesti"
-    },
-    {
-      "id": "d10074620f9b",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Костолац",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Стари Костолац"
-      ],
-      "reason": null,
-      "note": "Стари Костолац",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "ace7c1b838f1",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Пожаревац",
-      "time": {
-        "start": "08:00",
-        "end": "14:00"
-      },
-      "streets": [
-        "Дрмно"
-      ],
-      "reason": null,
-      "note": "Дрмно",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "4883770462c3",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Пожаревац",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Моравска - код сточне пијаце"
-      ],
-      "reason": null,
-      "note": "Моравска - код сточне пијаце",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "6d0c907aba2e",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Пожаревац",
-      "time": {
-        "start": "08:30",
-        "end": "13:00"
-      },
-      "streets": [
-        "Моравска 83-101 и 58-88 са бочним улицама"
-      ],
-      "reason": null,
-      "note": "Моравска 83-101 и 58-88 са бочним улицама",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
     },
     {
       "id": "4c24f9de01af",
@@ -151,11 +68,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-01",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-02",
       "electricityOutages": 0,
@@ -300,6 +212,11 @@
       "date": "2026-12-30",
       "electricityOutages": 4,
       "waterOutages": 2
+    },
+    {
+      "date": "2026-12-31",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }

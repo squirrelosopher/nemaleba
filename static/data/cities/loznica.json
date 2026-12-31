@@ -5,52 +5,8 @@
     "nameLatin": "Loznica",
     "branchCyrillic": "Лозница"
   },
-  "outages": [
-    {
-      "id": "9448fa4c2410",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "08:00",
-        "end": "17:00"
-      },
-      "streets": [
-        "Симино брдо",
-        "Филиповићи"
-      ],
-      "reason": null,
-      "note": "Симино брдо, Филиповићи,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    },
-    {
-      "id": "523d6096be9c",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Лозница",
-      "time": {
-        "start": "12:00",
-        "end": "13:00"
-      },
-      "streets": [
-        "Коренита",
-        "Прљуша",
-        "Гај",
-        "Зајача и Горња Борина"
-      ],
-      "reason": null,
-      "note": "Коренита, Прљуша , Гај , Зајача и Горња Борина",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-12-01",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-02",
       "electricityOutages": 0,
@@ -194,6 +150,11 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 2,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-31",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

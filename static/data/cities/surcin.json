@@ -5,31 +5,8 @@
     "nameLatin": "Surčin",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "94a305f5ab68",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Сурчин",
-      "time": {
-        "start": "09:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Насеље СУРЧИН: БРАЋЕ НИКОЛИЋ: 2-12,18-22Б,46-46а,19б-21а, ЦИГИНЕ ЧЕТЕ: 55-57,61, ЂУРЂЕВДАНСКА: 5В,11, КОВАЧКА: 3, КРУШЕДОЛСКА: 4-28,1-35, ВОЈВОЂАНСКА: 2-4,10-14,18-26А,30-46,1-15,19-23,27-33, ЖАРКА САМАРЏИЋА: 2-18,22-42,46,50-58,1-5,11-41"
-      ],
-      "reason": null,
-      "note": "Насеље СУРЧИН: БРАЋЕ НИКОЛИЋ: 2-12,18-22Б,46-46а,19б-21а, ЦИГИНЕ ЧЕТЕ: 55-57,61, ЂУРЂЕВДАНСКА: 5В,11, КОВАЧКА: 3, КРУШЕДОЛСКА: 4-28,1-35, ВОЈВОЂАНСКА: 2-4,10-14,18-26А,30-46,1-15,19-23,27-33, ЖАРКА САМАРЏИЋА: 2-18,22-42,46,50-58,1-5,11-41,",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-beograd/Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-12-01",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-02",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-31",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]

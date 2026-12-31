@@ -5,31 +5,8 @@
     "nameLatin": "Smederevo",
     "branchCyrillic": "Смедерево"
   },
-  "outages": [
-    {
-      "id": "73c3ad56ac85",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-30",
-      "areaLabel": "Смедерево",
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "streets": [
-        "Мала Крсна-Пожаревачки пут"
-      ],
-      "reason": null,
-      "note": "Мала Крсна-Пожаревачки пут",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-12-01",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-02",
       "electricityOutages": 2,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-30",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2026-12-31",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
