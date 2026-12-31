@@ -50,6 +50,21 @@
       "reason": null,
       "note": "Хртковци: Улица Школска од бројева 47 И 42 А до краја, Улица М.Пупина",
       "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/NoviSad_Dan_0_Iskljucenja.htm"
+    },
+    {
+      "id": "0506f4b65c45",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Рума",
+      "time": null,
+      "streets": [
+        "Орловићева"
+      ],
+      "reason": null,
+      "note": "Због санације квара на водоводној мрежи у ул. Орловићева, без водоснабдевања остаће потрошачи у делу улице Орловићева, Вељка Дугошевића и Змај Јовина у Руми. Нормализација водоснабдевања се очекује око 13 часова.",
+      "sourceUrl": "https://www.vodovod-ruma.co.rs/obavestenja/obavestenje-ruma-93/",
+      "date": "2026-12-31",
+      "dateNotStated": true
     }
   ],
   "history": [
@@ -201,7 +216,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 1,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

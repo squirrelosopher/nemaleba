@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T09:11:14.577Z",
+  "generatedAt": "2026-12-31T10:11:25.114Z",
   "summary": {
     "date": "2026-12-31",
     "electricityOutages": 4,
-    "waterOutages": 24,
+    "waterOutages": 25,
     "affected": [
       {
         "id": "beograd",
@@ -54,6 +54,18 @@
         }
       },
       {
+        "id": "ruma",
+        "nameCyrillic": "Рума",
+        "electricityOutages": 1,
+        "waterOutages": 1,
+        "days": {
+          "2026-12-31": [
+            1,
+            1
+          ]
+        }
+      },
+      {
         "id": "zajecar",
         "nameCyrillic": "Зајечар",
         "electricityOutages": 1,
@@ -98,18 +110,6 @@
           "2026-12-31": [
             0,
             1
-          ]
-        }
-      },
-      {
-        "id": "ruma",
-        "nameCyrillic": "Рума",
-        "electricityOutages": 1,
-        "waterOutages": 0,
-        "days": {
-          "2026-12-31": [
-            1,
-            0
           ]
         }
       },
@@ -276,7 +276,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 4,
-      "waterOutages": 24
+      "waterOutages": 25
     }
   ],
   "providers": [
@@ -1485,13 +1485,13 @@
   ],
   "unavailable": [
     {
-      "providerId": "jkp-gornji-milanovac",
+      "providerId": "jkp-vodovod-uzice",
       "utility": "water",
       "cityIds": [
-        "gornji-milanovac"
+        "uzice"
       ],
-      "lastReadAt": "2026-12-31T07:10:51.297Z",
-      "unavailableSince": "2026-12-31T08:11:27.912Z"
+      "lastReadAt": "2026-12-31T09:11:14.577Z",
+      "unavailableSince": "2026-12-31T10:11:25.114Z"
     }
   ]
 }
