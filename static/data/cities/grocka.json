@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "26e816dabd37",
+      "id": "6a75173f14c0",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-31",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "15:00"
+        "end": "22:00"
       },
       "streets": [
-        "Дунавски до 25 – Винча"
+        "Саве Ковачевића 182 – Калуђерица",
+        "Карагачка 44ф – Врчин"
       ],
       "reason": null,
-      "note": "Гроцка: Дунавски до 25 – Винча",
+      "note": "Гроцка: Саве Ковачевића 182 – Калуђерица, Карагачка 44ф – Врчин",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],

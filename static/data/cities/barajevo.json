@@ -5,25 +5,7 @@
     "nameLatin": "Barajevo",
     "branchCyrillic": "Београд"
   },
-  "outages": [
-    {
-      "id": "553af5204d20",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-31",
-      "areaLabel": "Барајево",
-      "time": {
-        "start": null,
-        "end": "15:00"
-      },
-      "streets": [
-        "Лоле Рибара 31 – Мељак"
-      ],
-      "reason": null,
-      "note": "Барајево:  Лоле Рибара 31 – Мељак",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    }
-  ],
+  "outages": [],
   "history": [
     {
       "date": "2026-12-02",
@@ -173,7 +155,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 0,
-      "waterOutages": 1
+      "waterOutages": 0
     }
   ]
 }
