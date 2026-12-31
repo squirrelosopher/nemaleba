@@ -7,24 +7,7 @@
   },
   "outages": [
     {
-      "id": "7e86cddff192",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-30",
-      "areaLabel": "Вождовац",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Породице Трајковић 12 – Бањица"
-      ],
-      "reason": null,
-      "note": "Вождовац: Породице Трајковић 12 – Бањица,",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "5631ed5e4162",
+      "id": "6299d5d1b02e",
       "utility": "water",
       "kind": "emergency",
       "date": "2026-12-31",
@@ -34,10 +17,11 @@
         "end": "15:00"
       },
       "streets": [
+        "Браће Јерковић 167",
         "Војводе Степе 634 – Кумодраж"
       ],
       "reason": null,
-      "note": "Вождовац: Војводе Степе 634 – Кумодраж",
+      "note": "Вождовац: Браће Јерковић 167, Војводе Степе 634 – Кумодраж",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],

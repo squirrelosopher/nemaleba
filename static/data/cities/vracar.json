@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "72e241cec65a",
+      "id": "d26bac30d423",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "areaLabel": "Врачар",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Књегиње Зорке 10"
+        "Кнегиње Зорке 10"
       ],
       "reason": null,
-      "note": "Врачар: Књегиње Зорке 10",
+      "note": "Врачар: Кнегиње Зорке 10",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

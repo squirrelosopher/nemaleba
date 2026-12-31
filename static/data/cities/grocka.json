@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "c9b5142fd706",
+      "id": "26e816dabd37",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Моше Пијаде 20 – Калуђерица"
+        "Дунавски до 25 – Винча"
       ],
       "reason": null,
-      "note": "Гроцка: Моше Пијаде 20 – Калуђерица",
+      "note": "Гроцка: Дунавски до 25 – Винча",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

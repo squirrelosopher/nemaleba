@@ -7,20 +7,21 @@
   },
   "outages": [
     {
-      "id": "05dc7eeb9cd0",
+      "id": "854cd7465dc9",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "areaLabel": "Савски венац",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Сарајевска 16"
+        "Косте Главинића 29",
+        "Владимира Гаћиновића 2а – Дедиње"
       ],
       "reason": null,
-      "note": "Савски венац: Сарајевска 16",
+      "note": "Савски венац: Косте Главинића 29, Владимира Гаћиновића 2а – Дедиње",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +174,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
