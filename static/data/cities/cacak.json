@@ -5,7 +5,23 @@
     "nameLatin": "Čačak",
     "branchCyrillic": "Чачак"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "b53a38502597",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Чачак",
+      "time": null,
+      "streets": [
+        "Мирољуба Нешковића",
+        "\"304\""
+      ],
+      "reason": null,
+      "note": "Квар на водоводној мрежи у улици Мирољуба Нешковића и у улици \"304\"",
+      "sourceUrl": "https://vodovodca.rs/kvarovi-na-mrezi/",
+      "date": "2026-12-30"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-02",
