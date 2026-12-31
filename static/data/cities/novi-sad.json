@@ -190,6 +190,23 @@
       "note": "Због радова на санацији хаварије без воде ће до 12 сати бити Петроварадинска тврђава.",
       "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-30-12-2026/",
       "date": "2026-12-30"
+    },
+    {
+      "id": "bb12a53d3743",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Нови Сад",
+      "time": {
+        "start": null,
+        "end": "11:00"
+      },
+      "streets": [
+        "насеље Бегеч"
+      ],
+      "reason": null,
+      "note": "Због радова на санацији хаварије без воде ће до 11 сати бити насеље Бегеч.",
+      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-31-12-2026/",
+      "date": "2026-12-31"
     }
   ],
   "history": [
@@ -341,7 +358,7 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
