@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:11:08.481Z",
+  "generatedAt": "2026-12-31T04:11:38.043Z",
   "summary": {
     "date": "2026-12-31",
     "electricityOutages": 4,
@@ -1492,6 +1492,15 @@
       ],
       "lastReadAt": "2026-12-30T20:10:55.820Z",
       "unavailableSince": "2026-12-31T03:11:08.481Z"
+    },
+    {
+      "providerId": "jkp-vik-zrenjanin",
+      "utility": "water",
+      "cityIds": [
+        "zrenjanin"
+      ],
+      "lastReadAt": "2026-12-31T03:11:08.481Z",
+      "unavailableSince": "2026-12-31T04:11:38.043Z"
     },
     {
       "providerId": "jp-vodovod-vranje",
