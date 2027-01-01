@@ -5,7 +5,25 @@
     "nameLatin": "Stari grad",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "5d0513cda57c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-01",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": null,
+        "end": "22:00"
+      },
+      "streets": [
+        "Гундулићев венац7"
+      ],
+      "reason": null,
+      "note": "Стари град: Гундулићев венац7",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-03",
@@ -155,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
