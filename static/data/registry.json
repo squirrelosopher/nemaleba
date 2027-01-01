@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:10:52.409Z",
+  "generatedAt": "2027-01-01T04:11:19.330Z",
   "summary": {
     "date": "2027-01-01",
     "electricityOutages": 3,
@@ -1427,5 +1427,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-vodovod-uzice",
+      "utility": "water",
+      "cityIds": [
+        "uzice"
+      ],
+      "lastReadAt": "2027-01-01T03:10:52.409Z",
+      "unavailableSince": "2027-01-01T04:11:19.330Z"
+    }
+  ]
 }
