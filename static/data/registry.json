@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2027-01-01T18:11:00.639Z",
+  "generatedAt": "2027-01-01T20:11:22.624Z",
   "summary": {
     "date": "2027-01-01",
     "electricityOutages": 3,
-    "waterOutages": 9,
+    "waterOutages": 10,
     "affected": [
       {
         "id": "beograd",
         "nameCyrillic": "Београд",
         "electricityOutages": 0,
-        "waterOutages": 7,
+        "waterOutages": 8,
         "days": {
           "2027-01-01": [
             0,
             7
+          ],
+          "2027-01-02": [
+            0,
+            1
           ]
         }
       },
@@ -1427,5 +1431,15 @@
       "branchCyrillic": "Београд"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "providerId": "jkp-gornji-milanovac",
+      "utility": "water",
+      "cityIds": [
+        "gornji-milanovac"
+      ],
+      "lastReadAt": "2027-01-01T18:11:00.639Z",
+      "unavailableSince": "2027-01-01T20:11:22.624Z"
+    }
+  ]
 }
