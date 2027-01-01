@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "1873c8678efe",
+      "id": "4319719ec953",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Нови Београд",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Милентија Поповића 37"
+        "Милутина Миланковића 188"
       ],
       "reason": null,
-      "note": "Нови Београд: Милентија Поповића 37",
+      "note": "Нови Београд: Милутина Миланковића 188",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

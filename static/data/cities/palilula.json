@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "27143564eb27",
+      "id": "49d618f0e6e5",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Вишњички венац 91 – Вишњичка бања"
+        "Мије Ковачевића бб (код МУП-а Палилула)"
       ],
       "reason": null,
-      "note": "Палилула: Вишњички венац 91 – Вишњичка бања",
+      "note": "Палилула: Мије Ковачевића бб (код МУП-а Палилула)",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

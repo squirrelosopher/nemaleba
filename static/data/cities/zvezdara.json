@@ -7,12 +7,15 @@
   },
   "outages": [
     {
-      "id": "62f0e0e43ca3",
+      "id": "d488e7308044",
       "utility": "water",
       "kind": "emergency",
       "date": "2027-01-01",
       "areaLabel": "Звездара",
-      "time": null,
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
       "streets": [
         "Липовачка 8 – Велики Мокри Луг"
       ],

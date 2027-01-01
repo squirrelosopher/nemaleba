@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "1099c1026880",
+      "id": "ba9e35c895f0",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Вождовац",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Тодора Дукина 88"
+        "Ђорђа Андрејевића Куна 17"
       ],
       "reason": null,
-      "note": "Вождовац: Тодора Дукина 88",
+      "note": "Вождовац: Ђорђа Андрејевића Куна 17",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

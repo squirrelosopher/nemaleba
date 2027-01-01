@@ -7,21 +7,20 @@
   },
   "outages": [
     {
-      "id": "6a75173f14c0",
+      "id": "540238cc073b",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Саве Ковачевића 182 – Калуђерица",
-        "Карагачка 44ф – Врчин"
+        "Ристе Стијовића 1 – Винча"
       ],
       "reason": null,
-      "note": "Гроцка: Саве Ковачевића 182 – Калуђерица, Карагачка 44ф – Врчин",
+      "note": "Гроцка: Ристе Стијовића 1 – Винча",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -174,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

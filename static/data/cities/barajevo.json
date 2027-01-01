@@ -5,7 +5,25 @@
     "nameLatin": "Barajevo",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "ddd89d7990b7",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-01",
+      "areaLabel": "Барајево",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Бранислава Јовановића 61б"
+      ],
+      "reason": null,
+      "note": "Барајево: Бранислава Јовановића 61б",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-03",
@@ -155,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

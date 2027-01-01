@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "533d279f1b47",
+      "id": "d59ade838190",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Раковица",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Српских ударних бригада 21"
+        "Александра Војиновића 20б – Ресник"
       ],
       "reason": null,
-      "note": "Раковица: Српских ударних бригада 21",
+      "note": "Раковица: Александра Војиновића 20б – Ресник",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-01",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
