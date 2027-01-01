@@ -7,74 +7,6 @@
   },
   "outages": [
     {
-      "id": "9d92e9d4f7d1",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Капиџија",
-      "streets": [
-        "Михајла Валтровића"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 24.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Милића од Мачве; Капиџија - Михајла Валтровића; Пакашница - Војводе Мишића (од касарне до краја насеља); Себечевац.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "ccae95c6c77b",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Милића од Мачве"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 24.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Милића од Мачве; Капиџија - Михајла Валтровића; Пакашница - Војводе Мишића (од касарне до краја насеља); Себечевац.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "e22fe4862a18",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Себечевац"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 24.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Милића од Мачве; Капиџија - Михајла Валтровића; Пакашница - Војводе Мишића (од касарне до краја насеља); Себечевац.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "7d6c96c374a8",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Пакашница",
-      "streets": [
-        "Војводе Мишића (од касарне до краја насеља)"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 24.12.2026.године од 08.00 до 15.00 часова без воде ће бити Крушевац - Милића од Мачве; Капиџија - Михајла Валтровића; Пакашница - Војводе Мишића (од касарне до краја насеља); Себечевац.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-24"
-    },
-    {
       "id": "36b292947d89",
       "utility": "water",
       "kind": "emergency",
@@ -320,11 +252,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-12-03",
       "electricityOutages": 0,
       "waterOutages": 0
@@ -468,6 +395,11 @@
       "date": "2026-12-31",
       "electricityOutages": 0,
       "waterOutages": 2
+    },
+    {
+      "date": "2027-01-01",
+      "electricityOutages": 0,
+      "waterOutages": 0
     }
   ]
 }

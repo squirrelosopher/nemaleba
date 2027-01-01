@@ -59,23 +59,6 @@
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "e4d2ecd17b0d",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-31",
-      "areaLabel": "Звездара",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Липовачка 8 – Велики Мокри Луг"
-      ],
-      "reason": null,
-      "note": "Звездара: Липовачка 8 – Велики Мокри Луг",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
       "id": "bf9a63c04d57",
       "utility": "water",
       "kind": "emergency",
@@ -196,14 +179,23 @@
       "reason": null,
       "note": "Чукарица: Петра Мартиновића 26, Добривоја Јовановића 3 прилаз 4 – Велика Моштаница",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "62f0e0e43ca3",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-01",
+      "areaLabel": "Звездара",
+      "time": null,
+      "streets": [
+        "Липовачка 8 – Велики Мокри Луг"
+      ],
+      "reason": null,
+      "note": "Звездара : Липовачка 8 – Велики Мокри Луг",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-02",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-03",
       "electricityOutages": 0,
@@ -348,6 +340,11 @@
       "date": "2026-12-31",
       "electricityOutages": 0,
       "waterOutages": 11
+    },
+    {
+      "date": "2027-01-01",
+      "electricityOutages": 0,
+      "waterOutages": 1
     }
   ]
 }

@@ -7,29 +7,21 @@
   },
   "outages": [
     {
-      "id": "e4d2ecd17b0d",
+      "id": "62f0e0e43ca3",
       "utility": "water",
       "kind": "emergency",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "areaLabel": "Звездара",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
+      "time": null,
       "streets": [
         "Липовачка 8 – Велики Мокри Луг"
       ],
       "reason": null,
-      "note": "Звездара: Липовачка 8 – Велики Мокри Луг",
+      "note": "Звездара : Липовачка 8 – Велики Мокри Луг",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-03",
       "electricityOutages": 0,
@@ -172,6 +164,11 @@
     },
     {
       "date": "2026-12-31",
+      "electricityOutages": 0,
+      "waterOutages": 1
+    },
+    {
+      "date": "2027-01-01",
       "electricityOutages": 0,
       "waterOutages": 1
     }

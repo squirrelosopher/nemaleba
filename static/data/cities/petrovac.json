@@ -5,13 +5,26 @@
     "nameLatin": "Petrovac",
     "branchCyrillic": "Пожаревац"
   },
-  "outages": [],
-  "history": [
+  "outages": [
     {
-      "date": "2026-12-02",
-      "electricityOutages": 1,
-      "waterOutages": 0
-    },
+      "id": "c559f238cae2",
+      "utility": "electricity",
+      "kind": "planned",
+      "date": "2027-01-04",
+      "areaLabel": "Петровац",
+      "time": {
+        "start": "07:30",
+        "end": "15:30"
+      },
+      "streets": [
+        "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)"
+      ],
+      "reason": null,
+      "note": "Трафо области: ТС Орешковица Вила, ТС Орешковица Теленор и ТС Орешковица 2 (улице: Др Јарослав Јоксимовић, Његошева, Омладинска)",
+      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kragujevac_Dan_3_Iskljucenja.htm"
+    }
+  ],
+  "history": [
     {
       "date": "2026-12-03",
       "electricityOutages": 0,
@@ -154,6 +167,11 @@
     },
     {
       "date": "2026-12-31",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2027-01-01",
       "electricityOutages": 0,
       "waterOutages": 0
     }

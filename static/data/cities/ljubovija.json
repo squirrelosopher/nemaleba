@@ -5,31 +5,8 @@
     "nameLatin": "Ljubovija",
     "branchCyrillic": "Лозница"
   },
-  "outages": [
-    {
-      "id": "2960e8a5d980",
-      "utility": "electricity",
-      "kind": "planned",
-      "date": "2026-12-31",
-      "areaLabel": "Љубовија",
-      "time": {
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "streets": [
-        "Црнча и Велика Река"
-      ],
-      "reason": null,
-      "note": "Црнча и Велика Река",
-      "sourceUrl": "https://elektrodistribucija.rs/planirana-iskljucenja-srbija/Kraljevo_Dan_0_Iskljucenja.htm"
-    }
-  ],
+  "outages": [],
   "history": [
-    {
-      "date": "2026-12-02",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-03",
       "electricityOutages": 0,
@@ -173,6 +150,11 @@
     {
       "date": "2026-12-31",
       "electricityOutages": 1,
+      "waterOutages": 0
+    },
+    {
+      "date": "2027-01-01",
+      "electricityOutages": 0,
       "waterOutages": 0
     }
   ]
