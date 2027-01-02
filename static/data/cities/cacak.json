@@ -5,7 +5,24 @@
     "nameLatin": "Čačak",
     "branchCyrillic": "Чачак"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "6b6e6d7b981e",
+      "utility": "water",
+      "kind": "emergency",
+      "areaLabel": "Чачак",
+      "time": null,
+      "streets": [
+        "Немањине",
+        "Обилићеве",
+        "Атеници код аутосервиса\"Ћендо\""
+      ],
+      "reason": null,
+      "note": "Квар на водоводној мрежи на углу улице Немањине и Обилићеве, и у Атеници код аутосервиса\"Ћендо\"",
+      "sourceUrl": "https://vodovodca.rs/kvarovi-na-mrezi/",
+      "date": "2026-12-31"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-04",
