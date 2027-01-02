@@ -7,75 +7,6 @@
   },
   "outages": [
     {
-      "id": "36b292947d89",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Ћелије"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "3bf160b7b022",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Жабаре"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "f37541a6951c",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Шогољ"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "b9aec408aa89",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Крушевац",
-      "streets": [
-        "Велики Купци (од дома до Штитара)",
-        "Штитаре"
-      ],
-      "time": {
-        "start": "08:00",
-        "end": "15:00"
-      },
-      "reason": null,
-      "note": "Због санације квара на водоводној мрежи дана 25.12.2026.године од 08.00 до 15.00 часова без воде ће бити Ћелије; Жабаре; Шогољ; Велики Купци (од дома до Штитара), Штитаре.",
-      "sourceUrl": "https://vodovodks.rs/sr/informations/info-servis",
-      "date": "2026-12-25"
-    },
-    {
       "id": "df6121334f18",
       "utility": "water",
       "kind": "emergency",
@@ -252,11 +183,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-03",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
-    {
       "date": "2026-12-04",
       "electricityOutages": 0,
       "waterOutages": 0
@@ -398,6 +324,11 @@
     },
     {
       "date": "2027-01-01",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2027-01-02",
       "electricityOutages": 0,
       "waterOutages": 0
     }

@@ -7,21 +7,6 @@
   },
   "outages": [
     {
-      "id": "99089365a0a0",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2026-12-25",
-      "areaLabel": "Улица Немање Томића са околним улицама",
-      "time": {
-        "start": "11:00",
-        "end": "16:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "Обавештавамо Вас да ће дана 25.12.2026. године због квара на водоводној мрежи доћи до искључења воде у улици Немање Томића са околним улицама у периоду од 11 до 16 часова.",
-      "sourceUrl": "https://vodovod012.rs/vesti"
-    },
-    {
       "id": "4d53ffdce1cf",
       "utility": "water",
       "kind": "planned",
@@ -68,11 +53,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-03",
-      "electricityOutages": 0,
-      "waterOutages": 0
-    },
     {
       "date": "2026-12-04",
       "electricityOutages": 0,
@@ -215,6 +195,11 @@
     },
     {
       "date": "2027-01-01",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2027-01-02",
       "electricityOutages": 0,
       "waterOutages": 0
     }

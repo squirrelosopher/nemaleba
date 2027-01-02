@@ -7,21 +7,6 @@
   },
   "outages": [
     {
-      "id": "7f7e3b05f973",
-      "utility": "water",
-      "kind": "emergency",
-      "areaLabel": "Ветерник",
-      "time": {
-        "start": null,
-        "end": "13:00"
-      },
-      "streets": [],
-      "reason": null,
-      "note": "Због радова на санацији хаварије без воде ће до 13 сати бити Улица девет Југовића и околне улице, док ће до 14 сати без воде бити Паунова и околне улице у Ветернику.",
-      "sourceUrl": "https://www.vikns.rs/najava-radova-sr/servisne-informaci%d1%98e-za-25-12-2026/",
-      "date": "2026-12-25"
-    },
-    {
       "id": "a2b285c8b489",
       "utility": "water",
       "kind": "planned",
@@ -177,11 +162,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-03",
-      "electricityOutages": 0,
-      "waterOutages": 3
-    },
-    {
       "date": "2026-12-04",
       "electricityOutages": 1,
       "waterOutages": 1
@@ -323,6 +303,11 @@
     },
     {
       "date": "2027-01-01",
+      "electricityOutages": 0,
+      "waterOutages": 0
+    },
+    {
+      "date": "2027-01-02",
       "electricityOutages": 0,
       "waterOutages": 0
     }
