@@ -7,127 +7,92 @@
   },
   "outages": [
     {
-      "id": "c3650f480271",
+      "id": "252cbc8aa15d",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
+      "areaLabel": "Барајево",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Стара Липовица 136"
+      ],
+      "reason": null,
+      "note": "Барајево:  Стара Липовица 136",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "543cdbe47a42",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-02",
       "areaLabel": "Вождовац",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Топола 27в – Кумодраж"
+        "Мокролушка 10"
       ],
       "reason": null,
-      "note": "Вождовац: Топола 27в – Кумодраж",
+      "note": "Вождовац: Мокролушка 10",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "66b027be38c6",
+      "id": "ae5f11254e41",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Ристе Стијовића 1 – Винча"
+        "Професора Васића 97 – Винча"
       ],
       "reason": null,
-      "note": "Гроцка: Ристе Стијовића 1 – Винча",
+      "note": "Гроцка: Професора Васића 97 – Винча",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "a21c80ff9fa9",
+      "id": "b02364ee2550",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "areaLabel": "Нови Београд",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Милентија Поповића бб",
-        "Јурија Гагарина 153а"
+        "Исмета Мујезиновића 13 – Бежанијска коса"
       ],
       "reason": null,
-      "note": "Нови Београд: Милентија Поповића бб, Јурија Гагарина 153а",
+      "note": "Нови Београд: Исмета Мујезиновића 13 – Бежанијска коса",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "1d7e6b77dacb",
+      "id": "940ef219470d",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Пљешевичка 11 – Карабурма"
+        "Корнатска 45"
       ],
       "reason": null,
-      "note": "Палилула: Пљешевичка 11 – Карабурма",
+      "note": "Палилула: Корнатска 45",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     },
     {
-      "id": "34c3913d0ee9",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2027-01-01",
-      "areaLabel": "Раковица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Ивана Мичурина 1"
-      ],
-      "reason": null,
-      "note": "Раковица: Ивана Мичурина 1",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "5d0513cda57c",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2027-01-01",
-      "areaLabel": "Стари град",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Гундулићев венац7"
-      ],
-      "reason": null,
-      "note": "Стари град: Гундулићев венац7",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "2d9d0fdb06f6",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2027-01-01",
-      "areaLabel": "Чукарица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "13. октобра 14 – Умка"
-      ],
-      "reason": null,
-      "note": "Чукарица: 13. октобра 14 – Умка",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "9112595ede32",
+      "id": "18fbb6b68a0c",
       "utility": "water",
       "kind": "emergency",
       "date": "2027-01-02",
@@ -137,10 +102,61 @@
         "end": "15:00"
       },
       "streets": [
-        "11. Крајишке дивизије 7 – Петлово брдо"
+        "11. крајишке дивизије 7"
       ],
       "reason": null,
-      "note": "Раковица: 11. Крајишке дивизије 7 – Петлово брдо",
+      "note": "Раковица: 11. крајишке дивизије 7",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "d029916c91af",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-02",
+      "areaLabel": "Стари град",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Гундулићев венац 5"
+      ],
+      "reason": null,
+      "note": "Стари град: Гундулићев венац 5",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "54e07ce85c9c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-02",
+      "areaLabel": "Сурчин",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Хиландарска 19"
+      ],
+      "reason": null,
+      "note": "Сурчин:  Хиландарска 19",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    },
+    {
+      "id": "bb64487ba65d",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-02",
+      "areaLabel": "Чукарица",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Даринка Радовић бб"
+      ],
+      "reason": null,
+      "note": "Чукарица: Даринка Радовић бб",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -293,7 +309,7 @@
     {
       "date": "2027-01-02",
       "electricityOutages": 0,
-      "waterOutages": 1
+      "waterOutages": 9
     }
   ]
 }

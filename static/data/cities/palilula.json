@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "1d7e6b77dacb",
+      "id": "940ef219470d",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "areaLabel": "Палилула",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Пљешевичка 11 – Карабурма"
+        "Корнатска 45"
       ],
       "reason": null,
-      "note": "Палилула: Пљешевичка 11 – Карабурма",
+      "note": "Палилула: Корнатска 45",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-02",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

@@ -5,7 +5,25 @@
     "nameLatin": "Surčin",
     "branchCyrillic": "Београд"
   },
-  "outages": [],
+  "outages": [
+    {
+      "id": "54e07ce85c9c",
+      "utility": "water",
+      "kind": "emergency",
+      "date": "2027-01-02",
+      "areaLabel": "Сурчин",
+      "time": {
+        "start": null,
+        "end": "15:00"
+      },
+      "streets": [
+        "Хиландарска 19"
+      ],
+      "reason": null,
+      "note": "Сурчин:  Хиландарска 19",
+      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
+    }
+  ],
   "history": [
     {
       "date": "2026-12-04",
@@ -155,7 +173,7 @@
     {
       "date": "2027-01-02",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }

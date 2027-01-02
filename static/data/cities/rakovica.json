@@ -7,24 +7,7 @@
   },
   "outages": [
     {
-      "id": "34c3913d0ee9",
-      "utility": "water",
-      "kind": "emergency",
-      "date": "2027-01-01",
-      "areaLabel": "Раковица",
-      "time": {
-        "start": null,
-        "end": "22:00"
-      },
-      "streets": [
-        "Ивана Мичурина 1"
-      ],
-      "reason": null,
-      "note": "Раковица: Ивана Мичурина 1",
-      "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
-    },
-    {
-      "id": "9112595ede32",
+      "id": "18fbb6b68a0c",
       "utility": "water",
       "kind": "emergency",
       "date": "2027-01-02",
@@ -34,10 +17,10 @@
         "end": "15:00"
       },
       "streets": [
-        "11. Крајишке дивизије 7 – Петлово брдо"
+        "11. крајишке дивизије 7"
       ],
       "reason": null,
-      "note": "Раковица: 11. Крајишке дивизије 7 – Петлово брдо",
+      "note": "Раковица: 11. крајишке дивизије 7",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],

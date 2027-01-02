@@ -7,20 +7,20 @@
   },
   "outages": [
     {
-      "id": "66b027be38c6",
+      "id": "ae5f11254e41",
       "utility": "water",
       "kind": "emergency",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "areaLabel": "Гроцка",
       "time": {
         "start": null,
-        "end": "22:00"
+        "end": "15:00"
       },
       "streets": [
-        "Ристе Стијовића 1 – Винча"
+        "Професора Васића 97 – Винча"
       ],
       "reason": null,
-      "note": "Гроцка: Ристе Стијовића 1 – Винча",
+      "note": "Гроцка: Професора Васића 97 – Винча",
       "sourceUrl": "https://www.bvk.rs/kvarovi-na-mrezi/"
     }
   ],
@@ -173,7 +173,7 @@
     {
       "date": "2027-01-02",
       "electricityOutages": 0,
-      "waterOutages": 0
+      "waterOutages": 1
     }
   ]
 }
